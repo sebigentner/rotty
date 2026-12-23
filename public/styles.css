@@ -1058,8 +1058,24 @@ input:not([type="range"]):user-invalid {
   display: block;
   font-size: 0.92rem;
   color: var(--ink);
-  margin-block-start: 0.1rem;
+  margin-block-start: 0.14rem;
 }
+
+.tl-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.tl-ico {
+  inline-size: 13px;
+  block-size: 13px;
+  flex-shrink: 0;
+}
+
+.tl-ico--mating { color: #e5484d; }
+.tl-ico--birth { color: var(--accent); }
+.tl-ico--home { color: var(--green); }
 
 .pairing {
   display: grid;
