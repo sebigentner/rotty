@@ -71,6 +71,16 @@ body {
   color: var(--accent);
 }
 
+.brand__logo {
+  inline-size: 34px;
+  block-size: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  object-fit: cover;
+  flex-shrink: 0;
+  display: block;
+}
+
 .brand__title {
   margin: 0;
   font-size: 1.2rem;
