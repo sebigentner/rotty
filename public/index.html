@@ -151,23 +151,24 @@
 
       <div class="list-filter-row">
         <svg class="ico ico--muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input id="input-search" type="search" placeholder="Ergebnisse nach Zwinger, Hundename oder Zuchtklasse filtern…" aria-label="Ergebnisse filtern" />
+        <input id="input-search" type="search" placeholder="Zwinger, Hund oder Zuchtklasse…" aria-label="Ergebnisse filtern" />
+        <details class="tag-filter-panel">
+          <summary class="tag-filter-summary">
+            <span>Tags</span>
+            <span id="active-tags-count" class="badge">0</span>
+          </summary>
+          <div class="tag-filter-popover">
+            <div class="tag-visibility-bar" role="group" aria-label="Tag-Kategorien in Ergebnissen anzeigen">
+              <span class="tag-filter-cat">Auf Karten:</span>
+              <label class="toggle"><input type="checkbox" class="js-cat-vis" value="health" checked /><span>Gesundheit</span></label>
+              <label class="toggle"><input type="checkbox" class="js-cat-vis" value="sport" checked /><span>Prüfungen</span></label>
+              <label class="toggle"><input type="checkbox" class="js-cat-vis" value="title" checked /><span>Titel</span></label>
+              <label class="toggle"><input type="checkbox" class="js-cat-vis" value="other" checked /><span>Sonstige</span></label>
+            </div>
+            <div id="tag-filter-groups" class="tag-filter-groups"></div>
+          </div>
+        </details>
       </div>
-
-      <details class="tag-filter-panel">
-        <summary class="tag-filter-summary">
-          <span>Merkmal-Filter &amp; Karten-Tags</span>
-          <span id="active-tags-count" class="badge">0</span>
-        </summary>
-        <div class="tag-visibility-bar" role="group" aria-label="Tag-Kategorien in Ergebnissen anzeigen">
-          <span class="tag-filter-cat">Auf Karten zeigen:</span>
-          <label class="toggle"><input type="checkbox" class="js-cat-vis" value="health" checked /><span>Gesundheit</span></label>
-          <label class="toggle"><input type="checkbox" class="js-cat-vis" value="sport" checked /><span>Prüfungen</span></label>
-          <label class="toggle"><input type="checkbox" class="js-cat-vis" value="title" checked /><span>Titel &amp; Körung</span></label>
-          <label class="toggle"><input type="checkbox" class="js-cat-vis" value="other" checked /><span>Sonstige (ZB/ADRK)</span></label>
-        </div>
-        <div id="tag-filter-groups" class="tag-filter-groups"></div>
-      </details>
 
       <div id="panel-litters" class="tab-content is-active" role="tabpanel">
         <div id="litters-list" class="cards-list"></div>
