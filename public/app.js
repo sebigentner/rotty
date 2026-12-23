@@ -326,6 +326,13 @@ function getLitterTagText(l) {
   ].filter(Boolean).join(' ');
 }
 
+const ICONS = {
+  mail: '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>',
+  pin: '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-4-4-7-7.5-7-11a7 7 0 1 1 14 0c0 3.5-3 7-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+  route: '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>',
+  ext: '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="inline-size:13px;block-size:13px"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>'
+};
+
 function rottyFavSvg() {
   return `<svg class="rotty-fav-ico" viewBox="0 0 24 24" aria-hidden="true">
     <path class="rf-heart" d="M12 20.5s-7.5-4.7-7.5-10.2C4.5 7 7 4.5 10 4.5c1.7 0 3 .9 3.7 2 .7-1.1 2-2 3.7-2 3 0 5.5 2.5 5.5 5.8 0 5.5-7.5 10.2-7.5 10.2z" transform="translate(-1.7 0)"/>
@@ -650,11 +657,13 @@ function renderLitters(litters) {
       ${isFav ? `<input type="text" class="fav-note-input" placeholder="Eigene Notiz (z. B. angerufen, Warteliste)…" value="${escapeHtml(noteVal)}" aria-label="Notiz zu diesem Favoriten" />` : ''}
 
       <div class="card__actions">
-        <button type="button" class="btn btn--primary btn--sm js-contact"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Kontakt</button>
-        ${l.lat != null ? '<button type="button" class="btn btn--sm js-map"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21c-4-4-7-7.5-7-11a7 7 0 1 1 14 0c0 3.5-3 7-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> Karte</button>' : ''}
-        <a class="btn btn--sm" href="${escapeHtml(googleMapsUrl(l))}" target="_blank" rel="noopener" title="Route in Google Maps öffnen">Google Maps ↗</a>
-        <a class="btn btn--sm" href="${escapeHtml(l.adrkDeckakteUrl)}" target="_blank" rel="noopener">ADRK ↗</a>
-        <a class="btn btn--sm" href="https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/?q=${encodeURIComponent(l.ort)}" target="_blank" rel="noopener">Tierwelt ↗</a>
+        <button type="button" class="btn btn--primary btn--sm js-contact">${ICONS.mail}<span>Kontakt</span></button>
+        ${l.lat != null ? `<button type="button" class="btn btn--sm js-map">${ICONS.pin}<span>Karte</span></button>` : ''}
+        <a class="btn btn--sm" href="${escapeHtml(googleMapsUrl(l))}" target="_blank" rel="noopener" title="Route in Google Maps öffnen">${ICONS.route}<span>Route</span></a>
+        <div class="card__ext-links">
+          <a class="action-link" href="${escapeHtml(l.adrkDeckakteUrl)}" target="_blank" rel="noopener"><span>ADRK</span>${ICONS.ext}</a>
+          <a class="action-link" href="https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/?q=${encodeURIComponent(l.ort)}" target="_blank" rel="noopener"><span>Tierwelt</span>${ICONS.ext}</a>
+        </div>
       </div>
     `;
 
@@ -726,11 +735,13 @@ function renderBreeders(breeders) {
       ${isFav ? `<input type="text" class="fav-note-input" placeholder="Eigene Notiz (z. B. angerufen, Warteliste)…" value="${escapeHtml(noteVal)}" aria-label="Notiz zu diesem Züchter" />` : ''}
 
       <div class="card__actions">
-        <button type="button" class="btn btn--primary btn--sm js-contact"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Kontakt</button>
-        ${b.lat != null ? '<button type="button" class="btn btn--sm js-map"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21c-4-4-7-7.5-7-11a7 7 0 1 1 14 0c0 3.5-3 7-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> Karte</button>' : ''}
-        <a class="btn btn--sm" href="${escapeHtml(googleMapsUrl(b))}" target="_blank" rel="noopener" title="Route in Google Maps öffnen">Google Maps ↗</a>
-        ${b.adrkUrl ? `<a class="btn btn--sm" href="${escapeHtml(b.adrkUrl)}" target="_blank" rel="noopener">ADRK ↗</a>` : ''}
-        ${b.rottweilerDeUrl ? `<a class="btn btn--sm" href="${escapeHtml(b.rottweilerDeUrl)}" target="_blank" rel="noopener">Rottweiler.de ↗</a>` : ''}
+        <button type="button" class="btn btn--primary btn--sm js-contact">${ICONS.mail}<span>Kontakt</span></button>
+        ${b.lat != null ? `<button type="button" class="btn btn--sm js-map">${ICONS.pin}<span>Karte</span></button>` : ''}
+        <a class="btn btn--sm" href="${escapeHtml(googleMapsUrl(b))}" target="_blank" rel="noopener" title="Route in Google Maps öffnen">${ICONS.route}<span>Route</span></a>
+        <div class="card__ext-links">
+          ${b.adrkUrl ? `<a class="action-link" href="${escapeHtml(b.adrkUrl)}" target="_blank" rel="noopener"><span>ADRK</span>${ICONS.ext}</a>` : ''}
+          ${b.rottweilerDeUrl ? `<a class="action-link" href="${escapeHtml(b.rottweilerDeUrl)}" target="_blank" rel="noopener"><span>Rottweiler.de</span>${ICONS.ext}</a>` : ''}
+        </div>
       </div>
     `;
 
