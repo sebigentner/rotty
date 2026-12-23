@@ -2,7 +2,8 @@ const state = {
   breeders: [],
   litters: [],
   meta: {},
-  center: null, // { lat, lng, label }
+  center: null, // { lat, lng, label } for active radius search
+  userLocation: null, // { lat, lng, label } from browser geolocation
   radiusKm: 100,
   favorites: new Set(JSON.parse(localStorage.getItem('rotty_favs') || '[]')),
   notes: JSON.parse(localStorage.getItem('rotty_notes') || '{}'),
@@ -323,10 +324,11 @@ function getFilteredData() {
   const dateTo = els.inputDateTo.value;
   const radius = Number(els.selectRadius.value);
   const center = state.center;
+  const distRef = center || state.userLocation;
 
   const litters = state.litters
     .map(l => {
-      const dist = center ? haversineKm(center.lat, center.lng, l.lat, l.lng) : null;
+      const dist = distRef ? haversineKm(distRef.lat, distRef.lng, l.lat, l.lng) : null;
       return { ...l, dist, statusInfo: getLitterStatus(l) };
     })
     .filter(l => {
@@ -359,7 +361,7 @@ function getFilteredData() {
 
   const breeders = state.breeders
     .map(b => {
-      const dist = center ? haversineKm(center.lat, center.lng, b.lat, b.lng) : null;
+      const dist = distRef ? haversineKm(distRef.lat, distRef.lng, b.lat, b.lng) : null;
       const hasLitter = activeBreederIds.has(b.id) || activePlzs.has(b.plz);
       return { ...b, dist, hasLitter };
     })
@@ -1054,5 +1056,28 @@ document.addEventListener('focusout', e => {
 });
 window.addEventListener('scroll', hideTooltip, true);
 
+function detectUserLocationOnLoad() {
+  if (!navigator.geolocation) return;
+  navigator.geolocation.getCurrentPosition(
+    pos => {
+      state.userLocation = {
+        lat: pos.coords.latitude,
+        lng: pos.coords.longitude,
+        label: 'Mein Standort'
+      };
+      if (!state.center) {
+        els.radiusStatus.textContent = 'Entfernung ab deinem aktuellen Standort (ganz D/A/CH)';
+        els.radiusStatus.classList.add('is-active');
+      }
+      render();
+    },
+    () => {
+      // User declined or unavailable; keep PLZ / manual 📍 button ready
+    },
+    { enableHighAccuracy: false, timeout: 6000, maximumAge: 600000 }
+  );
+}
+
 loadInquiryProfile();
 loadInitialData();
+detectUserLocationOnLoad();
