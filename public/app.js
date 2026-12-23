@@ -744,6 +744,45 @@ function renderBreeders(breeders) {
   els.breedersList.appendChild(fragment);
 }
 
+function saveSearchPrefs() {
+  localStorage.setItem('rotty_search', JSON.stringify({
+    location: els.inputLocation.value.trim(),
+    radius: els.selectRadius.value,
+    timeframe: els.selectTimeframe ? els.selectTimeframe.value : 'upcoming',
+    dateFrom: els.inputDateFrom.value,
+    dateTo: els.inputDateTo.value,
+    country: els.selectCountry.value
+  }));
+}
+
+async function restoreSearchPrefs() {
+  const saved = JSON.parse(localStorage.getItem('rotty_search') || 'null');
+  if (!saved) {
+    applyPreset('upcoming');
+    return;
+  }
+  if (saved.radius) els.selectRadius.value = saved.radius;
+  if (saved.country) els.selectCountry.value = saved.country;
+  if (saved.timeframe && els.selectTimeframe) {
+    els.selectTimeframe.value = saved.timeframe;
+    if (saved.timeframe === 'custom') {
+      if (els.customDates) els.customDates.hidden = false;
+      if (saved.dateFrom) els.inputDateFrom.value = saved.dateFrom;
+      if (saved.dateTo) els.inputDateTo.value = saved.dateTo;
+    } else {
+      applyPreset(saved.timeframe);
+    }
+  } else {
+    applyPreset('upcoming');
+  }
+  if (saved.location && saved.location !== 'Mein Standort') {
+    els.inputLocation.value = saved.location;
+    await runRadiusSearch();
+  } else {
+    render();
+  }
+}
+
 function render() {
   const { litters, breeders } = getFilteredData();
   els.countLitters.textContent = litters.length;
@@ -965,7 +1004,10 @@ els.selectRadius.addEventListener('change', () => {
 });
 
 [els.inputDateFrom, els.inputDateTo, els.selectDateMode, els.selectCountry, els.selectState, els.chkOnlyLitters, els.chkOnlyAdrk, els.chkOnlyFavs].forEach(el => {
-  el.addEventListener('change', render);
+  el.addEventListener('change', () => {
+    saveSearchPrefs();
+    render();
+  });
 });
 els.inputSearch.addEventListener('input', render);
 
@@ -1008,6 +1050,7 @@ async function runRadiusSearch() {
       return;
     }
     state.center = geo;
+    saveSearchPrefs();
     const r = Number(els.selectRadius.value);
     if (els.radiusStatus) {
       els.radiusStatus.textContent = r > 0 ? `Aktiv: ${r} km um ${geo.label}` : `Sortiert nach Entfernung zu ${geo.label}`;
@@ -1076,6 +1119,7 @@ els.btnReset.addEventListener('click', () => {
 renderTagFilters();
   if (els.selectTimeframe) els.selectTimeframe.value = 'upcoming';
   if (els.customDates) els.customDates.hidden = true;
+  localStorage.removeItem('rotty_search');
   applyPreset('upcoming');
   map.setView([51.1657, 10.4515], 6);
 });
@@ -1165,7 +1209,7 @@ async function loadInitialData() {
   els.selectState.innerHTML = '<option value="">Alle Bundesländer</option>' +
     states.map(s => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join('');
 
-  applyPreset('upcoming');
+  await restoreSearchPrefs();
 }
 
 renderGlossary();
