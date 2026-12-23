@@ -178,16 +178,25 @@ body {
   flex-wrap: wrap;
 }
 
+.list-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.55rem 0.9rem;
+  background: var(--surface-2);
+  border-block-start: 1px solid var(--border);
+  border-end-start-radius: var(--radius);
+  border-end-end-radius: var(--radius);
+}
+
 .meta-strip {
   display: inline-flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 0.45rem;
-  padding: 0.28rem 0.72rem;
-  border-radius: 999px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   color: var(--ink);
 }
 
@@ -485,7 +494,7 @@ input:not([type="range"]):user-invalid {
   inline-size: 122px;
 }
 
-@media (min-width: 1120px) {
+@media (min-width: 1340px) {
   .toolbar__inner,
   .search-pill {
     flex-wrap: nowrap;
@@ -1345,6 +1354,22 @@ dialog.modal::backdrop {
 .leaflet-container a {
   color: var(--accent);
 }
+/* Light mode overrides when user selects 'Karte (Hell)' */
+.map-light-mode .leaflet-popup-content-wrapper,
+.map-light-mode .leaflet-popup-tip,
+.map-light-mode .leaflet-control-layers {
+  background: #ffffff !important;
+  color: #17181c !important;
+  border-color: #d6d3cd !important;
+}
+.map-light-mode .leaflet-popup-content span {
+  color: #555963 !important;
+}
+.map-light-mode .btn--sm:not(.btn--primary) {
+  background: #f2efe9;
+  color: #17181c;
+  border-color: #d6d3cd;
+}
 .marker-cluster-small,
 .marker-cluster-medium,
 .marker-cluster-large {
@@ -1472,9 +1497,9 @@ abbr.abbr-tip {
 }
 
 .tag-bubble--sport {
-  background: var(--blue-soft);
-  border-color: rgba(78, 161, 255, 0.32);
-  color: var(--blue);
+  background: var(--surface-2);
+  border-color: var(--border);
+  color: var(--muted);
 }
 
 .modal__header-actions {
@@ -1491,9 +1516,9 @@ abbr.abbr-tip {
 }
 
 .tag-bubble--title {
-  background: var(--accent-soft);
-  border-color: rgba(224, 138, 46, 0.38);
-  color: #f4b266;
+  background: var(--surface-2);
+  border-color: var(--border);
+  color: var(--muted);
 }
 
 .tag-bubble--clickable {

@@ -26,21 +26,6 @@
         <a href="glossar.html" class="nav-link">Glossar</a>
         <a href="quellen.html" class="nav-link">Quellen</a>
       </nav>
-
-      <div class="topbar__meta">
-        <div class="meta-strip" aria-live="polite" title="Datenbasis aus ADRK, Rottweiler.de und SRC Schweiz">
-          <span class="meta-dot" aria-hidden="true"></span>
-          <span class="meta-item"><strong id="stat-breeders">–</strong> Züchter in D/A/CH</span>
-          <span class="meta-sep" aria-hidden="true">·</span>
-          <span class="meta-item meta-item--accent"><strong id="stat-litters">–</strong> aktuelle Deckakte</span>
-          <span class="meta-sep" aria-hidden="true">·</span>
-          <span class="meta-item meta-item--muted" id="stat-sync">Aktualisiert: –</span>
-        </div>
-        <button type="button" id="btn-sync" class="btn btn--ghost btn--sm" title="Daten von ADRK &amp; Rottweiler.de neu laden">
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
-          <span>Sync</span>
-        </button>
-      </div>
     </div>
   </header>
 
@@ -192,6 +177,21 @@
       <div id="panel-breeders" class="tab-content" role="tabpanel" hidden>
         <div id="breeders-list" class="cards-list"></div>
       </div>
+
+      <footer class="list-footer">
+        <div class="meta-strip" aria-live="polite" title="Datenbasis aus ADRK, Rottweiler.de und SRC Schweiz">
+          <span class="meta-dot" aria-hidden="true"></span>
+          <span class="meta-item"><strong id="stat-breeders">–</strong> Züchter in D/A/CH</span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span class="meta-item meta-item--accent"><strong id="stat-litters">–</strong> aktuelle Deckakte</span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span class="meta-item meta-item--muted" id="stat-sync">Stand: –</span>
+        </div>
+        <button type="button" id="btn-sync" class="btn btn--ghost btn--sm" title="Daten von ADRK &amp; Rottweiler.de neu laden">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+          <span>Sync</span>
+        </button>
+      </footer>
     </section>
   </main>
 

@@ -114,6 +114,10 @@ L.control.layers(
   { position: 'topright', collapsed: false }
 ).addTo(map);
 
+map.on('baselayerchange', e => {
+  mapEl.classList.toggle('map-light-mode', e.name === 'Karte (Hell)');
+});
+
 const clusterGroup = L.markerClusterGroup({
   maxClusterRadius: 42,
   spiderfyOnMaxZoom: true,
@@ -228,11 +232,15 @@ function renderHealthBubbles(hd, ed, details = '') {
     .map(tok => ({ tok, ...getTagMeta(tok) }))
     .filter(item => state.visibleTagCats.has(item.cat))
     .map(({ tok, cls, title }) => {
-      const tipAttr = title ? ` data-tip="${escapeHtml(title)}" aria-label="${escapeHtml(title)}" tabindex="0"` : '';
       const matchedFilter = TAG_FILTER_GROUPS.flatMap(g => g.tags).find(t => t.test(tok));
       const filterAttr = matchedFilter ? ` data-filter-tag="${matchedFilter.id}"` : '';
       const activeCls = matchedFilter && state.selectedTags.has(matchedFilter.id) ? ' tag-bubble--active' : '';
       const clickCls = matchedFilter ? ' tag-bubble--clickable' : '';
+      const hintSuffix = matchedFilter
+        ? (state.selectedTags.has(matchedFilter.id) ? ' · ✓ Filter aktiv (Klick = entfernen)' : ' · Klick = filtern')
+        : '';
+      const fullTip = title ? `${title}${hintSuffix}` : (hintSuffix ? hintSuffix.replace(/^\s*·\s*/, '') : '');
+      const tipAttr = fullTip ? ` data-tip="${escapeHtml(fullTip)}" aria-label="${escapeHtml(fullTip)}" tabindex="0"` : '';
       return `<span class="tag-bubble ${cls}${clickCls}${activeCls}"${tipAttr}${filterAttr}>${escapeHtml(tok)}</span>`;
     })
     .join('');
@@ -623,11 +631,10 @@ function renderLitters(litters) {
       <div class="card__top">
         <div>
           <h3 class="card__title">${escapeHtml(breederTitle)}</h3>
-          <div class="card__meta">${escapeHtml(l.plz)} ${escapeHtml(l.ort)}${l.bundesland ? ` · ${escapeHtml(l.bundesland)}` : ''}</div>
+          <div class="card__meta">${escapeHtml(l.plz)} ${escapeHtml(l.ort)}${l.bundesland ? ` · ${escapeHtml(l.bundesland)}` : ''}${l.zuchtklasse ? ` · ${annotateAbbr(l.zuchtklasse)}` : ''}</div>
         </div>
         <div class="card__badges">
           <span class="pill ${l.statusInfo.cls}">${escapeHtml(l.statusInfo.label)}</span>
-          <span class="pill pill--adrk">${annotateAbbr(l.zuchtklasse || 'ADRK')}</span>
           ${distBadge}
           <button type="button" class="fav-btn ${isFav ? 'is-fav' : ''}" aria-label="Als Favorit speichern" title="Favorit speichern">${rottyFavSvg()}</button>
         </div>
