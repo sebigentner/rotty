@@ -759,9 +759,13 @@ function render() {
     }
   }
 
+  const mapBreeders = (state.selectedTags.size > 0 || state.activeTab === 'litters')
+    ? breeders.filter(b => b.hasLitter)
+    : breeders;
+
   renderLitters(litters);
   renderBreeders(breeders);
-  updateMap(breeders, litters);
+  updateMap(mapBreeders, litters);
 }
 
 // Contact Assistant Dialog
@@ -924,6 +928,21 @@ document.querySelectorAll('.tab').forEach(tab => {
       panel.hidden = !active;
       panel.classList.toggle('is-active', active);
     });
+    render();
+  });
+});
+
+// Mobile view toggle (Liste vs. Karte)
+document.body.classList.add('mobile-show-list');
+document.querySelectorAll('.mobile-view-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const view = btn.dataset.mobileView;
+    document.body.classList.toggle('mobile-show-list', view === 'list');
+    document.body.classList.toggle('mobile-show-map', view === 'map');
+    document.querySelectorAll('.mobile-view-btn').forEach(b => b.classList.toggle('is-active', b === btn));
+    if (view === 'map') {
+      setTimeout(() => map.invalidateSize(), 60);
+    }
   });
 });
 
