@@ -77,6 +77,8 @@
 
     const favSet = new Set(JSON.parse(localStorage.getItem('rotty_favs') || '[]'));
     const notes = JSON.parse(localStorage.getItem('rotty_notes') || '{}');
+    const statuses = JSON.parse(localStorage.getItem('rotty_fav_status') || '{}');
+    const STATUS_OPTIONS = ['Gemerkt', 'Angeschrieben', 'Telefoniert', 'Warteliste', 'Besuchstermin', 'Absage'];
     const content = document.getElementById('fav-content');
     const totalEl = document.getElementById('fav-total');
 
@@ -135,7 +137,12 @@
               <h3 class="card__title">${esc(l.breederName || `ADRK-Züchter in ${l.ort}`)}</h3>
               <div class="card__meta">${esc(l.plz)} ${esc(l.ort)}${l.bundesland ? ` · ${esc(l.bundesland)}` : ''}</div>
             </div>
-            <button type="button" class="fav-btn is-fav" title="Aus Favoriten entfernen">${ICONS.heart}</button>
+            <div class="card__badges">
+              <select class="fav-status-select" aria-label="Bewerbungsstatus">
+                ${STATUS_OPTIONS.map(s => `<option value="${s}" ${(statuses[key] || 'Gemerkt') === s ? 'selected' : ''}>${s}</option>`).join('')}
+              </select>
+              <button type="button" class="fav-btn is-fav" title="Aus Favoriten entfernen">${ICONS.heart}</button>
+            </div>
           </div>
           <div class="timeline">
             <div class="timeline__step">Deckdatum<strong>${fmtDate(l.deckdatum)}</strong></div>
@@ -159,6 +166,10 @@
           localStorage.setItem('rotty_favs', JSON.stringify([...favSet]));
           render();
         });
+        card.querySelector('.fav-status-select').addEventListener('change', e => {
+          statuses[key] = e.target.value;
+          localStorage.setItem('rotty_fav_status', JSON.stringify(statuses));
+        });
         card.querySelector('.fav-note-input').addEventListener('input', e => {
           notes[key] = e.target.value;
           localStorage.setItem('rotty_notes', JSON.stringify(notes));
@@ -175,7 +186,12 @@
               <h3 class="card__title">${esc(b.name)}</h3>
               <div class="card__meta">${esc(b.plz)} ${esc(b.ort)}${b.bundesland ? ` · ${esc(b.bundesland)}` : ''}</div>
             </div>
-            <button type="button" class="fav-btn is-fav" title="Aus Favoriten entfernen">${ICONS.heart}</button>
+            <div class="card__badges">
+              <select class="fav-status-select" aria-label="Bewerbungsstatus">
+                ${STATUS_OPTIONS.map(s => `<option value="${s}" ${(statuses[b.id] || 'Gemerkt') === s ? 'selected' : ''}>${s}</option>`).join('')}
+              </select>
+              <button type="button" class="fav-btn is-fav" title="Aus Favoriten entfernen">${ICONS.heart}</button>
+            </div>
           </div>
           <input type="text" class="fav-note-input" placeholder="Eigene Notiz (z. B. angerufen, Warteliste)…" value="${esc(notes[b.id] || '')}" />
           <div class="card__actions">
@@ -191,6 +207,10 @@
           favSet.delete(b.id);
           localStorage.setItem('rotty_favs', JSON.stringify([...favSet]));
           render();
+        });
+        card.querySelector('.fav-status-select').addEventListener('change', e => {
+          statuses[b.id] = e.target.value;
+          localStorage.setItem('rotty_fav_status', JSON.stringify(statuses));
         });
         card.querySelector('.fav-note-input').addEventListener('input', e => {
           notes[b.id] = e.target.value;
@@ -216,6 +236,7 @@
       const payload = {
         exportedAt: new Date().toISOString(),
         favorites: [...favSet],
+        statuses,
         notes
       };
       downloadFile(`rotty-favoriten-${today}.json`, JSON.stringify(payload, null, 2), 'application/json');
@@ -228,12 +249,13 @@
       const favBreeders = breeders.filter(b => favSet.has(b.id) && !matchedBreederIds.has(b.id));
 
       const csvCell = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
-      const rows = [['Typ', 'Zwinger', 'PLZ', 'Ort', 'Deckdatum', 'Erw. Wurf', 'Abgabe', 'Verpaarung', 'Notiz', 'Google Maps', 'ADRK']];
+      const rows = [['Typ', 'Status', 'Zwinger', 'PLZ', 'Ort', 'Deckdatum', 'Erw. Wurf', 'Abgabe', 'Verpaarung', 'Notiz', 'Google Maps', 'ADRK']];
 
       for (const l of favLitters) {
         const key = l.breederId || l.id;
         rows.push([
           'Wurfplanung',
+          statuses[key] || 'Gemerkt',
           l.breederName || `ADRK-Züchter in ${l.ort}`,
           l.plz,
           l.ort,
@@ -249,6 +271,7 @@
       for (const b of favBreeders) {
         rows.push([
           'Züchter',
+          statuses[b.id] || 'Gemerkt',
           b.name,
           b.plz,
           b.ort,
@@ -270,6 +293,10 @@
         if (Array.isArray(data.favorites)) {
           for (const id of data.favorites) favSet.add(id);
           localStorage.setItem('rotty_favs', JSON.stringify([...favSet]));
+        }
+        if (data.statuses && typeof data.statuses === 'object') {
+          Object.assign(statuses, data.statuses);
+          localStorage.setItem('rotty_fav_status', JSON.stringify(statuses));
         }
         if (data.notes && typeof data.notes === 'object') {
           Object.assign(notes, data.notes);

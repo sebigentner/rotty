@@ -389,18 +389,32 @@ function haversineKm(lat1, lon1, lat2, lon2) {
   return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
+function daysBetween(isoA, isoB) {
+  const a = new Date(`${isoA}T12:00:00Z`);
+  const b = new Date(`${isoB}T12:00:00Z`);
+  return Math.round((b - a) / 86400000);
+}
+
 function getLitterStatus(litter) {
   const today = toIsoDate(new Date());
   if (today < litter.expectedBirth) {
-    return { label: 'Wurf erwartet', cls: 'pill--expected', priority: 1 };
+    const days = daysBetween(today, litter.expectedBirth);
+    const label = days === 0 ? 'Termin heute!' : days === 1 ? 'Geburt morgen' : `Geburt in ${days} Tagen`;
+    return { label, cls: 'pill--expected', priority: 1 };
   }
   if (today <= litter.expectedHandover) {
-    return { label: 'Welpen ca. 0–8 Wo.', cls: 'pill--puppies', priority: 0 };
+    const ageDays = daysBetween(litter.expectedBirth, today);
+    const weeks = Math.max(0, Math.floor(ageDays / 7));
+    const daysToGo = daysBetween(today, litter.expectedHandover);
+    const label = daysToGo <= 14
+      ? `Abgabe in ${daysToGo} Tg.`
+      : `Welpen ca. ${weeks} Wo.`;
+    return { label, cls: 'pill--puppies', priority: 0 };
   }
   const fourWeeksAfter = new Date(`${litter.expectedHandover}T12:00:00Z`);
   fourWeeksAfter.setUTCDate(fourWeeksAfter.getUTCDate() + 28);
   if (today <= toIsoDate(fourWeeksAfter)) {
-    return { label: 'Abgabebereit / Kürzlich', cls: 'pill--puppies', priority: 2 };
+    return { label: 'Abgabebereit', cls: 'pill--puppies', priority: 2 };
   }
   return { label: 'Deckakt gemeldet', cls: '', priority: 3 };
 }
@@ -942,11 +956,21 @@ async function openContactDialog({ breeder, litter }) {
   els.dialogLocation.textContent = `${breeder.plz} ${breeder.ort}${breeder.bundesland ? ` · ${breeder.bundesland}` : ''}`;
 
   if (litter) {
+    const sHdOk = /hd-frei/i.test(litter.sire?.hd || '');
+    const dHdOk = /hd-frei/i.test(litter.dam?.hd || '');
+    const sEdOk = /ed-frei/i.test(litter.sire?.ed || '');
+    const dEdOk = /ed-frei/i.test(litter.dam?.ed || '');
+    const jlppOk = /jlpp-n\/n/i.test(`${litter.sire?.details || ''} ${litter.dam?.details || ''}`);
+    const healthBadge = (sHdOk && dHdOk && sEdOk && dEdOk && jlppOk)
+      ? `<div style="margin-top:6px"><span class="pill pill--puppies">✓ Top-Gesundheitswerte (beide HD/ED-Frei &amp; JLPP-N/N)</span></div>`
+      : '';
+
     els.dialogLitterSummary.hidden = false;
     els.dialogLitterSummary.innerHTML = `
       <strong>Wurfplanung (${escapeHtml(litter.zuchtklasse || 'ADRK')}):</strong>
       ${escapeHtml(litter.sire.name)} × ${escapeHtml(litter.dam.name || 'Hündin')}<br>
-      Deckdatum: ${formatDateDE(litter.deckdatum)} · Erwarteter Wurf: <strong>${formatDateDE(litter.expectedBirth)}</strong> · Abgabe ca.: ${formatDateDE(litter.expectedHandover)}
+      Gedeckt: ${formatDateDE(litter.deckdatum)} · Geburt ca.: <strong>${formatDateDE(litter.expectedBirth)}</strong> · Auszug ab: ${formatDateDE(litter.expectedHandover)}
+      ${healthBadge}
     `;
   } else {
     els.dialogLitterSummary.hidden = true;
@@ -1002,6 +1026,12 @@ async function openContactDialog({ breeder, litter }) {
   const googleQ = encodeURIComponent(`Rottweiler Zwinger "${breeder.name}" ${breeder.ort}`);
   links.push(`<a class="btn btn--secondary btn--sm" href="${escapeHtml(googleMapsUrl(breeder))}" target="_blank" rel="noopener">🗺️ Google Maps Route ↗</a>`);
   links.push(`<a class="btn btn--secondary btn--sm" href="https://www.google.com/search?q=${googleQ}" target="_blank" rel="noopener">Google-Suche ↗</a>`);
+  if (litter?.sire?.name) {
+    links.push(`<a class="btn btn--secondary btn--sm" href="https://www.working-dog.com/search?q=${encodeURIComponent(litter.sire.name)}" target="_blank" rel="noopener">🐕 Working-Dog (Rüde) ↗</a>`);
+  }
+  if (litter?.dam?.name) {
+    links.push(`<a class="btn btn--secondary btn--sm" href="https://www.working-dog.com/search?q=${encodeURIComponent(litter.dam.name)}" target="_blank" rel="noopener">🐕 Working-Dog (Hündin) ↗</a>`);
+  }
 
   els.contactResults.innerHTML = links.join('');
 
