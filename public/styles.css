@@ -1434,9 +1434,15 @@ dialog.modal::backdrop {
 
 /* Abbreviation tooltips & Glossary */
 abbr.abbr-tip {
-  text-decoration: underline dotted var(--accent);
-  text-underline-offset: 2px;
+  text-decoration: none;
+  color: #e89b5a;
+  font-weight: 600;
   cursor: help;
+  transition: color 0.15s ease;
+}
+
+abbr.abbr-tip:hover {
+  color: var(--accent-hover);
 }
 
 .glossary-box {
