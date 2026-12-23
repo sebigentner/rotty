@@ -612,6 +612,23 @@ input:not([type="range"]):user-invalid {
   color: #f4b266;
 }
 
+.list-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.9rem;
+  background: var(--surface);
+  border-block-end: 1px solid var(--border);
+}
+
+.list-filter-row input {
+  flex: 1;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 0.4rem 0.65rem;
+}
+
 .cards-list {
   padding: 1rem;
   display: flex;

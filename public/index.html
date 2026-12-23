@@ -49,18 +49,10 @@
   <section class="toolbar" aria-label="Suche und Filter">
     <div class="toolbar__inner">
       <div class="search-pill">
-        <!-- 1. Textsuche -->
-        <label class="search-seg search-seg--grow">
-          <svg class="ico ico--accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input id="input-search" type="search" placeholder="Zwinger, Ort oder Hund suchen…" aria-label="Textsuche" />
-        </label>
-
-        <span class="search-divider" aria-hidden="true"></span>
-
-        <!-- 2. Ort & Umkreis -->
-        <div class="search-seg search-seg--loc">
+        <!-- 1. Ort & Umkreis -->
+        <div class="search-seg search-seg--loc search-seg--grow">
           <svg class="ico ico--accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-4-4-7-7.5-7-11a7 7 0 1 1 14 0c0 3.5-3 7-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-          <input id="input-location" type="text" placeholder="PLZ / Stadt" autocomplete="postal-code" aria-label="PLZ oder Stadt" />
+          <input id="input-location" type="text" placeholder="Umkreis ab PLZ oder Stadt…" autocomplete="postal-code" aria-label="Umkreis ab PLZ oder Stadt" />
           <select id="select-radius" aria-label="Umkreis">
             <option value="0">Ganz D/A/CH</option>
             <option value="25">25 km</option>
@@ -76,7 +68,7 @@
 
         <span class="search-divider" aria-hidden="true"></span>
 
-        <!-- 3. Zeitraum -->
+        <!-- 2. Zeitraum -->
         <div class="search-seg">
           <svg class="ico ico--accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
           <select id="select-timeframe" aria-label="Wurfzeitraum">
@@ -160,6 +152,11 @@
         <button type="button" class="tab" role="tab" aria-selected="false" data-tab="breeders">
           Züchter <span class="badge" id="count-breeders">0</span>
         </button>
+      </div>
+
+      <div class="list-filter-row">
+        <svg class="ico ico--muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="input-search" type="search" placeholder="Ergebnisse nach Zwinger, Hundename oder Zuchtklasse filtern…" aria-label="Ergebnisse filtern" />
       </div>
 
       <div id="panel-litters" class="tab-content is-active" role="tabpanel">
