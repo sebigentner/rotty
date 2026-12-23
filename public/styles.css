@@ -1061,19 +1061,69 @@ input:not([type="range"]):user-invalid {
 }
 
 .fav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
   background: var(--bg);
   border: 1px solid var(--border);
-  border-radius: 5px;
-  padding: 0.16rem 0.42rem;
-  font-size: 0.8rem;
+  border-radius: 6px;
+  padding: 0.22rem 0.45rem;
+  font-size: 0.82rem;
   cursor: pointer;
   color: var(--muted);
 }
 
 .fav-btn.is-fav {
   background: var(--accent-soft);
-  border-color: rgba(224, 138, 46, 0.45);
-  color: var(--accent);
+  border-color: rgba(212, 112, 34, 0.55);
+  color: #f4b266;
+}
+
+.rotty-fav-ico {
+  inline-size: 18px;
+  block-size: 18px;
+  flex-shrink: 0;
+}
+
+.rotty-fav-ico .rf-head,
+.rotty-fav-ico .rf-ears {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.rotty-fav-ico .rf-tan {
+  fill: var(--muted);
+}
+
+.rotty-fav-ico .rf-heart {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1.4;
+}
+
+.is-fav .rotty-fav-ico .rf-head,
+.pill-toggle:has(:checked) .rotty-fav-ico .rf-head {
+  fill: #1c1614;
+  stroke: var(--accent);
+}
+
+.is-fav .rotty-fav-ico .rf-ears,
+.pill-toggle:has(:checked) .rotty-fav-ico .rf-ears {
+  fill: #1c1614;
+  stroke: var(--accent);
+}
+
+.is-fav .rotty-fav-ico .rf-tan,
+.pill-toggle:has(:checked) .rotty-fav-ico .rf-tan {
+  fill: #e88435;
+}
+
+.is-fav .rotty-fav-ico .rf-heart,
+.pill-toggle:has(:checked) .rotty-fav-ico .rf-heart {
+  fill: #e5484d;
+  stroke: #e5484d;
 }
 
 /* Sources */

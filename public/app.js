@@ -326,6 +326,16 @@ function getLitterTagText(l) {
   ].filter(Boolean).join(' ');
 }
 
+function rottyFavSvg() {
+  return `<svg class="rotty-fav-ico" viewBox="0 0 24 24" aria-hidden="true">
+    <path class="rf-ears" d="M5 7L2 13c-.4 1.3.8 2.4 2 1.8L7 12M19 7l3 6c.4 1.3-.8 2.4-2 1.8L17 12"/>
+    <circle class="rf-head" cx="12" cy="12" r="7"/>
+    <circle class="rf-tan" cx="9.2" cy="9.4" r="1"/>
+    <circle class="rf-tan" cx="14.8" cy="9.4" r="1"/>
+    <path class="rf-heart" d="M12 16.6s-2.6-1.7-2.6-3.1c0-.8.6-1.3 1.3-1.3.5 0 1 .3 1.3.8.3-.5.8-.8 1.3-.8.7 0 1.3.5 1.3 1.3 0 1.4-2.6 3.1-2.6 3.1z"/>
+  </svg>`;
+}
+
 function googleMapsUrl(item) {
   const dest = (item.lat != null && item.lng != null)
     ? `${item.lat},${item.lng}`
@@ -612,7 +622,7 @@ function renderLitters(litters) {
           <span class="pill ${l.statusInfo.cls}">${escapeHtml(l.statusInfo.label)}</span>
           <span class="pill pill--adrk">${annotateAbbr(l.zuchtklasse || 'ADRK')}</span>
           ${distBadge}
-          <button type="button" class="fav-btn ${isFav ? 'is-fav' : ''}" aria-label="Als Favorit speichern" title="Favorit speichern">${isFav ? '★' : '☆'}</button>
+          <button type="button" class="fav-btn ${isFav ? 'is-fav' : ''}" aria-label="Als Favorit speichern" title="Favorit speichern">${rottyFavSvg()}</button>
         </div>
       </div>
 
@@ -713,7 +723,7 @@ function renderBreeders(breeders) {
           ${b.hasLitter ? '<span class="pill pill--expected">Wurfplanung</span>' : ''}
           ${b.adrkMember ? '<span class="pill pill--adrk">ADRK</span>' : ''}
           ${distBadge}
-          <button type="button" class="fav-btn ${isFav ? 'is-fav' : ''}" aria-label="Zur Merkliste">${isFav ? '★' : '☆'}</button>
+          <button type="button" class="fav-btn ${isFav ? 'is-fav' : ''}" aria-label="Zur Merkliste">${rottyFavSvg()}</button>
         </div>
       </div>
 
@@ -876,7 +886,7 @@ async function openContactDialog({ breeder, litter }) {
   const syncDialogFavBtn = () => {
     const active = favKey && state.favorites.has(favKey);
     els.btnDialogFav.classList.toggle('is-fav', Boolean(active));
-    els.btnDialogFav.textContent = active ? '★ Favorit' : '☆ Favorit';
+    els.btnDialogFav.innerHTML = `${rottyFavSvg()}<span>${active ? 'Favorit' : 'Merken'}</span>`;
   };
   syncDialogFavBtn();
   els.btnDialogFav.onclick = () => {
