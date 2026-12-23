@@ -150,6 +150,7 @@ body {
 .nav-link {
   display: inline-flex;
   align-items: center;
+  gap: 0.4rem;
   padding: 0.95rem 0.75rem;
   color: var(--muted);
   text-decoration: none;
@@ -161,12 +162,22 @@ body {
   white-space: nowrap;
 }
 
-.nav-link:hover {
+.nav-link .ico {
+  color: var(--muted);
+  transition: color 0.15s ease;
+}
+
+.nav-link:hover,
+.nav-link.is-active {
   color: var(--ink);
 }
 
+.nav-link:hover .ico,
+.nav-link.is-active .ico {
+  color: var(--accent);
+}
+
 .nav-link.is-active {
-  color: var(--ink);
   border-block-end-color: var(--accent);
 }
 
