@@ -253,14 +253,14 @@ input:not([type="range"]):user-invalid {
 }
 
 .search-pill {
-  flex: 1 1 560px;
+  flex: 0 1 auto;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   background: var(--surface-2);
   border: 1px solid var(--border);
   border-radius: 10px;
-  padding: 0.14rem 0.3rem;
+  padding: 0.12rem 0.25rem;
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
   transition: border-color 0.15s ease;
 }
@@ -273,16 +273,16 @@ input:not([type="range"]):user-invalid {
   display: flex;
   align-items: center;
   gap: 0.35rem;
-  padding: 0.1rem 0.5rem;
-  min-block-size: 32px;
+  padding: 0.08rem 0.45rem;
+  min-block-size: 30px;
 }
 
 .search-seg--grow {
-  flex: 1 1 210px;
+  flex: 0 1 auto;
 }
 
 .search-seg--loc input {
-  inline-size: 120px;
+  inline-size: 155px;
 }
 
 .search-seg input,
@@ -677,12 +677,13 @@ input:not([type="range"]):user-invalid {
 }
 
 .list-filter-row input {
-  flex: 1;
+  flex: 1 1 180px;
+  max-inline-size: 300px;
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: 7px;
-  padding: 0.32rem 0.6rem;
-  font-size: 0.86rem;
+  padding: 0.28rem 0.55rem;
+  font-size: 0.84rem;
 }
 
 .tag-filter-panel {
