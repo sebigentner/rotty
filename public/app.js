@@ -326,6 +326,13 @@ function getLitterTagText(l) {
   ].filter(Boolean).join(' ');
 }
 
+function googleMapsUrl(item) {
+  const dest = (item.lat != null && item.lng != null)
+    ? `${item.lat},${item.lng}`
+    : `${item.plz || ''} ${item.ort || ''}`.trim();
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(dest)}`;
+}
+
 function escapeHtml(str = '') {
   return String(str)
     .replace(/&/g, '&amp;')
@@ -549,8 +556,9 @@ function updateMap(breeders, litters) {
         <strong style="font-size:13px">${escapeHtml(b.name)}</strong><br>
         <span style="color:#8a94a6;font-size:12px">${escapeHtml(b.plz)} ${escapeHtml(b.ort)}${distText}</span>
         ${litterHtml}
-        <div style="margin-top:7px">
+        <div style="margin-top:7px;display:flex;gap:6px;flex-wrap:wrap">
           <button type="button" class="btn btn--primary btn--sm js-popup-contact">Kontakt &amp; Anfrage</button>
+          <a class="btn btn--sm" href="${escapeHtml(googleMapsUrl(b))}" target="_blank" rel="noopener">Route ↗</a>
         </div>
       </div>
     `;
@@ -638,6 +646,7 @@ function renderLitters(litters) {
       <div class="card__actions">
         <button type="button" class="btn btn--primary btn--sm js-contact"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Kontakt</button>
         ${l.lat != null ? '<button type="button" class="btn btn--sm js-map"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21c-4-4-7-7.5-7-11a7 7 0 1 1 14 0c0 3.5-3 7-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> Karte</button>' : ''}
+        <a class="btn btn--sm" href="${escapeHtml(googleMapsUrl(l))}" target="_blank" rel="noopener" title="Route in Google Maps öffnen">Google Maps ↗</a>
         <a class="btn btn--sm" href="${escapeHtml(l.adrkDeckakteUrl)}" target="_blank" rel="noopener">ADRK ↗</a>
         <a class="btn btn--sm" href="https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/?q=${encodeURIComponent(l.ort)}" target="_blank" rel="noopener">Tierwelt ↗</a>
       </div>
@@ -713,6 +722,7 @@ function renderBreeders(breeders) {
       <div class="card__actions">
         <button type="button" class="btn btn--primary btn--sm js-contact"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Kontakt</button>
         ${b.lat != null ? '<button type="button" class="btn btn--sm js-map"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21c-4-4-7-7.5-7-11a7 7 0 1 1 14 0c0 3.5-3 7-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> Karte</button>' : ''}
+        <a class="btn btn--sm" href="${escapeHtml(googleMapsUrl(b))}" target="_blank" rel="noopener" title="Route in Google Maps öffnen">Google Maps ↗</a>
         ${b.adrkUrl ? `<a class="btn btn--sm" href="${escapeHtml(b.adrkUrl)}" target="_blank" rel="noopener">ADRK ↗</a>` : ''}
         ${b.rottweilerDeUrl ? `<a class="btn btn--sm" href="${escapeHtml(b.rottweilerDeUrl)}" target="_blank" rel="noopener">Rottweiler.de ↗</a>` : ''}
       </div>
@@ -936,6 +946,7 @@ async function openContactDialog({ breeder, litter }) {
     links.push(`<a class="btn btn--secondary btn--sm" href="${escapeHtml(breeder.rottweilerDeUrl)}" target="_blank" rel="noopener">Rottweiler.de Visitenkarte ↗</a>`);
   }
   const googleQ = encodeURIComponent(`Rottweiler Zwinger "${breeder.name}" ${breeder.ort}`);
+  links.push(`<a class="btn btn--secondary btn--sm" href="${escapeHtml(googleMapsUrl(breeder))}" target="_blank" rel="noopener">🗺️ Google Maps Route ↗</a>`);
   links.push(`<a class="btn btn--secondary btn--sm" href="https://www.google.com/search?q=${googleQ}" target="_blank" rel="noopener">Google-Suche ↗</a>`);
 
   els.contactResults.innerHTML = links.join('');
