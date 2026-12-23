@@ -176,7 +176,7 @@ const TOOLTIP_RULES = [
 function annotateAbbr(rawText = '') {
   let html = escapeHtml(rawText);
   for (const [regex, title] of TOOLTIP_RULES) {
-    html = html.replace(regex, match => `<abbr class="abbr-tip" title="${escapeHtml(title)}">${match}</abbr>`);
+    html = html.replace(regex, match => `<abbr class="abbr-tip" data-tip="${escapeHtml(title)}" aria-label="${escapeHtml(title)}" tabindex="0">${match}</abbr>`);
   }
   return html;
 }
@@ -216,8 +216,8 @@ function renderHealthBubbles(hd, ed, details = '') {
 
   return `<div class="tag-bubbles">${tokens.map(tok => {
     const { cls, title } = getTagMeta(tok);
-    const titleAttr = title ? ` title="${escapeHtml(title)}"` : '';
-    return `<span class="tag-bubble ${cls}"${titleAttr}>${escapeHtml(tok)}</span>`;
+    const tipAttr = title ? ` data-tip="${escapeHtml(title)}" aria-label="${escapeHtml(title)}" tabindex="0"` : '';
+    return `<span class="tag-bubble ${cls}"${tipAttr}>${escapeHtml(tok)}</span>`;
   }).join('')}</div>`;
 }
 

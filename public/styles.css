@@ -848,6 +848,33 @@ abbr.abbr-tip {
   color: var(--muted);
 }
 
+/* Instant CSS Tooltips (works immediately on hover/focus in Chrome) */
+[data-tip] {
+  position: relative;
+}
+
+[data-tip]:hover::after,
+[data-tip]:focus-visible::after {
+  content: attr(data-tip);
+  position: absolute;
+  inset-block-end: calc(100% + 6px);
+  inset-inline-start: 0;
+  z-index: 100;
+  inline-size: max-content;
+  max-inline-size: 260px;
+  padding: 0.38rem 0.58rem;
+  border-radius: 6px;
+  background: #07090c;
+  color: var(--ink);
+  border: 1px solid var(--accent);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.35;
+  white-space: normal;
+  pointer-events: none;
+}
+
 /* Health / Exam / Title Tag Bubbles */
 .tag-bubbles {
   display: flex;
