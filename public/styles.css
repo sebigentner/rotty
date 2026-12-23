@@ -355,6 +355,10 @@ input:not([type="range"]):user-invalid {
 }
 
 .search-seg--loc input {
+  inline-size: 135px;
+}
+
+.search-seg--text input {
   inline-size: 155px;
 }
 

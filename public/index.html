@@ -44,13 +44,13 @@
     </div>
   </header>
 
-  <div class="toolbar" role="search" aria-label="Standort- und Zeitraumsuche">
+  <div class="toolbar" role="search" aria-label="Suche und Filter">
     <div class="toolbar__inner">
       <div class="search-pill">
         <!-- 1. Ort & Umkreis -->
-        <div class="search-seg search-seg--loc search-seg--grow">
+        <div class="search-seg search-seg--loc">
           <svg class="ico ico--accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-4-4-7-7.5-7-11a7 7 0 1 1 14 0c0 3.5-3 7-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-          <input id="input-location" type="text" placeholder="Umkreis ab PLZ oder Stadt…" autocomplete="postal-code" aria-label="Umkreis ab PLZ oder Stadt" />
+          <input id="input-location" type="text" placeholder="PLZ / Stadt…" autocomplete="postal-code" aria-label="Umkreis ab PLZ oder Stadt" />
           <select id="select-radius" aria-label="Umkreis">
             <option value="0">Ganz D/A/CH</option>
             <option value="25">25 km</option>
@@ -77,9 +77,17 @@
             <option value="custom">Eigener Zeitraum…</option>
           </select>
         </div>
+
+        <span class="search-divider" aria-hidden="true"></span>
+
+        <!-- 3. Textsuche -->
+        <div class="search-seg search-seg--text">
+          <svg class="ico ico--muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="input-search" type="search" placeholder="Zwinger, Hund…" aria-label="Ergebnisse filtern" />
+        </div>
       </div>
 
-      <!-- 4. Merkliste & Weitere Filter -->
+      <!-- 4. Rechts auf derselben Horizontalen: Favoriten, Tags, Filter -->
       <div class="toolbar__right">
         <label class="pill-toggle" title="Nur Favoriten anzeigen">
           <input type="checkbox" id="chk-only-favs" />
@@ -88,6 +96,23 @@
           </svg>
           <strong id="fav-count">0</strong>
         </label>
+
+        <details class="tag-filter-panel">
+          <summary class="pill-btn">
+            <span>Tags</span>
+            <span id="active-tags-count" class="badge">0</span>
+          </summary>
+          <div class="tag-filter-popover">
+            <div class="tag-visibility-bar" role="group" aria-label="Tag-Kategorien in Ergebnissen anzeigen">
+              <span class="tag-filter-cat">Auf Karten:</span>
+              <label class="toggle"><input type="checkbox" class="js-cat-vis" value="health" checked /><span>Gesundheit</span></label>
+              <label class="toggle"><input type="checkbox" class="js-cat-vis" value="sport" checked /><span>Prüfungen</span></label>
+              <label class="toggle"><input type="checkbox" class="js-cat-vis" value="title" checked /><span>Titel</span></label>
+              <label class="toggle"><input type="checkbox" class="js-cat-vis" value="other" checked /><span>Sonstige</span></label>
+            </div>
+            <div id="tag-filter-groups" class="tag-filter-groups"></div>
+          </div>
+        </details>
 
         <details class="more-filters">
           <summary class="pill-btn">
@@ -160,27 +185,6 @@
           <span>Züchter</span>
           <span class="badge" id="count-breeders">0</span>
         </button>
-      </div>
-
-      <div class="list-filter-row">
-        <svg class="ico ico--muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input id="input-search" type="search" placeholder="Zwinger, Hund oder Zuchtklasse…" aria-label="Ergebnisse filtern" />
-        <details class="tag-filter-panel">
-          <summary class="tag-filter-summary">
-            <span>Tags</span>
-            <span id="active-tags-count" class="badge">0</span>
-          </summary>
-          <div class="tag-filter-popover">
-            <div class="tag-visibility-bar" role="group" aria-label="Tag-Kategorien in Ergebnissen anzeigen">
-              <span class="tag-filter-cat">Auf Karten:</span>
-              <label class="toggle"><input type="checkbox" class="js-cat-vis" value="health" checked /><span>Gesundheit</span></label>
-              <label class="toggle"><input type="checkbox" class="js-cat-vis" value="sport" checked /><span>Prüfungen</span></label>
-              <label class="toggle"><input type="checkbox" class="js-cat-vis" value="title" checked /><span>Titel</span></label>
-              <label class="toggle"><input type="checkbox" class="js-cat-vis" value="other" checked /><span>Sonstige</span></label>
-            </div>
-            <div id="tag-filter-groups" class="tag-filter-groups"></div>
-          </div>
-        </details>
       </div>
 
       <div id="panel-litters" class="tab-content is-active" role="tabpanel">
