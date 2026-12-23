@@ -973,12 +973,14 @@ async function runRadiusSearch() {
   const q = els.inputLocation.value.trim();
   if (!q) {
     state.center = null;
-    els.radiusStatus.textContent = 'Kein Umkreis aktiv – zeige ganz Deutschland.';
-    els.radiusStatus.classList.remove('is-active');
+    if (els.radiusStatus) {
+      els.radiusStatus.textContent = 'Kein Umkreis aktiv';
+      els.radiusStatus.classList.remove('is-active');
+    }
     render();
     return;
   }
-  els.radiusStatus.textContent = 'Suche Standort…';
+  if (els.radiusStatus) els.radiusStatus.textContent = 'Suche Standort…';
   try {
     let geo = null;
     const res = await fetch(`/api/geocode?q=${encodeURIComponent(q)}`).catch(() => null);
@@ -999,18 +1001,22 @@ async function runRadiusSearch() {
       }
     }
     if (!geo) {
-      els.radiusStatus.textContent = 'Ort oder PLZ nicht gefunden.';
-      els.radiusStatus.classList.remove('is-active');
+      if (els.radiusStatus) {
+        els.radiusStatus.textContent = 'Ort oder PLZ nicht gefunden.';
+        els.radiusStatus.classList.remove('is-active');
+      }
       return;
     }
     state.center = geo;
     const r = Number(els.selectRadius.value);
-    els.radiusStatus.textContent = r > 0 ? `Aktiv: ${r} km um ${geo.label}` : `Sortiert nach Entfernung zu ${geo.label}`;
-    els.radiusStatus.classList.add('is-active');
+    if (els.radiusStatus) {
+      els.radiusStatus.textContent = r > 0 ? `Aktiv: ${r} km um ${geo.label}` : `Sortiert nach Entfernung zu ${geo.label}`;
+      els.radiusStatus.classList.add('is-active');
+    }
     render();
     map.setView([geo.lat, geo.lng], r > 0 && r <= 50 ? 9 : 8);
   } catch {
-    els.radiusStatus.textContent = 'Standortsuche fehlgeschlagen.';
+    if (els.radiusStatus) els.radiusStatus.textContent = 'Standortsuche fehlgeschlagen.';
   }
 }
 
@@ -1034,24 +1040,15 @@ els.inputLocation.addEventListener('input', () => {
 });
 
 els.btnGeolocate.addEventListener('click', () => {
-  if (!navigator.geolocation) {
-    els.radiusStatus.textContent = 'Browser unterstützt keine Standortabfrage.';
-    return;
-  }
-  els.radiusStatus.textContent = 'Ermittle deinen Standort…';
+  if (!navigator.geolocation) return;
   navigator.geolocation.getCurrentPosition(
     pos => {
       state.center = { lat: pos.coords.latitude, lng: pos.coords.longitude, label: 'Mein Standort' };
       els.inputLocation.value = 'Mein Standort';
-      const r = Number(els.selectRadius.value);
-      els.radiusStatus.textContent = `Aktiv: ${r > 0 ? `${r} km` : 'Sortiert'} um deinen Standort`;
-      els.radiusStatus.classList.add('is-active');
       render();
       map.setView([state.center.lat, state.center.lng], 8);
     },
-    () => {
-      els.radiusStatus.textContent = 'Standortzugriff verweigert – bitte PLZ eingeben.';
-    }
+    () => {}
   );
 });
 
@@ -1059,8 +1056,6 @@ els.btnReset.addEventListener('click', () => {
   state.center = null;
   els.inputLocation.value = '';
   els.selectRadius.value = '100';
-  els.radiusStatus.textContent = 'Kein Umkreis aktiv – zeige ganz Deutschland.';
-  els.radiusStatus.classList.remove('is-active');
   els.inputSearch.value = '';
   els.selectCountry.value = '';
   els.selectState.value = '';
@@ -1216,10 +1211,6 @@ function detectUserLocationOnLoad() {
         lng: pos.coords.longitude,
         label: 'Mein Standort'
       };
-      if (!state.center) {
-        els.radiusStatus.textContent = 'Entfernung ab deinem aktuellen Standort (ganz D/A/CH)';
-        els.radiusStatus.classList.add('is-active');
-      }
       render();
     },
     () => {
