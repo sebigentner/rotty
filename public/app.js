@@ -20,6 +20,7 @@ const els = {
   btnSync: document.getElementById('btn-sync'),
   inputLocation: document.getElementById('input-location'),
   selectRadius: document.getElementById('select-radius'),
+  radiusValue: document.getElementById('radius-value'),
   btnGeolocate: document.getElementById('btn-geolocate'),
   radiusStatus: document.getElementById('radius-status'),
   selectTimeframe: document.getElementById('select-timeframe'),
@@ -799,7 +800,10 @@ async function restoreSearchPrefs() {
     applyPreset('upcoming');
     return;
   }
-  if (saved.radius) els.selectRadius.value = saved.radius;
+  if (saved.radius != null) {
+    els.selectRadius.value = saved.radius;
+    updateRadiusLabel();
+  }
   if (saved.country) els.selectCountry.value = saved.country;
   if (saved.timeframe && els.selectTimeframe) {
     els.selectTimeframe.value = saved.timeframe;
@@ -1036,8 +1040,22 @@ if (els.selectTimeframe) {
   });
 }
 
-// Auto-trigger radius search when radius changes or location input finishes
+function updateRadiusLabel() {
+  if (!els.radiusValue) return;
+  const r = Number(els.selectRadius.value);
+  els.radiusValue.textContent = r > 0 ? `${r} km` : 'Alle';
+}
+
+// Auto-trigger radius search when radius slider moves or location input finishes
+els.selectRadius.addEventListener('input', () => {
+  updateRadiusLabel();
+  if (state.center) {
+    saveSearchPrefs();
+    render();
+  }
+});
 els.selectRadius.addEventListener('change', () => {
+  updateRadiusLabel();
   if (els.inputLocation.value.trim()) runRadiusSearch();
   else render();
 });
@@ -1138,6 +1156,7 @@ els.btnReset.addEventListener('click', () => {
   state.center = null;
   els.inputLocation.value = '';
   els.selectRadius.value = '100';
+  updateRadiusLabel();
   els.inputSearch.value = '';
   els.selectCountry.value = '';
   els.selectState.value = '';

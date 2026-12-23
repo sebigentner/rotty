@@ -374,8 +374,31 @@ input:not([type="range"]):user-invalid {
   flex: 0 1 auto;
 }
 
-.search-seg--loc input {
-  inline-size: 135px;
+.search-seg--loc input[type="text"] {
+  inline-size: 120px;
+}
+
+.radius-slider-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.radius-slider-wrap input[type="range"] {
+  inline-size: 86px;
+  padding: 0;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.radius-value {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink);
+  min-inline-size: 48px;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
 }
 
 .search-seg--text input {
