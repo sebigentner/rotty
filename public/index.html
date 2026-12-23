@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
   <header class="topbar">
     <div class="topbar__inner">
       <a href="./" class="brand" style="text-decoration:none;color:inherit">
@@ -39,7 +40,7 @@
     </div>
   </header>
 
-  <section class="toolbar" aria-label="Suche und Filter">
+  <div class="toolbar" role="search" aria-label="Standort- und Zeitraumsuche">
     <div class="toolbar__inner">
       <div class="search-pill">
         <!-- 1. Ort & Umkreis -->
@@ -123,14 +124,14 @@
       <span class="sep">–</span>
       <input id="input-date-to" type="date" aria-label="Bis" />
     </div>
-  </section>
+  </div>
 
   <div class="mobile-view-bar" role="group" aria-label="Ansicht wechseln">
     <button type="button" class="mobile-view-btn is-active" data-mobile-view="list">📋 Liste</button>
     <button type="button" class="mobile-view-btn" data-mobile-view="map">🗺️ Karte</button>
   </div>
 
-  <main class="workspace">
+  <main id="main-content" tabindex="-1" class="workspace">
     <section class="map-panel" aria-label="Karte">
       <div id="map" class="map-canvas"></div>
       <div class="map-legend">
@@ -205,9 +206,9 @@
 
       <div class="inquiry-section">
         <div class="inquiry-form-grid">
-          <label>Name <input type="text" id="inq-name" placeholder="Max Mustermann" /></label>
-          <label>Wohnort <input type="text" id="inq-city" placeholder="80331 München" /></label>
-          <label>Telefon <input type="tel" id="inq-phone" placeholder="0170 1234567" /></label>
+          <label for="inq-name">Name <input type="text" id="inq-name" autocomplete="name" placeholder="Max Mustermann" /></label>
+          <label for="inq-city">Wohnort <input type="text" id="inq-city" autocomplete="address-level2" placeholder="80331 München" /></label>
+          <label for="inq-phone">Telefon <input type="tel" id="inq-phone" autocomplete="tel" placeholder="0170 1234567" /></label>
           <label>Wohnsituation
             <select id="inq-housing">
               <option value="Haus mit eingezäuntem Garten">Haus mit Garten</option>
