@@ -41,6 +41,7 @@ jobs:
         run: node scripts/check-alerts.mjs
 
       - name: Commit updated data if changed
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
