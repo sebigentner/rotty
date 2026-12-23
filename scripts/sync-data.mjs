@@ -177,75 +177,116 @@ async function scrapeAdrkDeckakte() {
     const yyyy = d.getUTCFullYear();
     candidates.push(`${mm}.${yyyy}`);
   }
-  let html = '';
-  let usedPeriod = '';
+
+  const byId = new Map();
+  const usedPeriods = [];
+
   for (const period of candidates) {
+    let html = '';
     try {
       const url = `https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=${period}`;
       const text = await fetchText(url);
       if (text.includes('tabcol')) {
         html = text;
-        usedPeriod = period;
-        break;
+        usedPeriods.push(period);
       }
     } catch {
-      // try next period
+      continue;
+    }
+    if (!html) continue;
+
+    const rows = [...html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)];
+    for (const row of rows) {
+      const tds = [...row[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map(m => m[1]);
+      if (tds.length < 16) continue;
+      const zuchtklasse = stripTags(tds[0]);
+      const deckdatum = parseGermanDate(stripTags(tds[1]));
+      if (!deckdatum) continue;
+
+      const ruede = stripTags(tds[2]);
+      const ruedeZb = stripTags(tds[3]);
+      const ruedeHd = stripTags(tds[4]);
+      const ruedeEd = stripTags(tds[5]);
+      const ruedeDetails = stripTags(tds[6]);
+
+      const huendin = stripTags(tds[7]);
+      const huendinZb = stripTags(tds[8]);
+      const huendinHd = stripTags(tds[9]);
+      const huendinEd = stripTags(tds[10]);
+      const huendinDetails = stripTags(tds[11]);
+
+      const plz = stripTags(tds[12]).replace(/\D/g, '');
+      const ort = stripTags(tds[13]);
+      const country = parseCountry(stripTags(tds[14]));
+      const kontaktId = tds[15].match(/id=['"](\d+)['"]/)?.[1] || null;
+      const meldeMonat = stripTags(tds[16] || '');
+
+      if (!country || !/^\d{4,5}$/.test(plz)) continue;
+      if (/spermaversand/i.test(zuchtklasse) && !huendin) continue;
+
+      const expectedBirth = addDays(deckdatum, 63);
+      const expectedHandover = addDays(expectedBirth, 56);
+      const id = `adrk-${deckdatum}-${country}-${plz}-${ruedeZb || huendinZb || byId.size}`;
+
+      if (!byId.has(id)) {
+        byId.set(id, {
+          id,
+          source: 'adrk.de',
+          country,
+          zuchtklasse,
+          deckdatum,
+          expectedBirth,
+          expectedHandover,
+          meldeMonat,
+          sire: { name: ruede, zbNr: ruedeZb, hd: ruedeHd, ed: ruedeEd, details: ruedeDetails },
+          dam: { name: huendin, zbNr: huendinZb, hd: huendinHd, ed: huendinEd, details: huendinDetails },
+          plz,
+          ort,
+          kontaktId,
+          adrkDeckakteUrl: `https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=${period}`
+        });
+      }
     }
   }
-  if (!html) return { litters: [], usedPeriod: '' };
+  return { litters: [...byId.values()], usedPeriod: usedPeriods.join(', ') };
+}
 
-  const rows = [...html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)];
-  const litters = [];
-  for (const row of rows) {
-    const tds = [...row[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map(m => m[1]);
-    if (tds.length < 16) continue;
-    const zuchtklasse = stripTags(tds[0]);
-    const deckdatumRaw = stripTags(tds[1]);
-    const deckdatum = parseGermanDate(deckdatumRaw);
-    if (!deckdatum) continue;
-
-    const ruede = stripTags(tds[2]);
-    const ruedeZb = stripTags(tds[3]);
-    const ruedeHd = stripTags(tds[4]);
-    const ruedeEd = stripTags(tds[5]);
-    const ruedeDetails = stripTags(tds[6]);
-
-    const huendin = stripTags(tds[7]);
-    const huendinZb = stripTags(tds[8]);
-    const huendinHd = stripTags(tds[9]);
-    const huendinEd = stripTags(tds[10]);
-    const huendinDetails = stripTags(tds[11]);
-
-    const plz = stripTags(tds[12]).replace(/\D/g, '');
-    const ort = stripTags(tds[13]);
-    const country = parseCountry(stripTags(tds[14]));
-    const kontaktId = tds[15].match(/id=['"](\d+)['"]/)?.[1] || null;
-    const meldeMonat = stripTags(tds[16] || '');
-
-    if (!country || !/^\d{4,5}$/.test(plz)) continue;
-    if (/spermaversand/i.test(zuchtklasse) && !huendin) continue;
-
-    const expectedBirth = addDays(deckdatum, 63);
-    const expectedHandover = addDays(expectedBirth, 56);
-
-    litters.push({
-      id: `adrk-${deckdatum}-${country}-${plz}-${ruedeZb || huendinZb || litters.length}`,
-      source: 'adrk.de',
-      country,
-      zuchtklasse,
-      deckdatum,
-      expectedBirth,
-      expectedHandover,
-      meldeMonat,
-      sire: { name: ruede, zbNr: ruedeZb, hd: ruedeHd, ed: ruedeEd, details: ruedeDetails },
-      dam: { name: huendin, zbNr: huendinZb, hd: huendinHd, ed: huendinEd, details: huendinDetails },
-      plz,
-      ort,
-      kontaktId,
-      adrkDeckakteUrl: `https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=${usedPeriod}`
-    });
+async function scrapeSrcDeckakte() {
+  const url = 'https://www.rottweilerhunde-club.ch/zucht/deckmeldungen';
+  try {
+    const html = await fetchText(url);
+    const main = html.match(/<main[\s\S]*?<\/main>/i)?.[0] || html;
+    const text = stripTags(main);
+    const pattern = /Deckdatum\s+(\d{2}\.\d{2}\.\d{4})\s+Hündin\s+(.+?)\s*\(\s*([^)]+)\s*\)\s+Erw\.\s*Wurfdatum\s+(\d{2}\.\d{2}\.\d{4})\s+Rüde\s+(.+?)\s*\(\s*([^)]+)\s*\)\s+Züchter\s+(.+?)\s+(\d{4})\s+([^\d\n]{2,40})/gi;
+    const litters = [];
+    for (const m of text.matchAll(pattern)) {
+      const deckdatum = parseGermanDate(m[1]);
+      const expectedBirth = parseGermanDate(m[4]) || addDays(deckdatum, 63);
+      if (!deckdatum) continue;
+      const expectedHandover = addDays(expectedBirth, 56);
+      const plz = m[8];
+      const ort = m[9].trim();
+      litters.push({
+        id: `src-${deckdatum}-CH-${plz}-${m[6].replace(/\s+/g, '')}`,
+        source: 'rottweilerhunde-club.ch',
+        country: 'CH',
+        zuchtklasse: 'SRC / SKG',
+        deckdatum,
+        expectedBirth,
+        expectedHandover,
+        sire: { name: m[5].trim(), zbNr: m[6].trim(), hd: '', ed: '', details: '' },
+        dam: { name: m[2].trim(), zbNr: m[3].trim(), hd: '', ed: '', details: '' },
+        breederName: m[7].trim(),
+        plz,
+        ort,
+        adrkDeckakteUrl: url
+      });
+    }
+    return litters;
+  } catch (err) {
+    console.warn('SRC (CH) Deckmeldungen nicht erreichbar:', err.message);
+    return [];
   }
-  return { litters, usedPeriod };
 }
 
 function mergeBreeders(adrkList, rwList) {
@@ -436,18 +477,20 @@ function linkLittersToBreeders(litters, breeders) {
 export async function runSync() {
   await fs.mkdir(DATA_DIR, { recursive: true });
   console.log('Lade Daten von adrk.de und rottweiler.de...');
-  const [adrkBreeders, rwBreeders, deckData] = await Promise.all([
+  const [adrkBreeders, rwBreeders, deckData, srcLitters] = await Promise.all([
     scrapeAdrkBreeders(),
     scrapeRottweilerDeBreeders(),
-    scrapeAdrkDeckakte()
+    scrapeAdrkDeckakte(),
+    scrapeSrcDeckakte()
   ]);
 
-  console.log(`Gefunden: ${adrkBreeders.length} ADRK-Züchter, ${rwBreeders.length} rottweiler.de-Einträge, ${deckData.litters.length} deutsche Deckakte.`);
+  const allLitters = [...deckData.litters, ...srcLitters];
+  console.log(`Gefunden: ${adrkBreeders.length} ADRK-Züchter, ${rwBreeders.length} rottweiler.de-Einträge, ${deckData.litters.length} ADRK-Deckakte, ${srcLitters.length} SRC-Deckakte (CH).`);
 
   const breeders = mergeBreeders(adrkBreeders, rwBreeders);
   const allEntries = [
     ...breeders.map(b => ({ country: b.country || 'DE', plz: b.plz })),
-    ...deckData.litters.map(l => ({ country: l.country || 'DE', plz: l.plz }))
+    ...allLitters.map(l => ({ country: l.country || 'DE', plz: l.plz }))
   ];
   const plzCache = await geocodePlzs(allEntries, path.join(DATA_DIR, 'plz-cache.json'));
 
@@ -461,7 +504,7 @@ export async function runSync() {
     }
   }
 
-  for (const l of deckData.litters) {
+  for (const l of allLitters) {
     const cacheKey = (l.country && l.country !== 'DE') ? `${l.country}:${l.plz}` : l.plz;
     const geo = plzCache[cacheKey];
     if (geo) {
@@ -472,27 +515,28 @@ export async function runSync() {
   }
 
   await enrichBreederContacts(breeders);
-  linkLittersToBreeders(deckData.litters, breeders);
+  linkLittersToBreeders(allLitters, breeders);
 
   const meta = {
     syncedAt: new Date().toISOString(),
     breederCount: breeders.length,
-    litterCount: deckData.litters.length,
+    litterCount: allLitters.length,
     deckaktePeriod: deckData.usedPeriod,
     sources: [
       { name: 'ADRK e.V.', url: 'https://adrk.de/index.php/de/' },
       { name: 'Rottweiler.de', url: 'https://www.rottweiler.de/rottweiler-zuechter-und-welpen-in-deutschland/' },
+      { name: 'SRC Schweiz', url: 'https://www.rottweilerhunde-club.ch/zucht/deckmeldungen' },
       { name: 'Deine-Tierwelt (Direktsuche)', url: 'https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/' }
     ]
   };
 
   await Promise.all([
     fs.writeFile(path.join(DATA_DIR, 'breeders.json'), JSON.stringify(breeders, null, 2), 'utf8'),
-    fs.writeFile(path.join(DATA_DIR, 'litters.json'), JSON.stringify(deckData.litters, null, 2), 'utf8'),
+    fs.writeFile(path.join(DATA_DIR, 'litters.json'), JSON.stringify(allLitters, null, 2), 'utf8'),
     fs.writeFile(path.join(DATA_DIR, 'meta.json'), JSON.stringify(meta, null, 2), 'utf8')
   ]);
 
-  console.log(`Fertig! ${breeders.length} Züchter & ${deckData.litters.length} Deckakte/Wurfplanungen gespeichert.`);
+  console.log(`Fertig! ${breeders.length} Züchter & ${allLitters.length} Deckakte/Wurfplanungen gespeichert.`);
   return meta;
 }
 

@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-23T22:01:43.924Z",
+  "syncedAt": "2026-12-23T22:02:12.232Z",
   "breederCount": 303,
   "litterCount": 282,
-  "deckaktePeriod": "12.2026",
+  "deckaktePeriod": "12.2026, 11.2026, 10.2026",
   "sources": [
     {
       "name": "ADRK e.V.",
@@ -11,6 +11,10 @@
     {
       "name": "Rottweiler.de",
       "url": "https://www.rottweiler.de/rottweiler-zuechter-und-welpen-in-deutschland/"
+    },
+    {
+      "name": "SRC Schweiz",
+      "url": "https://www.rottweilerhunde-club.ch/zucht/deckmeldungen"
     },
     {
       "name": "Deine-Tierwelt (Direktsuche)",

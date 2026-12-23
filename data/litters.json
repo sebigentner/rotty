@@ -9083,37 +9083,6 @@
     "rottweilerDeUrl": null
   },
   {
-    "id": "adrk-2026-09-21-DE-49740-134191",
-    "source": "adrk.de",
-    "country": "DE",
-    "zuchtklasse": "Einfachzucht",
-    "deckdatum": "2026-09-21",
-    "expectedBirth": "2026-11-23",
-    "expectedHandover": "2027-01-18",
-    "meldeMonat": "09.2026",
-    "sire": {
-      "name": "YODA VOM HAUSE NEUBRAND",
-      "zbNr": "134191",
-      "hd": "HD-Frei",
-      "ed": "ED-Frei",
-      "details": "JLPP-N/N BH"
-    },
-    "dam": {
-      "name": "WANJA VON HOHENSCHRAMBERG",
-      "zbNr": "140598",
-      "hd": "HD +/-",
-      "ed": "ED-Frei",
-      "details": "DT.JGD.(ADRK)-CH JLPP-N/N(*) IPO/IGP I BH"
-    },
-    "plz": "49740",
-    "ort": "Haselünne",
-    "kontaktId": "52864",
-    "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
-    "lat": 52.6776,
-    "lng": 7.4734,
-    "bundesland": "Niedersachsen"
-  },
-  {
     "id": "adrk-2026-11-09-DE-56237-136065",
     "source": "adrk.de",
     "country": "DE",
@@ -9621,5 +9590,38 @@
     "breederName": "vom Rheiderland",
     "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3068-vom-rheiderland",
     "rottweilerDeUrl": null
+  },
+  {
+    "id": "src-2026-10-29-CH-5636-SHSB800547",
+    "source": "rottweilerhunde-club.ch",
+    "country": "CH",
+    "zuchtklasse": "SRC / SKG",
+    "deckdatum": "2026-10-29",
+    "expectedBirth": "2026-12-30",
+    "expectedHandover": "2027-02-24",
+    "sire": {
+      "name": "Artus vom Schwingerhuus",
+      "zbNr": "SHSB 800547",
+      "hd": "",
+      "ed": "",
+      "details": ""
+    },
+    "dam": {
+      "name": "Umbra vom Schwingerhuus",
+      "zbNr": "SHSB 779314",
+      "hd": "",
+      "ed": "",
+      "details": ""
+    },
+    "breederName": "vom Schwingerhuus",
+    "plz": "5636",
+    "ort": "Benzenschwil",
+    "adrkDeckakteUrl": "https://www.rottweilerhunde-club.ch/zucht/deckmeldungen",
+    "lat": 47.2466,
+    "lng": 8.3646,
+    "bundesland": "Kanton Aargau",
+    "breederId": "br-CH-5636-schwingerhuus",
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7518-vom-schwingerhuus/"
   }
 ]
