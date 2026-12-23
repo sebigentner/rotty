@@ -57,15 +57,20 @@
 <body>
   <header class="topbar">
     <div class="topbar__inner">
-      <div class="brand">
+      <a href="./" class="brand" style="text-decoration:none;color:inherit">
         <svg class="brand__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
           <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
         </svg>
-        <h1 class="brand__title">RottyAtlas <span class="brand__tag">Glossar</span></h1>
-      </div>
+        <h1 class="brand__title">RottyAtlas <span class="brand__tag">DACH</span></h1>
+      </a>
       <div class="topbar__right">
-        <a href="./" class="btn btn--primary">← Zurück zur Karte</a>
+        <nav class="topbar__nav" aria-label="Hauptnavigation">
+          <a href="./" class="btn btn--ghost">Karte &amp; Würfe</a>
+          <a href="ratgeber.html" class="btn btn--ghost">Ratgeber &amp; Recht</a>
+          <a href="glossar.html" class="btn btn--primary" aria-current="page">Glossar</a>
+          <a href="quellen.html" class="btn btn--ghost">Quellen</a>
+        </nav>
       </div>
     </div>
   </header>

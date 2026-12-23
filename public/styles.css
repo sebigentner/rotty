@@ -98,6 +98,13 @@ body {
   flex-wrap: wrap;
 }
 
+.topbar__nav {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
 .stats {
   display: flex;
   align-items: center;
