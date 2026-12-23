@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glossar – RottyAtlas DE</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .glossary-page {
+      max-inline-size: 1100px;
+      margin-inline: auto;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .glossary-search {
+      display: flex;
+      gap: 0.6rem;
+      align-items: center;
+    }
+    .glossary-search input {
+      flex: 1;
+      max-inline-size: 420px;
+    }
+    .glossary-section h2 {
+      margin: 0 0 0.65rem;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+    .glossary-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+      gap: 0.7rem;
+    }
+    .glossary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.28rem;
+    }
+    .glossary-card strong {
+      font-size: 1rem;
+      color: var(--ink);
+    }
+    .glossary-card span {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="brand">
+        <svg class="brand__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <h1 class="brand__title">RottyAtlas <span class="brand__tag">Glossar</span></h1>
+      </div>
+      <div class="topbar__right">
+        <a href="./" class="btn btn--primary">← Zurück zur Karte</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="glossary-page">
+    <div class="glossary-search">
+      <input id="q" type="search" placeholder="Abkürzung oder Begriff suchen (z. B. JLPP, IGP, ZTP)…" aria-label="Glossar durchsuchen" autofocus />
+    </div>
+    <div id="content"></div>
+  </main>
+
+  <script>
+    const SECTIONS = [
+      {
+        title: 'Gesundheit & Gentests',
+        items: [
+          ['HD-Frei', 'Hüftgelenksdysplasie: frei (A) – bestmögliches Röntgenergebnis.'],
+          ['HD +/-', 'Hüftgelenksdysplasie: Übergangsform (B) – leichte Abweichung, zur Zucht zugelassen.'],
+          ['ED-Frei', 'Ellbogendysplasie: frei – keine Anzeichen von Gelenkveränderungen.'],
+          ['ED +/-', 'Ellbogendysplasie: Grenzfall – leichte Abweichung.'],
+          ['JLPP-N/N (*)', 'Juvenile Laryngeale Paralyse & Polyneuropathie: reinerbig frei (kein Träger; Welpen können nicht erkranken).'],
+          ['JLPP-N/m', 'JLPP-Anlageträger: selbst gesund, darf nur mit N/N verpaart werden.'],
+          ['LEMP-N/N / N/m', 'Leukoenzephalomyelopathie-Gentest: N/N = frei, N/m = Anlageträger.'],
+          ['NAD-N/N / N/m', 'Neuroaxonale Dystrophie-Gentest: N/N = frei, N/m = Anlageträger.']
+        ]
+      },
+      {
+        title: 'Prüfungen & Ausbildung',
+        items: [
+          ['BH', 'Begleithundeprüfung – Grundgehorsam & Verkehrssicherheit (Basis für alle weiteren Prüfungen).'],
+          ['AD / IAD', 'Ausdauerprüfung – 20 km Laufen neben dem Fahrrad inkl. Konditionskontrolle.'],
+          ['IPO / IGP (I–III)', 'Internationale Gebrauchshundeprüfung in Fährte, Unterordnung und Schutzdienst (Stufe III = höchste Stufe).'],
+          ['FH / IFH', 'Fährtenhundeprüfung – anspruchsvolle, lange Fährtenarbeit.'],
+          ['BGH / IBGH', 'Begleithunde- bzw. Internationale Begleithundeprüfung (Unterordnung).'],
+          ['ZTP', 'Zuchttauglichkeitsprüfung – Überprüfung von Wesen, Schussfestigkeit und Körperbau im ADRK.'],
+          ['Gek.b. (Datum)', 'Gekört bis … – höchste Zuchtzulassung im ADRK für herausragende Wesens- und Formwertqualität.']
+        ]
+      },
+      {
+        title: 'Zuchtklassen, Verbände & Titel',
+        items: [
+          ['ADRK', 'Allgemeiner Deutscher Rottweiler-Klub e.V. – einziger im VDH/FCI anerkannter Rassezuchtverein in Deutschland.'],
+          ['ZB / ZB-Nr.', 'Zuchtbuchnummer – eindeutige Registrierungsnummer jedes ADRK/VDH-Rottweilers.'],
+          ['Einfachzucht (EZ)', 'Beide Elterntiere haben die ZTP und erfüllen alle Gesundheitsvorgaben.'],
+          ['Gebrauchshundzucht (GZ)', 'Mindestens ein Elternteil hat eine bestandene IGP/IPO-Prüfung.'],
+          ['Körzucht (KZ)', 'Beide Elterntiere sind gekört.'],
+          ['Leistungszucht (KLZ)', 'Kör- und Leistungszucht – höchste Zuchtklasse im ADRK (Körung + Leistungsprüfungen).'],
+          ['DT.(ADRK)-CH / VDH-CH', 'Deutscher Champion (ADRK bzw. VDH) auf Ausstellungen; „JGD“ = Jugend-Champion.'],
+          ['KS / BS / WS / IFR-WW', 'Klubsieger (KS), Bundessieger (BS), Weltsieger (WS), IFR-Weltsieger (IFR-WW).'],
+          ['KJS / WJS / EJS', 'Klub-Jugendsieger (KJS), Welt-Jugendsieger (WJS), Europa-Jugendsieger (EJS).'],
+          ['LDM / DM-IPO', 'Landesmeisterschaft / Deutsche Meisterschaft im Hundesport (IGP/IPO).']
+        ]
+      }
+    ];
+
+    const content = document.getElementById('content');
+    const qInput = document.getElementById('q');
+
+    function render() {
+      const q = qInput.value.trim().toLowerCase();
+      content.innerHTML = SECTIONS.map(sec => {
+        const filtered = sec.items.filter(([k, v]) => !q || k.toLowerCase().includes(q) || v.toLowerCase().includes(q));
+        if (!filtered.length) return '';
+        return `
+          <section class="glossary-section">
+            <h2>${sec.title}</h2>
+            <div class="glossary-cards">
+              ${filtered.map(([k, v]) => `<article class="glossary-card"><strong>${k}</strong><span>${v}</span></article>`).join('')}
+            </div>
+          </section>
+        `;
+      }).join('') || '<p class="tool-hint">Keine passenden Einträge gefunden.</p>';
+    }
+
+    qInput.addEventListener('input', render);
+    render();
+  </script>
+</body>
+</html>

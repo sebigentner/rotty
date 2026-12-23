@@ -1,0 +1,1892 @@
+{
+  "12355": {
+    "lat": 52.5167,
+    "lng": 13.4,
+    "ort": "Berlin",
+    "bundesland": "Berlin"
+  },
+  "12487": {
+    "lat": 52.5167,
+    "lng": 13.4,
+    "ort": "Berlin",
+    "bundesland": "Berlin"
+  },
+  "12623": {
+    "lat": 52.5167,
+    "lng": 13.4,
+    "ort": "Berlin",
+    "bundesland": "Berlin"
+  },
+  "13059": {
+    "lat": 52.5695,
+    "lng": 13.5171,
+    "ort": "Berlin",
+    "bundesland": "Berlin"
+  },
+  "14542": {
+    "lat": 52.3271,
+    "lng": 12.6625,
+    "ort": "Kloster Lehnin",
+    "bundesland": "Brandenburg"
+  },
+  "14778": {
+    "lat": 52.3271,
+    "lng": 12.6625,
+    "ort": "Kloster Lehnin",
+    "bundesland": "Brandenburg"
+  },
+  "14822": {
+    "lat": 52.1975,
+    "lng": 12.7851,
+    "ort": "Linthe",
+    "bundesland": "Brandenburg"
+  },
+  "14943": {
+    "lat": 52.15,
+    "lng": 12.9667,
+    "ort": "Lühsdorf",
+    "bundesland": "Brandenburg"
+  },
+  "15306": {
+    "lat": 52.4677,
+    "lng": 14.3455,
+    "ort": "Lietzen",
+    "bundesland": "Brandenburg"
+  },
+  "15741": {
+    "lat": 52.25,
+    "lng": 13.65,
+    "ort": "Bestensee",
+    "bundesland": "Brandenburg"
+  },
+  "15749": {
+    "lat": 52.2833,
+    "lng": 13.55,
+    "ort": "Ragow",
+    "bundesland": "Brandenburg"
+  },
+  "15806": {
+    "lat": 52.1667,
+    "lng": 13.4167,
+    "ort": "Kummersdorf-Alexanderdorf",
+    "bundesland": "Brandenburg"
+  },
+  "15827": {
+    "lat": 52.3333,
+    "lng": 13.4,
+    "ort": "Blankenfelde",
+    "bundesland": "Brandenburg"
+  },
+  "15831": {
+    "lat": 52.3667,
+    "lng": 13.4667,
+    "ort": "Selchow",
+    "bundesland": "Brandenburg"
+  },
+  "15859": {
+    "lat": 52.15,
+    "lng": 13.9167,
+    "ort": "Kehrigk",
+    "bundesland": "Brandenburg"
+  },
+  "15913": {
+    "lat": 51.9833,
+    "lng": 14.2,
+    "ort": "Mochow",
+    "bundesland": "Brandenburg"
+  },
+  "16230": {
+    "lat": 52.7274,
+    "lng": 13.723,
+    "ort": "Sydower Fließ",
+    "bundesland": "Brandenburg"
+  },
+  "16259": {
+    "lat": 52.7826,
+    "lng": 13.9351,
+    "ort": "Falkenberg",
+    "bundesland": "Brandenburg"
+  },
+  "16321": {
+    "lat": 52.6007,
+    "lng": 13.5162,
+    "ort": "Lindenberg",
+    "bundesland": "Brandenburg"
+  },
+  "16348": {
+    "lat": 52.85,
+    "lng": 13.6,
+    "ort": "Marienwerder",
+    "bundesland": "Brandenburg"
+  },
+  "16727": {
+    "lat": 52.5833,
+    "lng": 13.3167,
+    "ort": "Oberkrämer",
+    "bundesland": "Brandenburg"
+  },
+  "16833": {
+    "lat": 52.85,
+    "lng": 12.7667,
+    "ort": "Fehrbellin Walchow",
+    "bundesland": "Brandenburg"
+  },
+  "17153": {
+    "lat": 53.7,
+    "lng": 12.9,
+    "ort": "Reuterstadt Stavenhagen",
+    "bundesland": "Mecklenburg-Vorpommern"
+  },
+  "17159": {
+    "lat": 53.8667,
+    "lng": 12.8167,
+    "ort": "Wagun",
+    "bundesland": "Mecklenburg-Vorpommern"
+  },
+  "17358": {
+    "lat": 53.6667,
+    "lng": 14.0333,
+    "ort": "Torgelow-Holländerei",
+    "bundesland": "Mecklenburg-Vorpommern"
+  },
+  "17379": {
+    "lat": 53.7333,
+    "lng": 13.8333,
+    "ort": "Neuendorf A",
+    "bundesland": "Mecklenburg-Vorpommern"
+  },
+  "18334": {
+    "lat": 54.1333,
+    "lng": 12.5833,
+    "ort": "Schulenberg",
+    "bundesland": "Mecklenburg-Vorpommern"
+  },
+  "18586": {
+    "lat": 54.3791,
+    "lng": 13.6742,
+    "ort": "Sellin",
+    "bundesland": "Mecklenburg-Vorpommern"
+  },
+  "19089": {
+    "lat": 53.5833,
+    "lng": 11.65,
+    "ort": "Crivitz",
+    "bundesland": "Mecklenburg-Vorpommern"
+  },
+  "21614": {
+    "lat": 53.466,
+    "lng": 9.6912,
+    "ort": "Buxtehude",
+    "bundesland": "Niedersachsen"
+  },
+  "21762": {
+    "lat": 53.806,
+    "lng": 8.9162,
+    "ort": "Otterndorf",
+    "bundesland": "Niedersachsen"
+  },
+  "23626": {
+    "lat": 53.95,
+    "lng": 10.7333,
+    "ort": "Ratekau",
+    "bundesland": "Schleswig-Holstein"
+  },
+  "23730": {
+    "lat": 54.1333,
+    "lng": 10.8333,
+    "ort": "Altenkrempe",
+    "bundesland": "Schleswig-Holstein"
+  },
+  "23824": {
+    "lat": 54.05,
+    "lng": 10.3167,
+    "ort": "Tensfeld",
+    "bundesland": "Schleswig-Holstein"
+  },
+  "24223": {
+    "lat": 54.286,
+    "lng": 10.2212,
+    "ort": "Raisdorf",
+    "bundesland": "Schleswig-Holstein"
+  },
+  "24376": {
+    "lat": 54.6656,
+    "lng": 9.9363,
+    "ort": "Kappeln",
+    "bundesland": "Schleswig-Holstein"
+  },
+  "24589": {
+    "lat": 54.2,
+    "lng": 9.85,
+    "ort": "Ellerdorf",
+    "bundesland": "Schleswig-Holstein"
+  },
+  "25451": {
+    "lat": 53.7293,
+    "lng": 9.9128,
+    "ort": "Quickborn",
+    "bundesland": "Schleswig-Holstein"
+  },
+  "25767": {
+    "lat": 54.1667,
+    "lng": 9.25,
+    "ort": "Arkebek",
+    "bundesland": "Schleswig-Holstein"
+  },
+  "25782": {
+    "lat": 54.2167,
+    "lng": 9.35,
+    "ort": "Süderdorf",
+    "bundesland": "Schleswig-Holstein"
+  },
+  "26129": {
+    "lat": 3403,
+    "lng": 53.1547,
+    "ort": "Oldenburg (Oldenburg)",
+    "bundesland": "Niedersachsen"
+  },
+  "26133": {
+    "lat": 3403,
+    "lng": 53.1156,
+    "ort": "Oldenburg (Oldenburg)",
+    "bundesland": "Niedersachsen"
+  },
+  "26197": {
+    "lat": 52.9204,
+    "lng": 8.2237,
+    "ort": "Großenkneten",
+    "bundesland": "Niedersachsen"
+  },
+  "26209": {
+    "lat": 53.0167,
+    "lng": 8.35,
+    "ort": "Hatten",
+    "bundesland": "Niedersachsen"
+  },
+  "26340": {
+    "lat": 53.4022,
+    "lng": 7.9645,
+    "ort": "Zetel",
+    "bundesland": "Niedersachsen"
+  },
+  "26409": {
+    "lat": 53.597,
+    "lng": 7.7438,
+    "ort": "Wittmund Blersum",
+    "bundesland": "Niedersachsen"
+  },
+  "26427": {
+    "lat": 53.597,
+    "lng": 7.6454,
+    "ort": "Dunum",
+    "bundesland": "Niedersachsen"
+  },
+  "26446": {
+    "lat": 53.4529,
+    "lng": 7.8402,
+    "ort": "Friedeburg",
+    "bundesland": "Niedersachsen"
+  },
+  "26670": {
+    "lat": 53.3056,
+    "lng": 7.7512,
+    "ort": "Uplengen",
+    "bundesland": "Niedersachsen"
+  },
+  "26810": {
+    "lat": 53.15,
+    "lng": 7.4667,
+    "ort": "Westoverledingen",
+    "bundesland": "Niedersachsen"
+  },
+  "26831": {
+    "lat": 53.15,
+    "lng": 7.2667,
+    "ort": "Boen",
+    "bundesland": "Niedersachsen"
+  },
+  "26871": {
+    "lat": 53.0769,
+    "lng": 7.3997,
+    "ort": "Papenburg",
+    "bundesland": "Niedersachsen"
+  },
+  "27367": {
+    "lat": 53.1333,
+    "lng": 9.2167,
+    "ort": "Reeßum",
+    "bundesland": "Niedersachsen"
+  },
+  "27404": {
+    "lat": 53.35,
+    "lng": 9.2333,
+    "ort": "Seedorf",
+    "bundesland": "Niedersachsen"
+  },
+  "27412": {
+    "lat": 53.1833,
+    "lng": 9.15,
+    "ort": "Vorwerk",
+    "bundesland": "Niedersachsen"
+  },
+  "27628": {
+    "lat": 53.3667,
+    "lng": 8.5333,
+    "ort": "Sandstedt",
+    "bundesland": "Niedersachsen"
+  },
+  "27777": {
+    "lat": 53.0635,
+    "lng": 8.5557,
+    "ort": "Ganderkesee",
+    "bundesland": "Niedersachsen"
+  },
+  "27801": {
+    "lat": 52.9333,
+    "lng": 8.3833,
+    "ort": "Dötlingen",
+    "bundesland": "Niedersachsen"
+  },
+  "31556": {
+    "lat": 52.4193,
+    "lng": 9.2732,
+    "ort": "Wölpinghausen Schmalenbruch-Windhorn",
+    "bundesland": "Niedersachsen"
+  },
+  "31675": {
+    "lat": 52.2644,
+    "lng": 9.0626,
+    "ort": "Bückeburg Bückeburg",
+    "bundesland": "Niedersachsen"
+  },
+  "31848": {
+    "lat": 52.1976,
+    "lng": 9.45,
+    "ort": "Bad Münder am Deister",
+    "bundesland": "Niedersachsen"
+  },
+  "32312": {
+    "lat": 52.3141,
+    "lng": 8.626,
+    "ort": "Lübbecke",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "32457": {
+    "lat": 52.2489,
+    "lng": 8.9276,
+    "ort": "Porta Westfalica",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "32832": {
+    "lat": 51.911,
+    "lng": 8.7473,
+    "ort": "Augustdorf",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "33397": {
+    "lat": 51.8149,
+    "lng": 8.4278,
+    "ort": "Rietberg",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "35094": {
+    "lat": 50.8619,
+    "lng": 8.6976,
+    "ort": "Lahntal",
+    "bundesland": "Hessen"
+  },
+  "35789": {
+    "lat": 50.4128,
+    "lng": 8.3917,
+    "ort": "Weilmünster",
+    "bundesland": "Hessen"
+  },
+  "37115": {
+    "lat": 51.5158,
+    "lng": 10.2385,
+    "ort": "Duderstadt",
+    "bundesland": "Niedersachsen"
+  },
+  "37445": {
+    "lat": 51.5833,
+    "lng": 10.6167,
+    "ort": "Walkenried",
+    "bundesland": "Niedersachsen"
+  },
+  "38170": {
+    "lat": 52.1333,
+    "lng": 10.7833,
+    "ort": "Schöppenstedt",
+    "bundesland": "Niedersachsen"
+  },
+  "38550": {
+    "lat": 52.4336,
+    "lng": 10.5865,
+    "ort": "Isenbüttel",
+    "bundesland": "Niedersachsen"
+  },
+  "38723": {
+    "lat": 51.9073,
+    "lng": 10.1661,
+    "ort": "Seesen",
+    "bundesland": "Niedersachsen"
+  },
+  "38820": {
+    "lat": 51.8883,
+    "lng": 11.0572,
+    "ort": "Halberstadt",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "38871": {
+    "lat": 51.8667,
+    "lng": 10.6833,
+    "ort": "Ilsenburg",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "38899": {
+    "lat": 51.6833,
+    "lng": 10.7833,
+    "ort": "Trautenstein",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "39110": {
+    "lat": 15003,
+    "lng": 52.1263,
+    "ort": "Magdeburg",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "39116": {
+    "lat": 15003,
+    "lng": 52.0819,
+    "ort": "Magdeburg",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "39164": {
+    "lat": 52.058,
+    "lng": 11.4254,
+    "ort": "Wanzleben",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "39340": {
+    "lat": 52.3006,
+    "lng": 11.4303,
+    "ort": "Haldensleben",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "39365": {
+    "lat": 52.1333,
+    "lng": 11.1833,
+    "ort": "Wormsdorf",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "39443": {
+    "lat": 51.8583,
+    "lng": 11.6833,
+    "ort": "Löbnitz",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "40670": {
+    "lat": 51.2734,
+    "lng": 6.6484,
+    "ort": "Meerbusch",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "40764": {
+    "lat": 51.1102,
+    "lng": 6.9604,
+    "ort": "Langenfeld",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "41468": {
+    "lat": 51.1646,
+    "lng": 6.7519,
+    "ort": "Neuss",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "41836": {
+    "lat": 51.049,
+    "lng": 6.226,
+    "ort": "Hückelhoven",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "41844": {
+    "lat": 51.15,
+    "lng": 6.2667,
+    "ort": "Wegberg",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "42551": {
+    "lat": 51.3434,
+    "lng": 7.0594,
+    "ort": "Velbert",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "42579": {
+    "lat": 51.3167,
+    "lng": 6.9667,
+    "ort": "Heiligenhaus",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "42657": {
+    "lat": 5122,
+    "lng": 51.1532,
+    "ort": "Solingen",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "44357": {
+    "lat": 5913,
+    "lng": 51.5161,
+    "ort": "Dortmund",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "44388": {
+    "lat": 5913,
+    "lng": 51.501,
+    "ort": "Dortmund",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "44797": {
+    "lat": 5911,
+    "lng": 51.4285,
+    "ort": "Bochum",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "44892": {
+    "lat": 5911,
+    "lng": 51.4745,
+    "ort": "Bochum",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "45711": {
+    "lat": 51.6436,
+    "lng": 7.3338,
+    "ort": "Datteln",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "46240": {
+    "lat": 5512,
+    "lng": 51.5167,
+    "ort": "Bottrop",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "46286": {
+    "lat": 51.7376,
+    "lng": 7.0067,
+    "ort": "Dorsten",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "46348": {
+    "lat": 51.7667,
+    "lng": 6.85,
+    "ort": "Raesfeld",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "46569": {
+    "lat": 51.65,
+    "lng": 6.7833,
+    "ort": "Hünxe",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "47269": {
+    "lat": 5112,
+    "lng": 51.36,
+    "ort": "Duisburg",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "47443": {
+    "lat": 51.4542,
+    "lng": 6.6679,
+    "ort": "Moers",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "47447": {
+    "lat": 51.45,
+    "lng": 6.65,
+    "ort": "Moers",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "47506": {
+    "lat": 51.45,
+    "lng": 6.55,
+    "ort": "Neukirchen-Vluyn",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "47546": {
+    "lat": 51.7333,
+    "lng": 6.3,
+    "ort": "Kalkar",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "47608": {
+    "lat": 51.5203,
+    "lng": 6.34,
+    "ort": "Geldern",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "47803": {
+    "lat": 5114,
+    "lng": 51.3516,
+    "ort": "Krefeld",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "47804": {
+    "lat": 5114,
+    "lng": 51.3037,
+    "ort": "Krefeld",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "47929": {
+    "lat": 51.3451,
+    "lng": 6.35,
+    "ort": "Grefrath",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "48153": {
+    "lat": 5515,
+    "lng": 51.9268,
+    "ort": "Münster",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "48527": {
+    "lat": 52.4491,
+    "lng": 7.0518,
+    "ort": "Nordhorn",
+    "bundesland": "Niedersachsen"
+  },
+  "48653": {
+    "lat": 51.9312,
+    "lng": 7.1714,
+    "ort": "Coesfeld",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "48703": {
+    "lat": 51.9814,
+    "lng": 6.9346,
+    "ort": "Stadtlohn",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "49163": {
+    "lat": 52.3585,
+    "lng": 8.3046,
+    "ort": "Bohmte",
+    "bundesland": "Niedersachsen"
+  },
+  "49324": {
+    "lat": 52.1977,
+    "lng": 8.3389,
+    "ort": "Melle",
+    "bundesland": "Niedersachsen"
+  },
+  "49393": {
+    "lat": 52.6589,
+    "lng": 8.225,
+    "ort": "Lohne (Oldenburg)",
+    "bundesland": "Niedersachsen"
+  },
+  "49401": {
+    "lat": 52.5167,
+    "lng": 8.2,
+    "ort": "Damme",
+    "bundesland": "Niedersachsen"
+  },
+  "49459": {
+    "lat": 52.5333,
+    "lng": 8.35,
+    "ort": "Lembruch",
+    "bundesland": "Niedersachsen"
+  },
+  "49565": {
+    "lat": 52.4031,
+    "lng": 7.9883,
+    "ort": "Bramsche",
+    "bundesland": "Niedersachsen"
+  },
+  "49593": {
+    "lat": 52.5518,
+    "lng": 7.9453,
+    "ort": "Bersenbrück",
+    "bundesland": "Niedersachsen"
+  },
+  "49681": {
+    "lat": 52.95,
+    "lng": 8.0167,
+    "ort": "Garrel",
+    "bundesland": "Niedersachsen"
+  },
+  "49740": {
+    "lat": 52.6776,
+    "lng": 7.4734,
+    "ort": "Haselünne",
+    "bundesland": "Niedersachsen"
+  },
+  "49811": {
+    "lat": 52.5167,
+    "lng": 7.3167,
+    "ort": "Lingen",
+    "bundesland": "Niedersachsen"
+  },
+  "49824": {
+    "lat": 52.5833,
+    "lng": 6.9333,
+    "ort": "Ringe",
+    "bundesland": "Niedersachsen"
+  },
+  "50129": {
+    "lat": 50.9741,
+    "lng": 6.6794,
+    "ort": "Bergheim",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "50171": {
+    "lat": 50.8791,
+    "lng": 6.6939,
+    "ort": "Kerpen",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "50259": {
+    "lat": 50.9734,
+    "lng": 6.7984,
+    "ort": "Pulheim",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "50767": {
+    "lat": 5315,
+    "lng": 51.0049,
+    "ort": "Köln",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "52074": {
+    "lat": 50.7479,
+    "lng": 6.0486,
+    "ort": "Aachen",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "52156": {
+    "lat": 50.5608,
+    "lng": 6.2569,
+    "ort": "Monschau",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "52249": {
+    "lat": 50.8237,
+    "lng": 6.2675,
+    "ort": "Eschweiler",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "52382": {
+    "lat": 50.866,
+    "lng": 6.4346,
+    "ort": "Niederzier",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "52457": {
+    "lat": 50.8924,
+    "lng": 6.2746,
+    "ort": "Aldenhoven",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "53547": {
+    "lat": 50.55,
+    "lng": 7.3,
+    "ort": "Dattenberg",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "53859": {
+    "lat": 50.8001,
+    "lng": 7.049,
+    "ort": "Niederkassel",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "53881": {
+    "lat": 50.6272,
+    "lng": 6.8478,
+    "ort": "Euskirchen",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "53945": {
+    "lat": 50.4333,
+    "lng": 6.65,
+    "ort": "Blankenheim",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "54597": {
+    "lat": 50.1333,
+    "lng": 6.3167,
+    "ort": "Strickscheid",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "54662": {
+    "lat": 49.95,
+    "lng": 6.6333,
+    "ort": "Philippsheim",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "55411": {
+    "lat": 49.9596,
+    "lng": 7.9194,
+    "ort": "Bingen am Rhein",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "56237": {
+    "lat": 50.4667,
+    "lng": 7.65,
+    "ort": "Sessenbach",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "56564": {
+    "lat": 50.4326,
+    "lng": 7.463,
+    "ort": "Neuwied",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "56567": {
+    "lat": 50.4565,
+    "lng": 7.4693,
+    "ort": "Neuwied",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "56575": {
+    "lat": 50.4088,
+    "lng": 7.4751,
+    "ort": "Weißenthurm",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "56599": {
+    "lat": 50.45,
+    "lng": 7.3833,
+    "ort": "Leutesdorf",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "56637": {
+    "lat": 50.4,
+    "lng": 7.4,
+    "ort": "Plaidt",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "56865": {
+    "lat": 50.0167,
+    "lng": 7.3,
+    "ort": "Panzweiler",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "57339": {
+    "lat": 50.9833,
+    "lng": 8.2667,
+    "ort": "Erndtebrück",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "57635": {
+    "lat": 50.7167,
+    "lng": 7.55,
+    "ort": "Weyerbusch",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "58285": {
+    "lat": 51.3264,
+    "lng": 7.3559,
+    "ort": "Gevelsberg",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "58644": {
+    "lat": 51.3246,
+    "lng": 7.6968,
+    "ort": "Iserlohn",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "59394": {
+    "lat": 51.7333,
+    "lng": 7.5333,
+    "ort": "Nordkirchen",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "61389": {
+    "lat": 50.2868,
+    "lng": 8.4608,
+    "ort": "Schmitten",
+    "bundesland": "Hessen"
+  },
+  "63543": {
+    "lat": 50.2,
+    "lng": 8.9833,
+    "ort": "Neuberg",
+    "bundesland": "Hessen"
+  },
+  "64823": {
+    "lat": 49.8678,
+    "lng": 8.9339,
+    "ort": "Groß-Umstadt",
+    "bundesland": "Hessen"
+  },
+  "65366": {
+    "lat": 50.0056,
+    "lng": 7.9793,
+    "ort": "Geisenheim",
+    "bundesland": "Hessen"
+  },
+  "65558": {
+    "lat": 50.4167,
+    "lng": 7.9333,
+    "ort": "Eppenrod",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "66539": {
+    "lat": 49.3366,
+    "lng": 7.2192,
+    "ort": "Neunkirchen/Saar",
+    "bundesland": "Saarland"
+  },
+  "66540": {
+    "lat": 49.367,
+    "lng": 7.184,
+    "ort": "Neunkirchen/Saar",
+    "bundesland": "Saarland"
+  },
+  "66578": {
+    "lat": 49.3667,
+    "lng": 7.1333,
+    "ort": "Schiffweiler",
+    "bundesland": "Saarland"
+  },
+  "66589": {
+    "lat": 49.35,
+    "lng": 7.05,
+    "ort": "Merchweiler",
+    "bundesland": "Saarland"
+  },
+  "66625": {
+    "lat": 49.5759,
+    "lng": 7.0808,
+    "ort": "Nohfelden",
+    "bundesland": "Saarland"
+  },
+  "66663": {
+    "lat": 49.4471,
+    "lng": 6.6312,
+    "ort": "Merzig",
+    "bundesland": "Saarland"
+  },
+  "66892": {
+    "lat": 49.3833,
+    "lng": 7.4333,
+    "ort": "Bruchmühlbach-Miesau",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "66919": {
+    "lat": 49.35,
+    "lng": 7.5833,
+    "ort": "Obernheim-Kirchenarnbach",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "66953": {
+    "lat": 7317,
+    "lng": 49.2149,
+    "ort": "Pirmasens",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "66981": {
+    "lat": 49.2167,
+    "lng": 7.7,
+    "ort": "Münchweiler an der Rodalb",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67069": {
+    "lat": 7314,
+    "lng": 49.5235,
+    "ort": "Ludwigshafen am Rhein",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67071": {
+    "lat": 7314,
+    "lng": 49.489,
+    "ort": "Ludwigshafen am Rhein",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67133": {
+    "lat": 49.4881,
+    "lng": 8.2917,
+    "ort": "Maxdorf",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67346": {
+    "lat": 7318,
+    "lng": 49.3228,
+    "ort": "Speyer",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67360": {
+    "lat": 49.2539,
+    "lng": 8.3386,
+    "ort": "Lingenfeld",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67363": {
+    "lat": 49.2508,
+    "lng": 8.2694,
+    "ort": "Lustadt",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67368": {
+    "lat": 49.2492,
+    "lng": 8.3244,
+    "ort": "Westheim",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67374": {
+    "lat": 49.3167,
+    "lng": 8.3408,
+    "ort": "Hanhofen",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67435": {
+    "lat": 7316,
+    "lng": 49.3567,
+    "ort": "Neustadt an der Weinstraße",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67459": {
+    "lat": 49.3806,
+    "lng": 8.3039,
+    "ort": "Böhl-Iggelheim",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67551": {
+    "lat": 7319,
+    "lng": 49.6163,
+    "ort": "Worms",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67657": {
+    "lat": 7312,
+    "lng": 49.4495,
+    "ort": "Kaiserslautern",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67678": {
+    "lat": 49.5,
+    "lng": 7.85,
+    "ort": "Mehlingen",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67697": {
+    "lat": 49.5,
+    "lng": 7.7667,
+    "ort": "Otterberg",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67705": {
+    "lat": 49.3667,
+    "lng": 7.7667,
+    "ort": "Trippstadt",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67714": {
+    "lat": 49.2833,
+    "lng": 7.6667,
+    "ort": "Waldfischbach-Burgalben",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "67735": {
+    "lat": 49.5167,
+    "lng": 7.7167,
+    "ort": "Mehlbach",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "68794": {
+    "lat": 49.2739,
+    "lng": 8.4717,
+    "ort": "Oberhausen-Rheinhausen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "69198": {
+    "lat": 49.4706,
+    "lng": 8.6604,
+    "ort": "Schriesheim",
+    "bundesland": "Baden-Württemberg"
+  },
+  "69483": {
+    "lat": 49.57,
+    "lng": 8.8317,
+    "ort": "Wald-Michelbach",
+    "bundesland": "Hessen"
+  },
+  "71409": {
+    "lat": 48.8687,
+    "lng": 9.3554,
+    "ort": "Schwaikheim",
+    "bundesland": "Baden-Württemberg"
+  },
+  "71665": {
+    "lat": 48.9354,
+    "lng": 8.9606,
+    "ort": "Vaihingen an der Enz",
+    "bundesland": "Baden-Württemberg"
+  },
+  "72178": {
+    "lat": 48.5,
+    "lng": 8.5667,
+    "ort": "Waldachtal",
+    "bundesland": "Baden-Württemberg"
+  },
+  "72275": {
+    "lat": 48.3436,
+    "lng": 8.3998,
+    "ort": "Alpirsbach",
+    "bundesland": "Baden-Württemberg"
+  },
+  "72280": {
+    "lat": 48.45,
+    "lng": 8.5,
+    "ort": "Dornstetten",
+    "bundesland": "Baden-Württemberg"
+  },
+  "72297": {
+    "lat": 48.5919,
+    "lng": 8.4178,
+    "ort": "Seewald",
+    "bundesland": "Baden-Württemberg"
+  },
+  "72364": {
+    "lat": 48.15,
+    "lng": 8.8667,
+    "ort": "Obernheim",
+    "bundesland": "Baden-Württemberg"
+  },
+  "72458": {
+    "lat": 48.2135,
+    "lng": 9.0263,
+    "ort": "Albstadt",
+    "bundesland": "Baden-Württemberg"
+  },
+  "72582": {
+    "lat": 48.5247,
+    "lng": 9.4623,
+    "ort": "Grabenstetten",
+    "bundesland": "Baden-Württemberg"
+  },
+  "72587": {
+    "lat": 48.4962,
+    "lng": 9.5148,
+    "ort": "Römerstein",
+    "bundesland": "Baden-Württemberg"
+  },
+  "72813": {
+    "lat": 48.4833,
+    "lng": 9.3167,
+    "ort": "Sankt Johann",
+    "bundesland": "Baden-Württemberg"
+  },
+  "73434": {
+    "lat": 48.8333,
+    "lng": 10.1,
+    "ort": "Aalen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "73479": {
+    "lat": 48.9623,
+    "lng": 10.1545,
+    "ort": "Ellwangen (Jagst)",
+    "bundesland": "Baden-Württemberg"
+  },
+  "73566": {
+    "lat": 48.75,
+    "lng": 9.9833,
+    "ort": "Bartholomä",
+    "bundesland": "Baden-Württemberg"
+  },
+  "74172": {
+    "lat": 49.1902,
+    "lng": 9.2192,
+    "ort": "Neckarsulm",
+    "bundesland": "Baden-Württemberg"
+  },
+  "74193": {
+    "lat": 49.1419,
+    "lng": 9.042,
+    "ort": "Schwaigern",
+    "bundesland": "Baden-Württemberg"
+  },
+  "74382": {
+    "lat": 49.0469,
+    "lng": 9.19,
+    "ort": "Neckarwestheim",
+    "bundesland": "Baden-Württemberg"
+  },
+  "74599": {
+    "lat": 49.2167,
+    "lng": 10.0667,
+    "ort": "Wallhausen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "74613": {
+    "lat": 49.2012,
+    "lng": 9.5022,
+    "ort": "Öhringen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "74740": {
+    "lat": 49.4044,
+    "lng": 9.3902,
+    "ort": "Adelsheim",
+    "bundesland": "Baden-Württemberg"
+  },
+  "74858": {
+    "lat": 49.3569,
+    "lng": 8.9869,
+    "ort": "Aglasterhausen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "74918": {
+    "lat": 49.2331,
+    "lng": 8.7705,
+    "ort": "Angelbachtal",
+    "bundesland": "Baden-Württemberg"
+  },
+  "75196": {
+    "lat": 48.95,
+    "lng": 8.5833,
+    "ort": "Remchingen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "75245": {
+    "lat": 48.9667,
+    "lng": 8.7,
+    "ort": "Neulingen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "75248": {
+    "lat": 48.9667,
+    "lng": 8.75,
+    "ort": "Ölbronn-Dürrn",
+    "bundesland": "Baden-Württemberg"
+  },
+  "75331": {
+    "lat": 48.8333,
+    "lng": 8.65,
+    "ort": "Engelsbrand",
+    "bundesland": "Baden-Württemberg"
+  },
+  "75365": {
+    "lat": 48.708,
+    "lng": 8.7529,
+    "ort": "Calw",
+    "bundesland": "Baden-Württemberg"
+  },
+  "75378": {
+    "lat": 48.7667,
+    "lng": 8.7333,
+    "ort": "Bad Liebenzell",
+    "bundesland": "Baden-Württemberg"
+  },
+  "76139": {
+    "lat": 49.0047,
+    "lng": 8.3858,
+    "ort": "Karlsruhe",
+    "bundesland": "Baden-Württemberg"
+  },
+  "76297": {
+    "lat": 49.0967,
+    "lng": 8.4896,
+    "ort": "Stutensee",
+    "bundesland": "Baden-Württemberg"
+  },
+  "76307": {
+    "lat": 48.9167,
+    "lng": 8.5,
+    "ort": "Karlsbad",
+    "bundesland": "Baden-Württemberg"
+  },
+  "76448": {
+    "lat": 48.9386,
+    "lng": 8.274,
+    "ort": "Durmersheim",
+    "bundesland": "Baden-Württemberg"
+  },
+  "76661": {
+    "lat": 49.2189,
+    "lng": 8.4405,
+    "ort": "Philippsburg",
+    "bundesland": "Baden-Württemberg"
+  },
+  "76761": {
+    "lat": 49.1557,
+    "lng": 8.283,
+    "ort": "Rülzheim",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "76764": {
+    "lat": 49.1181,
+    "lng": 8.2781,
+    "ort": "Rheinzabern",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "76774": {
+    "lat": 49.1333,
+    "lng": 8.35,
+    "ort": "Leimersheim",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "76872": {
+    "lat": 49.1211,
+    "lng": 8.1414,
+    "ort": "Steinweiler",
+    "bundesland": "Rheinland-Pfalz"
+  },
+  "78056": {
+    "lat": 48.0667,
+    "lng": 8.45,
+    "ort": "Villingen-Schwenningen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "78087": {
+    "lat": 48.1,
+    "lng": 8.4333,
+    "ort": "Mönchweiler",
+    "bundesland": "Baden-Württemberg"
+  },
+  "78250": {
+    "lat": 47.8167,
+    "lng": 8.6667,
+    "ort": "Tengen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "78588": {
+    "lat": 48.1,
+    "lng": 8.7333,
+    "ort": "Denkingen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "78628": {
+    "lat": 48.1697,
+    "lng": 8.6422,
+    "ort": "Rottweil",
+    "bundesland": "Baden-Württemberg"
+  },
+  "78652": {
+    "lat": 48.1167,
+    "lng": 8.6,
+    "ort": "Deißlingen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "78655": {
+    "lat": 48.2107,
+    "lng": 8.5071,
+    "ort": "Dunningen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "78664": {
+    "lat": 48.25,
+    "lng": 8.4667,
+    "ort": "Eschbronn",
+    "bundesland": "Baden-Württemberg"
+  },
+  "79206": {
+    "lat": 48.0261,
+    "lng": 7.5859,
+    "ort": "Breisach am Rhein",
+    "bundesland": "Baden-Württemberg"
+  },
+  "79285": {
+    "lat": 47.95,
+    "lng": 7.7833,
+    "ort": "Ebringen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "79336": {
+    "lat": 48.227,
+    "lng": 7.7508,
+    "ort": "Herbolzheim",
+    "bundesland": "Baden-Württemberg"
+  },
+  "79369": {
+    "lat": 48.1667,
+    "lng": 7.65,
+    "ort": "Wyhl am Kaiserstuhl",
+    "bundesland": "Baden-Württemberg"
+  },
+  "79639": {
+    "lat": 47.55,
+    "lng": 7.6833,
+    "ort": "Grenzach-Wyhlen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "79689": {
+    "lat": 47.65,
+    "lng": 7.7833,
+    "ort": "Maulburg",
+    "bundesland": "Baden-Württemberg"
+  },
+  "79725": {
+    "lat": 47.5667,
+    "lng": 8.05,
+    "ort": "Laufenburg",
+    "bundesland": "Baden-Württemberg"
+  },
+  "79736": {
+    "lat": 47.6167,
+    "lng": 7.9833,
+    "ort": "Rickenbach",
+    "bundesland": "Baden-Württemberg"
+  },
+  "84051": {
+    "lat": 48.6134,
+    "lng": 12.2188,
+    "ort": "Essenbach",
+    "bundesland": "Bayern"
+  },
+  "84547": {
+    "lat": 48.2,
+    "lng": 12.7667,
+    "ort": "Emmerting",
+    "bundesland": "Bayern"
+  },
+  "85368": {
+    "lat": 48.5,
+    "lng": 11.95,
+    "ort": "Wang",
+    "bundesland": "Bayern"
+  },
+  "86405": {
+    "lat": 48.5486,
+    "lng": 10.8531,
+    "ort": "Meitingen",
+    "bundesland": "Bayern"
+  },
+  "86574": {
+    "lat": 48.5167,
+    "lng": 11.0333,
+    "ort": "Petersdorf",
+    "bundesland": "Bayern"
+  },
+  "87764": {
+    "lat": 47.85,
+    "lng": 10.1333,
+    "ort": "Legau",
+    "bundesland": "Bayern"
+  },
+  "88045": {
+    "lat": 47.6544,
+    "lng": 9.4726,
+    "ort": "Friedrichshafen",
+    "bundesland": "Baden-Württemberg"
+  },
+  "88074": {
+    "lat": 47.6908,
+    "lng": 9.5572,
+    "ort": "Meckenbeuren",
+    "bundesland": "Baden-Württemberg"
+  },
+  "88400": {
+    "lat": 48.0894,
+    "lng": 9.7994,
+    "ort": "Biberach an der Riß",
+    "bundesland": "Baden-Württemberg"
+  },
+  "88634": {
+    "lat": 47.85,
+    "lng": 9.2,
+    "ort": "Herdwangen-Schönach",
+    "bundesland": "Baden-Württemberg"
+  },
+  "88639": {
+    "lat": 47.9418,
+    "lng": 9.1642,
+    "ort": "Wald",
+    "bundesland": "Baden-Württemberg"
+  },
+  "89415": {
+    "lat": 48.5654,
+    "lng": 10.4297,
+    "ort": "Lauingen (Donau)",
+    "bundesland": "Bayern"
+  },
+  "90427": {
+    "lat": 49.5178,
+    "lng": 11.0058,
+    "ort": "Nürnberg",
+    "bundesland": "Bayern"
+  },
+  "90571": {
+    "lat": 49.4701,
+    "lng": 11.1971,
+    "ort": "Schwaig",
+    "bundesland": "Bayern"
+  },
+  "90579": {
+    "lat": 49.4942,
+    "lng": 10.7897,
+    "ort": "Langenzenn",
+    "bundesland": "Bayern"
+  },
+  "91207": {
+    "lat": 49.5152,
+    "lng": 11.2763,
+    "ort": "Lauf an der Pegnitz",
+    "bundesland": "Bayern"
+  },
+  "91217": {
+    "lat": 49.5081,
+    "lng": 11.4317,
+    "ort": "Hersbruck",
+    "bundesland": "Bayern"
+  },
+  "91238": {
+    "lat": 49.45,
+    "lng": 11.4167,
+    "ort": "Offenhausen",
+    "bundesland": "Bayern"
+  },
+  "91257": {
+    "lat": 49.7512,
+    "lng": 11.5395,
+    "ort": "Pegnitz",
+    "bundesland": "Bayern"
+  },
+  "91555": {
+    "lat": 49.1678,
+    "lng": 10.3312,
+    "ort": "Feuchtwangen",
+    "bundesland": "Bayern"
+  },
+  "92277": {
+    "lat": 49.3,
+    "lng": 11.8,
+    "ort": "Hohenburg",
+    "bundesland": "Bayern"
+  },
+  "92363": {
+    "lat": 49.0833,
+    "lng": 11.6167,
+    "ort": "Breitenbrunn",
+    "bundesland": "Bayern"
+  },
+  "93142": {
+    "lat": 49.2025,
+    "lng": 12.0981,
+    "ort": "Maxhütte-Haidhof",
+    "bundesland": "Bayern"
+  },
+  "93426": {
+    "lat": 49.1953,
+    "lng": 12.5163,
+    "ort": "Roding",
+    "bundesland": "Bayern"
+  },
+  "95119": {
+    "lat": 50.3379,
+    "lng": 11.7001,
+    "ort": "Naila",
+    "bundesland": "Bayern"
+  },
+  "95460": {
+    "lat": 50.0389,
+    "lng": 11.6741,
+    "ort": "Bad Berneck im Fichtelgebirge",
+    "bundesland": "Bayern"
+  },
+  "95473": {
+    "lat": 49.8333,
+    "lng": 11.6833,
+    "ort": "Prebitz",
+    "bundesland": "Bayern"
+  },
+  "95488": {
+    "lat": 49.9333,
+    "lng": 11.4833,
+    "ort": "Eckersdorf",
+    "bundesland": "Bayern"
+  },
+  "96264": {
+    "lat": 50.1333,
+    "lng": 11.25,
+    "ort": "Altenkunstadt",
+    "bundesland": "Bayern"
+  },
+  "96476": {
+    "lat": 50.3333,
+    "lng": 10.7833,
+    "ort": "Bad Rodach",
+    "bundesland": "Bayern"
+  },
+  "96515": {
+    "lat": 50.45,
+    "lng": 11.225,
+    "ort": "Oberland am Rennsteig",
+    "bundesland": "Thüringen"
+  },
+  "97762": {
+    "lat": 50.1067,
+    "lng": 9.8913,
+    "ort": "Hammelburg",
+    "bundesland": "Bayern"
+  },
+  "99974": {
+    "lat": 51.2639,
+    "lng": 10.4472,
+    "ort": "Unstruttal",
+    "bundesland": "Thüringen"
+  },
+  "01616": {
+    "lat": 51.3522,
+    "lng": 13.2259,
+    "ort": "Strehla",
+    "bundesland": "Sachsen"
+  },
+  "01877": {
+    "lat": 51.1167,
+    "lng": 14.2333,
+    "ort": "Schmölln-Putzkau",
+    "bundesland": "Sachsen"
+  },
+  "04159": {
+    "lat": 51.3717,
+    "lng": 12.3321,
+    "ort": "Leipzig",
+    "bundesland": "Sachsen"
+  },
+  "04523": {
+    "lat": 51.1673,
+    "lng": 12.2528,
+    "ort": "Pegau",
+    "bundesland": "Sachsen"
+  },
+  "04617": {
+    "lat": 50.9797,
+    "lng": 12.345,
+    "ort": "Tegkwitz",
+    "bundesland": "Thüringen"
+  },
+  "01768": {
+    "lat": 50.9,
+    "lng": 13.75,
+    "ort": "Reinhardtsgrimma",
+    "bundesland": "Sachsen"
+  },
+  "01906": {
+    "lat": 51.1833,
+    "lng": 14.1833,
+    "ort": "Burkau",
+    "bundesland": "Sachsen"
+  },
+  "01561": {
+    "lat": 51.35,
+    "lng": 13.65,
+    "ort": "Weißig am Raschütz",
+    "bundesland": "Sachsen"
+  },
+  "06237": {
+    "lat": 51.3,
+    "lng": 12.0333,
+    "ort": "Spergau",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "04862": {
+    "lat": 51.5,
+    "lng": 12.8,
+    "ort": "Mockrehna",
+    "bundesland": "Sachsen"
+  },
+  "06249": {
+    "lat": 51.3,
+    "lng": 11.8,
+    "ort": "Mücheln (Geiseltal)",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "06258": {
+    "lat": 51.4,
+    "lng": 11.9833,
+    "ort": "Schkopau Schkopau",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "06343": {
+    "lat": 51.5833,
+    "lng": 11.3667,
+    "ort": "Piskaborn",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "06449": {
+    "lat": 51.7333,
+    "lng": 11.4333,
+    "ort": "Westdorf",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "06268": {
+    "lat": 51.3167,
+    "lng": 11.55,
+    "ort": "Weißenschirmbach",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "06493": {
+    "lat": 51.6563,
+    "lng": 11.1621,
+    "ort": "Ballenstedt",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "06628": {
+    "lat": 51.1083,
+    "lng": 11.7333,
+    "ort": "Crölpa-Löbschütz",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "06766": {
+    "lat": 51.65,
+    "lng": 12.1833,
+    "ort": "Rödgen",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "06809": {
+    "lat": 51.5667,
+    "lng": 12.2833,
+    "ort": "Petersroda",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "06847": {
+    "lat": 15001,
+    "lng": 51.8221,
+    "ort": "Dessau",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "06886": {
+    "lat": 51.8744,
+    "lng": 12.606,
+    "ort": "Lutherstadt Wittenberg",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "06925": {
+    "lat": 51.7,
+    "lng": 13,
+    "ort": "Groß Naundorf",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "07989": {
+    "lat": 50.7167,
+    "lng": 12.25,
+    "ort": "Teichwolframsdorf",
+    "bundesland": "Thüringen"
+  },
+  "08058": {
+    "lat": 50.7439,
+    "lng": 12.4781,
+    "ort": "Zwickau",
+    "bundesland": "Sachsen"
+  },
+  "08132": {
+    "lat": 50.7499,
+    "lng": 12.5742,
+    "ort": "Mülsen Mülsen Sankt Micheln",
+    "bundesland": "Sachsen"
+  },
+  "08451": {
+    "lat": 50.809,
+    "lng": 12.3461,
+    "ort": "Crimmitschau",
+    "bundesland": "Sachsen"
+  },
+  "09526": {
+    "lat": 50.7,
+    "lng": 13.35,
+    "ort": "Pfaffroda",
+    "bundesland": "Sachsen"
+  },
+  "08349": {
+    "lat": 50.4333,
+    "lng": 12.7333,
+    "ort": "Johanngeorgenstadt",
+    "bundesland": "Sachsen"
+  },
+  "07586": {
+    "lat": 50.95,
+    "lng": 12,
+    "ort": "Caaschwitz",
+    "bundesland": "Thüringen"
+  },
+  "06198": {
+    "lat": 51.6167,
+    "lng": 11.8,
+    "ort": "Dößel",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "08223": {
+    "lat": 50.4333,
+    "lng": 12.3167,
+    "ort": "Werda",
+    "bundesland": "Sachsen"
+  },
+  "06905": {
+    "lat": 51.688,
+    "lng": 12.7374,
+    "ort": "Bad Schmiedeberg",
+    "bundesland": "Sachsen-Anhalt"
+  },
+  "07806": {
+    "lat": 50.6667,
+    "lng": 11.75,
+    "ort": "Dreba",
+    "bundesland": "Thüringen"
+  },
+  "07819": {
+    "lat": 50.7389,
+    "lng": 11.8323,
+    "ort": "Triptis",
+    "bundesland": "Thüringen"
+  },
+  "08064": {
+    "lat": 50.6752,
+    "lng": 12.4708,
+    "ort": "Zwickau",
+    "bundesland": "Sachsen"
+  },
+  "04575": {
+    "lat": 51.1667,
+    "lng": 12.4333,
+    "ort": "Neukieritzsch",
+    "bundesland": "Sachsen"
+  },
+  "CH:4433": {
+    "lat": 47.4495,
+    "lng": 7.7675,
+    "ort": "Ramlinsburg",
+    "bundesland": "Kanton Basel-Landschaft"
+  },
+  "CH:4467": {
+    "lat": 47.4681,
+    "lng": 7.9163,
+    "ort": "Rothenfluh",
+    "bundesland": "Kanton Basel-Landschaft"
+  },
+  "CH:4626": {
+    "lat": 47.2881,
+    "lng": 7.7782,
+    "ort": "Niederbuchsiten",
+    "bundesland": "Kanton Solothurn"
+  },
+  "CH:2127": {
+    "lat": 46.9245,
+    "lng": 6.5405,
+    "ort": "Les Bayards",
+    "bundesland": "Canton de Neuchâtel"
+  },
+  "CH:4463": {
+    "lat": 47.5062,
+    "lng": 7.8681,
+    "ort": "Buus",
+    "bundesland": "Kanton Basel-Landschaft"
+  },
+  "CH:1627": {
+    "lat": 46.6175,
+    "lng": 6.982,
+    "ort": "Vaulruz",
+    "bundesland": "Canton de Fribourg"
+  },
+  "CH:5234": {
+    "lat": 47.5294,
+    "lng": 8.1974,
+    "ort": "Villigen",
+    "bundesland": "Kanton Aargau"
+  },
+  "CH:5636": {
+    "lat": 47.2466,
+    "lng": 8.3646,
+    "ort": "Benzenschwil",
+    "bundesland": "Kanton Aargau"
+  }
+}

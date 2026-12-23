@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rottweiler Ratgeber &amp; Recht (D/A/CH) – RottyAtlas</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .guide-page {
+      max-inline-size: 1120px;
+      margin-inline: auto;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    .guide-hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--accent);
+      border-radius: 9px;
+      padding: 1.15rem 1.35rem;
+    }
+    .guide-hero h2 { margin: 0 0 0.4rem; font-size: 1.25rem; }
+    .guide-hero p { margin: 0; color: var(--muted); }
+    .guide-section h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+      gap: 0.9rem;
+    }
+    .guide-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 1rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .guide-card h3 {
+      margin: 0;
+      font-size: 1.04rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .guide-card ul {
+      margin: 0;
+      padding-inline-start: 1.15rem;
+      display: grid;
+      gap: 0.35rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .guide-card strong { color: var(--ink); }
+    .warn-box {
+      background: rgba(245, 190, 65, 0.1);
+      border: 1px solid rgba(245, 190, 65, 0.35);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      font-size: 0.9rem;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.55rem;
+      padding: 0.45rem 0.6rem;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .check-item:has(:checked) {
+      opacity: 0.65;
+      text-decoration: line-through;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="brand">
+        <svg class="brand__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        <h1 class="brand__title">RottyAtlas <span class="brand__tag">Ratgeber &amp; Recht</span></h1>
+      </div>
+      <div class="topbar__right">
+        <a href="glossar.html" class="btn btn--ghost">Glossar</a>
+        <a href="./" class="btn btn--primary">← Zurück zur Karte</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="guide-page">
+    <section class="guide-hero">
+      <h2>Alles Wichtige vor dem Rottweiler-Welpenkauf (D / A / CH)</h2>
+      <p>Kompakter Leitfaden zu Gesetzen, Zuchtstandards, Gesundheit, Wesen und Kosten – speziell für Interessenten im deutschsprachigen Raum.</p>
+    </section>
+
+    <section class="guide-section">
+      <h2>1. Rechtliche Hinweise nach Land (D / A / CH)</h2>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3>Deutschland (DE) <span class="pill">Ländersache</span></h3>
+          <ul>
+            <li><strong>Kein Bundesverbot:</strong> Ob der Rottweiler als Listenhund (Kategorie 2) gilt, entscheidet jedes Bundesland selbst.</li>
+            <li><strong>Auflagen je nach Bundesland:</strong> In Ländern wie Bayern, Brandenburg, Hessen oder NRW können <strong>Wesenstest</strong>, <strong>Sachkundenachweis</strong>, behördliches Halteerlaubnis-Verfahren sowie Leinen-/Maulkorbpflicht greifen (oft mit Befreiung nach bestandenem Wesenstest).</li>
+            <li><strong>Kommunale Hundesteuer:</strong> Einige Städte erheben für gelistete Rassen deutlich höhere Steuersätze – vorab bei der Gemeinde prüfen.</li>
+            <li><strong>Versicherung &amp; Vermieter:</strong> Hundehaftpflicht (oft Pflicht) und schriftliche Vermieter-Zustimmung vor dem Kauf einholen.</li>
+          </ul>
+        </article>
+
+        <article class="guide-card">
+          <h3>Österreich (AT) <span class="pill">Hundeführschein</span></h3>
+          <ul>
+            <li><strong>Bundesland-Regeln:</strong> In mehreren Bundesländern (u. a. Wien, Niederösterreich, Vorarlberg) zählt der Rottweiler zu den Listenhunden / Hunden mit erhöhtem Gefährdungspotenzial.</li>
+            <li><strong>Wien:</strong> Verpflichtender <strong>Wiener Hundeführschein</strong>, Maulkorb- und Leinenpflicht an öffentlichen Orten sowie 0,5‰ Alkoholgrenze beim Führen.</li>
+            <li><strong>Niederösterreich:</strong> Erweiterter Sachkundenachweis, Registrierung und Haftpflichtversicherung vorgeschrieben.</li>
+            <li><strong>Vorarlberg:</strong> Bewilligungspflicht durch die Wohnsitzgemeinde vor Anschaffung.</li>
+          </ul>
+        </article>
+
+        <article class="guide-card">
+          <h3>Schweiz (CH) <span class="pill">Kantonales Recht</span></h3>
+          <ul>
+            <li><strong>Strenge kantonale Unterschiede:</strong> Einige Kantone (z. B. <strong>Genf</strong>, <strong>Wallis</strong> und aktuell auch verschärfte Regelungen im <strong>Kanton Zürich</strong>) verbieten die Neuanschaffung oder Haltung von Rottweilern.</li>
+            <li><strong>Bewilligungspflichtige Kantone:</strong> Kantone wie Thurgau, Basel-Landschaft, Tessin, Freiburg, Schaffhausen oder Aargau verlangen vorab eine <strong>Haltebewilligung</strong>, Sachkundenachweis und/oder Wesenstest.</li>
+            <li><strong>Wichtig:</strong> Vor jeder Reservation beim zuständigen <strong>kantonalen Veterinäramt</strong> die aktuelle Rechtslage am Wohnort prüfen!</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="warn-box" style="margin-top:0.85rem">
+        <strong>Welpenkauf über Ländergrenzen (DE ↔ AT ↔ CH):</strong> Für die Einreise eines Welpen gelten EU-/TRACES-Vorschriften: <strong>Mikrochip</strong>, <strong>EU-Heimtierausweis</strong> und eine gültige <strong>Tollwutimpfung</strong> (Impfung erst ab 12 Wochen + 21 Tage Wartezeit = <strong>Einreise frühestens ab der 15. Lebenswoche</strong>). Bei Import aus Nicht-EU-Staaten (z. B. Schweiz → EU) zudem Zollanmeldung beachten.
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>2. Seriöse Zucht &amp; Gesundheit</h2>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3>Anerkannte Verbände</h3>
+          <ul>
+            <li><strong>Deutschland:</strong> <strong>ADRK e.V.</strong> (einziger Rassezuchtverein im VDH/FCI).</li>
+            <li><strong>Österreich:</strong> <strong>ÖRK</strong> (Österreichischer Rottweiler Klub, im ÖKV/FCI).</li>
+            <li><strong>Schweiz:</strong> <strong>SRC</strong> (Schweizerischer Rottweilerhunde-Club, in der SKG/FCI).</li>
+            <li><strong>Vorsicht:</strong> „Hobbyzucht ohne Papiere“ oder „Schnäppchen-Inserate“ umgehen HD/ED-Röntgen und Wesenstest!</li>
+          </ul>
+        </article>
+
+        <article class="guide-card">
+          <h3>Pflicht-Untersuchungen</h3>
+          <ul>
+            <li><strong>HD &amp; ED:</strong> Beide Eltern sollten HD-Frei (oder max. +/-) und ED-Frei sein.</li>
+            <li><strong>JLPP (N/N):</strong> Mindestens ein Elternteil muss <strong>N/N (frei)</strong> sein, damit Welpen nicht an Kehlkopflähmung erkranken.</li>
+            <li><strong>Weitere Gentests:</strong> LEMP und NAD (N/N) sowie Herzuntersuchungen zeigen verantwortungsvolle Zucht.</li>
+            <li><strong>Wesen:</strong> Bestandene <strong>ZTP</strong> oder Körung der Eltern belegt Schussfestigkeit &amp; Nervenstärke.</li>
+          </ul>
+        </article>
+
+        <article class="guide-card">
+          <h3>Rote Flaggen (Finger weg!)</h3>
+          <ul>
+            <li>Übergabe auf Parkplätzen, Raststätten oder „Lieferung nach Hause“.</li>
+            <li>Mutterhündin wird nicht gezeigt oder Welpen sind jünger als 8 Wochen.</li>
+            <li>Züchter stellt keine Gegenfragen zu deiner Wohnsituation oder Erfahrung.</li>
+            <li>Mehrere Würfe gleichzeitig oder dauerhaft sofort verfügbare „Restwelpen“ zu Dumpingpreisen.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>3. Wesen, Erziehung &amp; Wachstum</h2>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3>Charakter &amp; Führung</h3>
+          <ul>
+            <li>Rottweiler sind anhänglich, nervenstark und wachsam – keine „Ein-Mann-Bestien“, aber <strong>konsequent zu führende Gebrauchshunde</strong>.</li>
+            <li><strong>Rüde vs. Hündin:</strong> Rüden werden ca. 61–68 cm groß (~45–55 kg) und wirken oft imposanter/eigenständiger; Hündinnen sind meist etwas leichter (~38–45 kg) und führiger.</li>
+            <li>Frühe Sozialisierung (Alltagsreize, Hundekontakte, klare Regeln ab Tag 1) ist entscheidend.</li>
+          </ul>
+        </article>
+
+        <article class="guide-card">
+          <h3>Wachstum &amp; Gelenke schonen</h3>
+          <ul>
+            <li>Im ersten Lebensjahr wachsen Rottweiler extrem schnell – <strong>kein Treppensteigen</strong>, keine langen Radtouren oder Sprünge im Welpenalter!</li>
+            <li>Schlank halten: Übergewicht im Wachstum begünstigt HD und ED.</li>
+            <li>Geistige Auslastung (Nasenarbeit, Fährte, Unterordnung, IGP) lastet besser aus als reines Ballwerfen.</li>
+          </ul>
+        </article>
+
+        <article class="guide-card">
+          <h3>Realistische Kosten</h3>
+          <ul>
+            <li><strong>Welpenpreis (ADRK/ÖRK/SRC):</strong> i. d. R. ca. <strong>1.800 – 2.500 €</strong> (inkl. Ahnentafel, Chip, Erstimpfung, Wurfabnahme).</li>
+            <li><strong>Laufend pro Monat:</strong> ca. 150 – 250 € (hochwertiges Futter, Versicherung, Rücklage für Tierarzt, Hundeschule).</li>
+            <li><strong>Erstausstattung:</strong> Stabiles Geschirr/Halsband, Transportbox fürs Auto, orthopädisches Hundebett, Näpfe.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>4. Checkliste für deinen Züchter-Besuch</h2>
+      <div class="guide-grid">
+        <label class="check-item"><input type="checkbox" /> Mutterhündin vor Ort kennengelernt (ruhig, freundlich, gepflegt)?</label>
+        <label class="check-item"><input type="checkbox" /> Ahnentafeln, HD/ED-Befunde &amp; JLPP-N/N-Nachweis eingesehen?</label>
+        <label class="check-item"><input type="checkbox" /> Saubere, helle Aufzucht mit Familienanschluss und Umweltreizen?</label>
+        <label class="check-item"><input type="checkbox" /> Kaufvertrag, EU-Heimtierausweis, Chip &amp; Wurfabnahmeprotokoll zugesagt?</label>
+        <label class="check-item"><input type="checkbox" /> Lokale Rechtslage (Listenhund / Hundeführschein / Bewilligung) geklärt?</label>
+        <label class="check-item"><input type="checkbox" /> Züchter steht auch nach dem Kauf für Fragen zur Verfügung?</label>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

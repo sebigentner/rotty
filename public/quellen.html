@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quellen &amp; Verbände – RottyAtlas DACH</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .sources-page {
+      max-inline-size: 1100px;
+      margin-inline: auto;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4rem;
+    }
+    .sources-section h2 {
+      margin: 0 0 0.7rem;
+      font-size: 0.96rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+    .sources-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+      gap: 0.75rem;
+    }
+    .source-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 0.95rem 1.1rem;
+      text-decoration: none;
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+    .source-card:hover {
+      border-color: var(--accent);
+    }
+    .source-card strong { font-size: 1rem; }
+    .source-card span { font-size: 0.86rem; color: var(--muted); }
+    .source-card code { font-size: 0.78rem; color: var(--accent); word-break: break-all; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="brand">
+        <svg class="brand__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+          <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+        </svg>
+        <h1 class="brand__title">RottyAtlas <span class="brand__tag">Quellen</span></h1>
+      </div>
+      <div class="topbar__right">
+        <a href="ratgeber.html" class="btn btn--ghost">Ratgeber &amp; Recht</a>
+        <a href="glossar.html" class="btn btn--ghost">Glossar</a>
+        <a href="./" class="btn btn--primary">← Zurück zur Karte</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="sources-page">
+    <section id="freshness-box" class="source-card" style="border-inline-start: 4px solid var(--accent);">
+      <strong>Aktueller Datenstand &amp; Herkunft</strong>
+      <span id="freshness-text">Lade Metadaten…</span>
+    </section>
+
+    <section class="sources-section">
+      <h2>Primäre Datenquellen (Züchter &amp; Deckakte)</h2>
+      <div class="sources-grid">
+        <a class="source-card" href="https://adrk.de/index.php/de/home/zuechter/suche-zuechter" target="_blank" rel="noopener">
+          <strong>ADRK e.V. – Züchterverzeichnis ↗</strong>
+          <span>Offizielles Verzeichnis aller ADRK/VDH-Züchter (Deutschland, Österreich, Schweiz).</span>
+          <code>https://adrk.de/index.php/de/home/zuechter/suche-zuechter</code>
+        </a>
+        <a class="source-card" href="https://adrk.de/index.php/de/home/zuechter/deckakte" target="_blank" rel="noopener">
+          <strong>ADRK e.V. – Aktuelle Deckakte ↗</strong>
+          <span>Monatliche Deckmeldungen als Basis für erwartete Wurftermine (+63 Tage) &amp; Abgabedaten.</span>
+          <code>https://adrk.de/index.php/de/home/zuechter/deckakte</code>
+        </a>
+        <a class="source-card" href="https://adrk.de/index.php/de/service/rottweilervermittlung/adrk-boerse" target="_blank" rel="noopener">
+          <strong>ADRK e.V. – Rottweiler- &amp; Welpenvermittlung ↗</strong>
+          <span>Zentrale Vermittlung über die ADRK-Hauptgeschäftsstelle.</span>
+          <code>https://adrk.de/index.php/de/service/rottweilervermittlung/adrk-boerse</code>
+        </a>
+        <a class="source-card" href="https://www.rottweiler.de/rottweiler-zuechter-und-welpen-in-deutschland/" target="_blank" rel="noopener">
+          <strong>Rottweiler.de – Züchter Deutschland ↗</strong>
+          <span>Redaktionell gepflegtes Züchterverzeichnis nach Bundesland mit Visitenkarten.</span>
+          <code>https://www.rottweiler.de/rottweiler-zuechter-und-welpen-in-deutschland/</code>
+        </a>
+        <a class="source-card" href="https://www.rottweiler.de/rottweiler-zuechter-und-welpen-in-oesterreich/" target="_blank" rel="noopener">
+          <strong>Rottweiler.de – Züchter Österreich ↗</strong>
+          <span>Übersicht gelisteter Rottweiler-Züchter in Österreich.</span>
+          <code>https://www.rottweiler.de/rottweiler-zuechter-und-welpen-in-oesterreich/</code>
+        </a>
+        <a class="source-card" href="https://www.rottweiler.de/rottweiler-zuechter-und-welpen-in-der-schweiz/" target="_blank" rel="noopener">
+          <strong>Rottweiler.de – Züchter Schweiz ↗</strong>
+          <span>Übersicht gelisteter Rottweiler-Züchter in der Schweiz.</span>
+          <code>https://www.rottweiler.de/rottweiler-zuechter-und-welpen-in-der-schweiz/</code>
+        </a>
+        <a class="source-card" href="https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/" target="_blank" rel="noopener">
+          <strong>Deine-Tierwelt – Rottweiler Kleinanzeigen ↗</strong>
+          <span>Direktsuche nach aktuellen Welpen- &amp; Züchteranzeigen (aufgrund Bot-Schutz als direkter Suchlink).</span>
+          <code>https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/</code>
+        </a>
+      </div>
+    </section>
+
+    <section class="sources-section">
+      <h2>Offizielle Rassezucht-Verbände (D / A / CH)</h2>
+      <div class="sources-grid">
+        <a class="source-card" href="https://adrk.de/index.php/de/" target="_blank" rel="noopener">
+          <strong>ADRK e.V. (Deutschland) ↗</strong>
+          <span>Allgemeiner Deutscher Rottweiler-Klub e.V. (VDH / FCI).</span>
+          <code>https://adrk.de/index.php/de/</code>
+        </a>
+        <a class="source-card" href="https://www.vdh.de/" target="_blank" rel="noopener">
+          <strong>VDH – Verband für das Deutsche Hundewesen ↗</strong>
+          <span>Dachverband für kontrollierte Rassehundezucht in Deutschland.</span>
+          <code>https://www.vdh.de/</code>
+        </a>
+        <a class="source-card" href="https://www.oekv.at/" target="_blank" rel="noopener">
+          <strong>ÖKV / ÖRK (Österreich) ↗</strong>
+          <span>Österreichischer Kynologenverband (Dachverband des Österreichischen Rottweiler Klubs).</span>
+          <code>https://www.oekv.at/</code>
+        </a>
+        <a class="source-card" href="https://www.skg.ch/" target="_blank" rel="noopener">
+          <strong>SKG / SRC (Schweiz) ↗</strong>
+          <span>Schweizerische Kynologische Gesellschaft (Dachverband des Schweizerischen Rottweilerhunde-Clubs).</span>
+          <code>https://www.skg.ch/</code>
+        </a>
+      </div>
+    </section>
+
+    <section class="sources-section">
+      <h2>Kartenmaterial &amp; Geocoding</h2>
+      <div class="sources-grid">
+        <a class="source-card" href="https://www.openstreetmap.org/" target="_blank" rel="noopener">
+          <strong>OpenStreetMap &amp; Nominatim ↗</strong>
+          <span>Straßenkarten-Kacheln &amp; Ortssuche für die Umkreissuche.</span>
+          <code>https://www.openstreetmap.org/</code>
+        </a>
+        <a class="source-card" href="https://www.esri.com/" target="_blank" rel="noopener">
+          <strong>Esri World Imagery / Transportation ↗</strong>
+          <span>Satellitenbilder, Straßennetz &amp; Ortsnamen für die Navi-Ansicht.</span>
+          <code>https://server.arcgisonline.com/</code>
+        </a>
+        <a class="source-card" href="https://www.zippopotam.us/" target="_blank" rel="noopener">
+          <strong>Zippopotam.us (D/A/CH PLZ-Daten) ↗</strong>
+          <span>Postleitzahlen-Geokoordinaten für Deutschland, Österreich und die Schweiz.</span>
+          <code>https://api.zippopotam.us/</code>
+        </a>
+      </div>
+    </section>
+  </main>
+  <script>
+    (async () => {
+      const el = document.getElementById('freshness-text');
+      try {
+        let meta = null;
+        try {
+          const r = await fetch('/api/data');
+          if (r.ok) meta = (await r.json()).meta;
+        } catch {}
+        if (!meta) meta = await fetch('data/meta.json').then(r => r.json());
+        const d = new Date(meta.syncedAt);
+        const diffH = Math.max(0, Math.floor((Date.now() - d.getTime()) / 3600000));
+        const age = diffH < 1 ? 'gerade eben' : diffH < 24 ? `vor ${diffH} Stunde(n)` : `vor ${Math.floor(diffH / 24)} Tag(en)`;
+        el.innerHTML = `Zuletzt abgerufen am <strong>${d.toLocaleString('de-DE')}</strong> (${age}) · <strong>${meta.breederCount}</strong> Züchter &amp; <strong>${meta.litterCount}</strong> Deckakte (ADRK-Periode ${meta.deckaktePeriod || 'aktuell'}). Quellen: adrk.de &amp; rottweiler.de (automatisches tägliches Update via GitHub Actions).`;
+      } catch {
+        el.textContent = 'Datenstand konnte nicht geladen werden.';
+      }
+    })();
+  </script>
+</body>
+</html>

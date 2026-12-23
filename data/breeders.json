@@ -1,0 +1,6083 @@
+[
+  {
+    "id": "br-DE-01561-raeuberweg",
+    "name": "vom Räuberweg",
+    "plz": "01561",
+    "ort": "Großenhain",
+    "country": "DE",
+    "region": "Meißen, Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/15100-vom-raeuberweg/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 51.35,
+    "lng": 13.65
+  },
+  {
+    "id": "br-DE-01616-nixstein",
+    "name": "vom Nixstein",
+    "plz": "01616",
+    "ort": "Strehla",
+    "country": "DE",
+    "region": "Meißen, Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/712-vom-nixstein",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/5829-vom-nixstein/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.3522,
+    "lng": 13.2259
+  },
+  {
+    "id": "br-DE-01768-luchberg",
+    "name": "vom Luchberg",
+    "plz": "01768",
+    "ort": "Glashütte OT Luchau",
+    "country": "DE",
+    "region": "Sächsische Schweiz-Osterzgebirge, Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3267-vom-luchberg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/15040-vom-luchberg/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.9,
+    "lng": 13.75
+  },
+  {
+    "id": "br-DE-01877-grunaberg",
+    "name": "vom Gruna Berg",
+    "plz": "01877",
+    "ort": "Bischofswerda",
+    "country": "DE",
+    "region": "Bautzen, Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3291-vom-gruna-berg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/98731-vom-gruna-berg/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.1167,
+    "lng": 14.2333
+  },
+  {
+    "id": "br-DE-01877-oberlausitzertor",
+    "name": "vom Oberlausitzer Tor",
+    "plz": "01877",
+    "ort": "Schmölln-Putzkau",
+    "country": "DE",
+    "region": "Bautzen, Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3065-vom-oberlausitzer-tor",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8888-vom-oberlausitzer-tor/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.1167,
+    "lng": 14.2333
+  },
+  {
+    "id": "br-DE-01877-staubzerhoehe",
+    "name": "von der Staubzer Höhe",
+    "plz": "01877",
+    "ort": "Neuschmölln",
+    "country": "DE",
+    "region": "Bautzen, Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/index.php/de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/1952-von-der-staubzer-hoehe",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6818-von-der-staubzer-hoehe/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.1167,
+    "lng": 14.2333
+  },
+  {
+    "id": "br-DE-01906-ostsachsen",
+    "name": "von Ostsachsen",
+    "plz": "01906",
+    "ort": "Burkau",
+    "country": "DE",
+    "region": "Bautzen, Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/719-von-ostsachsen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/3558-von-ostsachsen/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.1833,
+    "lng": 14.1833
+  },
+  {
+    "id": "br-DE-04159-wahrenereck",
+    "name": "vom Wahrener Eck",
+    "plz": "04159",
+    "ort": "Leipzig",
+    "country": "DE",
+    "region": "Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/803-vom-wahrener-eck",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6331-vom-wahrener-eck/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.3717,
+    "lng": 12.3321
+  },
+  {
+    "id": "br-DE-04523-hauserabsch",
+    "name": "vom Hause Rabsch",
+    "plz": "04523",
+    "ort": "Pegau-Kitzen",
+    "country": "DE",
+    "region": "Leipzig, Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/638-vom-hause-rabsch",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8446-vom-hause-rabsch/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.1673,
+    "lng": 12.2528
+  },
+  {
+    "id": "br-DE-04523-schwarzendonner",
+    "name": "vom Schwarzen Donner",
+    "plz": "04523",
+    "ort": "Pegau",
+    "country": "DE",
+    "region": "Leipzig, Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3411-vom-schwarzen-donner",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/143116-vom-schwarzen-donner/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.1673,
+    "lng": 12.2528
+  },
+  {
+    "id": "br-DE-04617-hauszschammer",
+    "name": "vom Haus Zschammer",
+    "plz": "04617",
+    "ort": "Lödla",
+    "country": "DE",
+    "region": "Altenburger Land, Thüringen",
+    "bundesland": "Thüringen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/624-vom-haus-zschammer",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8442-vom-haus-zschammer/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.9797,
+    "lng": 12.345
+  },
+  {
+    "id": "br-DE-04862-hausekleemann",
+    "name": "vom Hause Kleemann",
+    "plz": "04862",
+    "ort": "Mockrehna",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3387-vom-hause-kleemann",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.5,
+    "lng": 12.8
+  },
+  {
+    "id": "br-DE-06237-auenwolf",
+    "name": "Auenwolf",
+    "plz": "06237",
+    "ort": "Leuna OT Kötzschau",
+    "country": "DE",
+    "region": "Saalekreis, Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/521-auenwolf",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/3639-auenwolf/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.3,
+    "lng": 12.0333
+  },
+  {
+    "id": "br-DE-06249-scherauerhof",
+    "name": "vom Scherauer Hof",
+    "plz": "06249",
+    "ort": "Mücheln (Geisetal)",
+    "country": "DE",
+    "region": "Saalekreis, Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3453-vom-scherauer-hof",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/198192-vom-scherauer-hof/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.3,
+    "lng": 11.8
+  },
+  {
+    "id": "br-DE-06258-elsteraue",
+    "name": "von der Elsteraue",
+    "plz": "06258",
+    "ort": "Schkopau OT Lochau",
+    "country": "DE",
+    "region": "Saalekreis, Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/579-von-der-elsteraue",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12959-von-der-elsteraue/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.4,
+    "lng": 11.9833
+  },
+  {
+    "id": "br-DE-06268-espenstaette",
+    "name": "aus der Espenstätte",
+    "plz": "06268",
+    "ort": "Obhausen/OT Esperstedt",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/583-aus-der-espenstaette",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.3167,
+    "lng": 11.55
+  },
+  {
+    "id": "br-DE-06343-mansfelderwappen",
+    "name": "vom Mansfelder Wappen",
+    "plz": "06343",
+    "ort": "Mansfeld",
+    "country": "DE",
+    "region": "Mansfeld-Südharz, Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/248695-vom-mansfelder-wappen/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 51.5833,
+    "lng": 11.3667
+  },
+  {
+    "id": "br-DE-06449-findberg",
+    "name": "vom Findberg",
+    "plz": "06449",
+    "ort": "Aschersleben",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/588-vom-findberg",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.7333,
+    "lng": 11.4333
+  },
+  {
+    "id": "br-DE-06449-kleinenmuehlfeld",
+    "name": "vom Kleinen Mühlfeld",
+    "plz": "06449",
+    "ort": "Giersleben",
+    "country": "DE",
+    "region": "Salzlandkreis, Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/22663-vom-kleinen-muehlfeld/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 51.7333,
+    "lng": 11.4333
+  },
+  {
+    "id": "br-DE-06493-wachberg",
+    "name": "vom Wachberg",
+    "plz": "06493",
+    "ort": "Königerode",
+    "country": "DE",
+    "region": "Harz, Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/802-vom-wachberg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8810-vom-wachberg/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.6563,
+    "lng": 11.1621
+  },
+  {
+    "id": "br-DE-06628-hausrosenberger",
+    "name": "vom Haus Rosenberger",
+    "plz": "06628",
+    "ort": "Freiroda",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/622-vom-haus-rosenberger",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.1083,
+    "lng": 11.7333
+  },
+  {
+    "id": "br-DE-06766-mittelmark",
+    "name": "von der Mittelmark",
+    "plz": "06766",
+    "ort": "Bitterfeld-Wolfen",
+    "country": "DE",
+    "region": "Anhalt-Bitterfeld, Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": false,
+    "badges": [
+      "VDH"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12213-von-der-mittelmark/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 51.65,
+    "lng": 12.1833
+  },
+  {
+    "id": "br-DE-06772-wildwechsel",
+    "name": "vom Wildwechsel",
+    "plz": "06772",
+    "ort": "Gräfenhainichen/OT Möhlau",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Sachsen / Sachsen-Anhalt / Thüringen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/812-vom-wildwechsel",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ]
+  },
+  {
+    "id": "br-DE-06809-roitzscherkobold",
+    "name": "vom Roitzscher Kobold",
+    "plz": "06809",
+    "ort": "Roitzsch",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3417-vom-roitzscher-kobold",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.5667,
+    "lng": 12.2833
+  },
+  {
+    "id": "br-DE-06847-holzhaussiedlung",
+    "name": "von der Holzhaussiedlung",
+    "plz": "06847",
+    "ort": "Dessau",
+    "country": "DE",
+    "region": "Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/655-von-der-holzhaussiedlung",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8452-von-der-holzhaussiedlung/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 15001,
+    "lng": 51.8221
+  },
+  {
+    "id": "br-DE-06886-herrenhaus",
+    "name": "vom Herrenhaus",
+    "plz": "06886",
+    "ort": "Wittenberg",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/649-vom-herrenhaus",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.8744,
+    "lng": 12.606
+  },
+  {
+    "id": "br-DE-06925-silberdamm",
+    "name": "vom Silberdamm",
+    "plz": "06925",
+    "ort": "Annaburg",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3318-vom-silberdamm",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.7,
+    "lng": 13
+  },
+  {
+    "id": "br-DE-07989-steinberg",
+    "name": "vom Steinberg",
+    "plz": "07989",
+    "ort": "Teichwolframsdorf",
+    "country": "DE",
+    "region": "Greiz, Thüringen",
+    "bundesland": "Thüringen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/773-vom-steinberg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12967-vom-steinberg/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.7167,
+    "lng": 12.25
+  },
+  {
+    "id": "br-DE-08058-crossenerranch",
+    "name": "von der Crossener Ranch",
+    "plz": "08058",
+    "ort": "Zwickau Crossen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/563-von-der-crossener-ranch",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.7439,
+    "lng": 12.4781
+  },
+  {
+    "id": "br-DE-08132-stniclas",
+    "name": "von St. Niclas",
+    "plz": "08132",
+    "ort": "Mülsen St. Niclas",
+    "country": "DE",
+    "region": "Zwickau, Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/777-von-st-niclas",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8702-von-st-niclas/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.7499,
+    "lng": 12.5742
+  },
+  {
+    "id": "br-DE-08349-auersberg",
+    "name": "vom Auersberg",
+    "plz": "08349",
+    "ort": "Joanngeorgenstadt",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/522-vom-auersberg",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.4333,
+    "lng": 12.7333
+  },
+  {
+    "id": "br-DE-08451-paradiesgrund",
+    "name": "vom Paradiesgrund",
+    "plz": "08451",
+    "ort": "Crimmitschau",
+    "country": "DE",
+    "region": "Zwickau, Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/721-vom-paradiesgrund",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8619-vom-paradiesgrund/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.809,
+    "lng": 12.3461
+  },
+  {
+    "id": "br-DE-09526-uhrissen",
+    "name": "von Uhrissen",
+    "plz": "09526",
+    "ort": "Olbernhau",
+    "country": "DE",
+    "region": "Erzgebirgskreis, Sachsen",
+    "bundesland": "Sachsen",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/11953-von-uhrissen/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 50.7,
+    "lng": 13.35
+  },
+  {
+    "id": "br-DE-12355-spreeteufel",
+    "name": "Spreeteufel",
+    "plz": "12355",
+    "ort": "Berlin",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Berlin",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/771-spreeteufel",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 52.5167,
+    "lng": 13.4
+  },
+  {
+    "id": "br-DE-12355-hauptstadtgarde",
+    "name": "von der Hauptstadt-Garde",
+    "plz": "12355",
+    "ort": "Berlin",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Berlin",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2458-von-der-hauptstadt-garde",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 52.5167,
+    "lng": 13.4
+  },
+  {
+    "id": "br-DE-12487-sternengucker",
+    "name": "vom Sternengucker",
+    "plz": "12487",
+    "ort": "Berlin",
+    "country": "DE",
+    "region": "Berlin",
+    "bundesland": "Berlin",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/775-vom-sternengucker",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/1801-vom-sternengucker/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.5167,
+    "lng": 13.4
+  },
+  {
+    "id": "br-DE-12623-hausehegel",
+    "name": "vom Hause Hegel",
+    "plz": "12623",
+    "ort": "Berlin",
+    "country": "DE",
+    "region": "Berlin",
+    "bundesland": "Berlin",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/632-vom-hause-hegel",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7434-vom-hause-hegel/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.5167,
+    "lng": 13.4
+  },
+  {
+    "id": "br-DE-13059-schwarzenmilan",
+    "name": "vom Schwarzen Milan",
+    "plz": "13059",
+    "ort": "Berlin",
+    "country": "DE",
+    "region": "Berlin",
+    "bundesland": "Berlin",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/757-vom-schwarzen-milan",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/2854-vom-schwarzen-milan/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.5695,
+    "lng": 13.5171
+  },
+  {
+    "id": "br-DE-14542-bismarckhoehe",
+    "name": "von der Bismarckhöhe",
+    "plz": "14542",
+    "ort": "Werder / Havel",
+    "country": "DE",
+    "region": "Potsdam-Mittelmark, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/536-von-der-bismarckhoehe",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8183-von-der-bismarckhoehe/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.3271,
+    "lng": 12.6625
+  },
+  {
+    "id": "br-DE-14778-kleinenraeuberto",
+    "name": "von der Kleinen Räubertochter",
+    "plz": "14778",
+    "ort": "Beetzseeheide OT Ketzür",
+    "country": "DE",
+    "region": "Potsdam-Mittelmark, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3294-von-der-kleinen-raeubertochter",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/22713-von-der-kleinen-raeubertochter/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.3271,
+    "lng": 12.6625
+  },
+  {
+    "id": "br-DE-14822-friedrichshof",
+    "name": "vom Friedrichshof",
+    "plz": "14822",
+    "ort": "Borkheide",
+    "country": "DE",
+    "region": "Potsdam-Mittelmark, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/592-vom-friedrichshof",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8349-vom-friedrichshof/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.1975,
+    "lng": 12.7851
+  },
+  {
+    "id": "br-DE-14943-mohrhof",
+    "name": "vom Mohr-Hof",
+    "plz": "14943",
+    "ort": "Luckenw./Kolzenburg",
+    "country": "DE",
+    "region": "Teltow-Fläming, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/699-vom-mohr-hof",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/82340-vom-mohr-hof/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.15,
+    "lng": 12.9667
+  },
+  {
+    "id": "br-DE-15306-kuestrinervorlan",
+    "name": "vom Küstriner Vorland",
+    "plz": "15306",
+    "ort": "Seelow",
+    "country": "DE",
+    "region": "Märkisch-Oderland, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": false,
+    "badges": [
+      "VDH"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/98739-vom-kuestriner-vorland/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 52.4677,
+    "lng": 14.3455
+  },
+  {
+    "id": "br-DE-15741-safiedler",
+    "name": "Safiedler",
+    "plz": "15741",
+    "ort": "Bestensee",
+    "country": "DE",
+    "region": "Dahme-Spreewald, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/200349-safiedler/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 52.25,
+    "lng": 13.65
+  },
+  {
+    "id": "br-DE-15749-maulbeergraben",
+    "name": "vom Maulbeergraben",
+    "plz": "15749",
+    "ort": "Brusendorf",
+    "country": "DE",
+    "region": "Dahme-Spreewald, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/693-vom-maulbeergraben",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8555-vom-maulbeergraben/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.2833,
+    "lng": 13.55
+  },
+  {
+    "id": "br-DE-15806-luchweg",
+    "name": "vom Luchweg",
+    "plz": "15806",
+    "ort": "Zossen",
+    "country": "DE",
+    "region": "Teltow-Fläming, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/688-vom-luchweg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8553-vom-luchweg/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.1667,
+    "lng": 13.4167
+  },
+  {
+    "id": "br-DE-15827-havelhexe",
+    "name": "von der Havelhexe",
+    "plz": "15827",
+    "ort": "Dahlewitz",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/644-von-der-havelhexe",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 52.3333,
+    "lng": 13.4
+  },
+  {
+    "id": "br-DE-15831-blumental",
+    "name": "aus dem Blumental",
+    "plz": "15831",
+    "ort": "Mahlow",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/541-aus-dem-blumental",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 52.3667,
+    "lng": 13.4667
+  },
+  {
+    "id": "br-DE-15859-storkowerburg",
+    "name": "von der Storkower Burg",
+    "plz": "15859",
+    "ort": "Storkow",
+    "country": "DE",
+    "region": "Oder-Spree, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/780-von-der-storkower-burg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/11907-von-der-storkower-burg/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.15,
+    "lng": 13.9167
+  },
+  {
+    "id": "br-DE-15913-spreewaldheide",
+    "name": "von der Spreewaldheide",
+    "plz": "15913",
+    "ort": "Spreewaldheide",
+    "country": "DE",
+    "region": "Dahme-Spreewald, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/22344-von-der-spreewaldheide/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 51.9833,
+    "lng": 14.2
+  },
+  {
+    "id": "br-DE-16230-barnimerland",
+    "name": "vom Barnimer Land",
+    "plz": "16230",
+    "ort": "Breydin / OT Trampe",
+    "country": "DE",
+    "region": "Barnim, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/529-vom-barnimer-land",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/2050-vom-barnimer-land/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.7274,
+    "lng": 13.723
+  },
+  {
+    "id": "br-DE-16259-goldquelle",
+    "name": "von der Goldquelle",
+    "plz": "16259",
+    "ort": "Schiffmühle",
+    "country": "DE",
+    "region": "Märkisch-Oderland, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/605-von-der-goldquelle",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7764-von-der-goldquelle/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.7826,
+    "lng": 13.9351
+  },
+  {
+    "id": "br-CH-1627-fahrni",
+    "name": "Fahrni",
+    "plz": "1627",
+    "ort": "Vaulruz (FR)",
+    "country": "CH",
+    "region": "Gruyère, Freiburg",
+    "bundesland": "Schweiz",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/157382-fahrni/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 46.6175,
+    "lng": 6.982
+  },
+  {
+    "id": "br-DE-16321-bernaurehberge",
+    "name": "von Bernau Rehberge",
+    "plz": "16321",
+    "ort": "Bernau",
+    "country": "DE",
+    "region": "Barnim, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2447-von-bernau-rehberge",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/5212-von-bernau-rehberge/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.6007,
+    "lng": 13.5162
+  },
+  {
+    "id": "br-DE-16348-bogenheide",
+    "name": "von der Bogenheide",
+    "plz": "16348",
+    "ort": "Wandlitz",
+    "country": "DE",
+    "region": "Barnim, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/547-von-der-bogenheide",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/4958-von-der-bogenheide/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.85,
+    "lng": 13.6
+  },
+  {
+    "id": "br-DE-16727-grauenritter",
+    "name": "vom grauen Ritter",
+    "plz": "16727",
+    "ort": "Oberkrämer",
+    "country": "DE",
+    "region": "Oberhavel, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3375-woy-vom-grauen-ritter",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/99196-vom-grauen-ritter/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.5833,
+    "lng": 13.3167
+  },
+  {
+    "id": "br-DE-16833-ebereschengarten",
+    "name": "vom Ebereschengarten",
+    "plz": "16833",
+    "ort": "Fehrbellin",
+    "country": "DE",
+    "region": "Ostprignitz-Ruppin, Brandenburg",
+    "bundesland": "Brandenburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2608-ebereschengarten",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8880-vom-ebereschengarten/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.85,
+    "lng": 12.7667
+  },
+  {
+    "id": "br-DE-17153-lupinenranch",
+    "name": "von der Lupinenranch",
+    "plz": "17153",
+    "ort": "Wackerow",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Mecklenburg-Vorpommern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/690-von-der-lupinenranch",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 53.7,
+    "lng": 12.9
+  },
+  {
+    "id": "br-DE-17159-sirius",
+    "name": "vom Sirius",
+    "plz": "17159",
+    "ort": "Dargun OT Stubbendorf",
+    "country": "DE",
+    "region": "Mecklenburgische Seenplatte, Mecklenburg-Vorpommern",
+    "bundesland": "Mecklenburg-Vorpommern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/765-vom-sirius",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12866-vom-sirius/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 53.8667,
+    "lng": 12.8167
+  },
+  {
+    "id": "br-DE-17358-haushildebrandt",
+    "name": "vom Haus Hildebrandt",
+    "plz": "17358",
+    "ort": "Torgelow",
+    "country": "DE",
+    "region": "Vorpommern-Greifswald, Mecklenburg-Vorpommern",
+    "bundesland": "Mecklenburg-Vorpommern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/617-vom-haus-hildebrandt",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8439-vom-haus-hildebrandt/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 53.6667,
+    "lng": 14.0333
+  },
+  {
+    "id": "br-DE-17379-rothemuehlerfors",
+    "name": "vom Rothemühler Forst",
+    "plz": "17379",
+    "ort": "Rothemühl",
+    "country": "DE",
+    "region": "Vorpommern-Greifswald, Mecklenburg-Vorpommern",
+    "bundesland": "Mecklenburg-Vorpommern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2113-rothemuehler-forst",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8818-vom-rothemuehler-forst/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 53.7333,
+    "lng": 13.8333
+  },
+  {
+    "id": "br-DE-19089-amtsbach",
+    "name": "vom Amtsbach",
+    "plz": "19089",
+    "ort": "Crivitz",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Mecklenburg-Vorpommern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/519-vom-amtsbach",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 53.5833,
+    "lng": 11.65
+  },
+  {
+    "id": "br-DE-19089-leuchtturm",
+    "name": "vom Leuchtturm",
+    "plz": "19089",
+    "ort": "Crivitz",
+    "country": "DE",
+    "region": "Ludwigslust-Parchim, Mecklenburg-Vorpommern",
+    "bundesland": "Mecklenburg-Vorpommern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8551-vom-leuchtturm/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 53.5833,
+    "lng": 11.65
+  },
+  {
+    "id": "br-CH-2127-ftb",
+    "name": "Ftb",
+    "plz": "2127",
+    "ort": "Les Bayards (NE)",
+    "country": "CH",
+    "region": "Région Val-de-Travers, Neuenburg",
+    "bundesland": "Schweiz",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/125273-ftb/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 46.9245,
+    "lng": 6.5405
+  },
+  {
+    "id": "br-DE-21614-stoertebeker",
+    "name": "Störtebeker",
+    "plz": "21614",
+    "ort": "Buxtehude/Oevelgönne",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/778-stoertebeker",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 53.466,
+    "lng": 9.6912
+  },
+  {
+    "id": "br-DE-21762-elbfeuer",
+    "name": "vom Elbfeuer",
+    "plz": "21762",
+    "ort": "Osterbruch",
+    "country": "DE",
+    "region": "Cuxhaven, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/575-vom-elbfeuer",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/3758-vom-elbfeuer/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 53.806,
+    "lng": 8.9162
+  },
+  {
+    "id": "br-DE-23824-segebergerforst",
+    "name": "vom Segeberger Forst",
+    "plz": "23824",
+    "ort": "Tensfeld",
+    "country": "DE",
+    "region": "Segeberg, Schleswig-Holstein",
+    "bundesland": "Hamburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/759-vom-segeberger-forst",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6288-vom-segeberger-forst/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 54.05,
+    "lng": 10.3167
+  },
+  {
+    "id": "br-DE-24223-schwentinetal",
+    "name": "vom Schwentinetal",
+    "plz": "24223",
+    "ort": "Schwentinental",
+    "country": "DE",
+    "region": "Plön, Schleswig-Holstein",
+    "bundesland": "Schleswig-Holstein",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/234942-vom-schwentinetal/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 54.286,
+    "lng": 10.2212
+  },
+  {
+    "id": "br-DE-24589-nessaja",
+    "name": "von Nessaja",
+    "plz": "24589",
+    "ort": "Eisendorf",
+    "country": "DE",
+    "region": "Rendsburg-Eckernförde, Schleswig-Holstein",
+    "bundesland": "Schleswig-Holstein",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8615-von-nessaja/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 54.2,
+    "lng": 9.85
+  },
+  {
+    "id": "br-DE-25451-tanneneck",
+    "name": "vom Tanneneck",
+    "plz": "25451",
+    "ort": "Quickborn",
+    "country": "DE",
+    "region": "Pinneberg, Schleswig-Holstein",
+    "bundesland": "Hamburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/783-vom-tanneneck",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8705-vom-tanneneck/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 53.7293,
+    "lng": 9.9128
+  },
+  {
+    "id": "br-DE-25782-zwischendenmeere",
+    "name": "Zwischen den Meeren",
+    "plz": "25782",
+    "ort": "Welmbüttel",
+    "country": "DE",
+    "region": "Dithmarschen, Schleswig-Holstein",
+    "bundesland": "Schleswig-Holstein",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/22614-zwischen-den-meeren/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 54.2167,
+    "lng": 9.35
+  },
+  {
+    "id": "br-DE-26129-hauseanin",
+    "name": "vom Hause Anin",
+    "plz": "26129",
+    "ort": "Oldenburg",
+    "country": "DE",
+    "region": "Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/626-vom-hause-anin",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/10572-vom-hause-anin/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 3403,
+    "lng": 53.1547
+  },
+  {
+    "id": "br-DE-26133-norderdiek",
+    "name": "vom Norderdiek",
+    "plz": "26133",
+    "ort": "Oldenburg",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/713-vom-norderdiek",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 3403,
+    "lng": 53.1156
+  },
+  {
+    "id": "br-DE-26209-schattenspiel",
+    "name": "vom Schattenspiel",
+    "plz": "26209",
+    "ort": "Hatten",
+    "country": "DE",
+    "region": "Oldenburg, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3261-vom-schattenspiel",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/20328-vom-schattenspiel/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 53.0167,
+    "lng": 8.35
+  },
+  {
+    "id": "br-DE-26340-fuhrenblick",
+    "name": "vom Fuhrenblick",
+    "plz": "26340",
+    "ort": "Zetel",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/595-vom-fuhrenblick",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 53.4022,
+    "lng": 7.9645
+  },
+  {
+    "id": "br-DE-26409-moenserhof",
+    "name": "vom Mönser Hof",
+    "plz": "26409",
+    "ort": "Wittmund",
+    "country": "DE",
+    "region": "Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3158-vom-moenser-hof",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/5371-vom-moenser-hof-adrk/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 53.597,
+    "lng": 7.7438
+  },
+  {
+    "id": "br-DE-26670-lengenerland",
+    "name": "vom Lengener Land",
+    "plz": "26670",
+    "ort": "Stapel",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/683-vom-lengener-land",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 53.3056,
+    "lng": 7.7512
+  },
+  {
+    "id": "br-DE-26810-steenfelderklost",
+    "name": "vom Steenfelder Kloster",
+    "plz": "26810",
+    "ort": "Westoverledingen",
+    "country": "DE",
+    "region": "Leer, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/772-vom-steenfelder-kloster",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/4824-vom-steenfelder-kloster/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 53.15,
+    "lng": 7.4667
+  },
+  {
+    "id": "br-DE-26831-rheiderland",
+    "name": "vom Rheiderland",
+    "plz": "26831",
+    "ort": "Bunderhee",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3068-vom-rheiderland",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 53.15,
+    "lng": 7.2667
+  },
+  {
+    "id": "br-DE-26871-fehnkolonie",
+    "name": "von der Fehnkolonie",
+    "plz": "26871",
+    "ort": "Papenburg",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/586-von-der-fehnkolonie",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 53.0769,
+    "lng": 7.3997
+  },
+  {
+    "id": "br-DE-27367-schailohranch",
+    "name": "von der Schailoh-Ranch",
+    "plz": "27367",
+    "ort": "Horstedt",
+    "country": "DE",
+    "region": "Rotenburg (Wümme), Niedersachsen",
+    "bundesland": "Hamburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3444-von-der-schailoh-ranch",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/235452-von-der-schailoh-ranch/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 53.1333,
+    "lng": 9.2167
+  },
+  {
+    "id": "br-DE-27404-fleischer",
+    "name": "vom Fleischer",
+    "plz": "27404",
+    "ort": "Heeslingen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/591-vom-fleischer",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 53.35,
+    "lng": 9.2333
+  },
+  {
+    "id": "br-DE-27412-belzebub",
+    "name": "vom Belzebub",
+    "plz": "27412",
+    "ort": "Vorwerk-Dipshorn",
+    "country": "DE",
+    "region": "Rotenburg (Wümme), Niedersachsen",
+    "bundesland": "Hamburg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/531-vom-belzebub",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8181-vom-belzebub/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 53.1833,
+    "lng": 9.15
+  },
+  {
+    "id": "br-DE-27628-blauenstahl",
+    "name": "vom Blauen Stahl",
+    "plz": "27628",
+    "ort": "Uthlede",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/537-vom-blauen-stahl",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 53.3667,
+    "lng": 8.5333
+  },
+  {
+    "id": "br-DE-27777-leuchtturm",
+    "name": "vom Leuchtturm",
+    "plz": "27777",
+    "ort": "Ganderkesee",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/685-vom-leuchtturm",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 53.0635,
+    "lng": 8.5557
+  },
+  {
+    "id": "br-DE-27801-hauseanin",
+    "name": "vom Hause Anin",
+    "plz": "27801",
+    "ort": "Dötlingen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/625-vom-hause-anin-2",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 52.9333,
+    "lng": 8.3833
+  },
+  {
+    "id": "br-DE-31556-dengolanhoehen",
+    "name": "von den Golan-Höhen",
+    "plz": "31556",
+    "ort": "Wölpinghausen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/602-von-den-golan-hoehen",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 52.4193,
+    "lng": 9.2732
+  },
+  {
+    "id": "br-DE-31556-woelpinghausen",
+    "name": "von Wölpinghausen",
+    "plz": "31556",
+    "ort": "Wölpinghausen",
+    "country": "DE",
+    "region": "Schaumburg, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/814-von-woelpinghausen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8814-von-woelpinghausen/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.4193,
+    "lng": 9.2732
+  },
+  {
+    "id": "br-DE-31675-dengolanhoehen",
+    "name": "von den Golan-Höhen",
+    "plz": "31675",
+    "ort": "Bückeburg",
+    "country": "DE",
+    "region": "Schaumburg, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/603-von-den-golan-hoehen-2",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/20326-von-den-golan-hoehen/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.2644,
+    "lng": 9.0626
+  },
+  {
+    "id": "br-DE-31848-deisterhorst",
+    "name": "vom Deisterhorst",
+    "plz": "31848",
+    "ort": "Bad Münder",
+    "country": "DE",
+    "region": "Hameln-Pyrmont, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/565-vom-deisterhorst",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8338-vom-deisterhorst/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.1976,
+    "lng": 9.45
+  },
+  {
+    "id": "br-DE-32457-kaiserdenkmal",
+    "name": "vom Kaiserdenkmal",
+    "plz": "32457",
+    "ort": "Porta Westfalica",
+    "country": "DE",
+    "region": "Minden-Lübbecke, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2411-vom-kaiserdenkmal",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/5909-vom-kaiserdenkmal/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.2489,
+    "lng": 8.9276
+  },
+  {
+    "id": "br-DE-35094-denwichtelhaeuse",
+    "name": "von den Wichtelhäusern",
+    "plz": "35094",
+    "ort": "Lahntal",
+    "country": "DE",
+    "region": "Marburg-Biedenkopf, Hessen",
+    "bundesland": "Hessen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/808-von-den-wichtelhaeusern",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8812-von-den-wichtelhaeusern/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.8619,
+    "lng": 8.6976
+  },
+  {
+    "id": "br-DE-35789-weiltal",
+    "name": "vom Weiltal",
+    "plz": "35789",
+    "ort": "Weilmünster",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Hessen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3357-vom-weiltal",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.4128,
+    "lng": 8.3917
+  },
+  {
+    "id": "br-DE-37115-denkrawallbruede",
+    "name": "von den Krawallbrüdern",
+    "plz": "37115",
+    "ort": "Duderstadt",
+    "country": "DE",
+    "region": "Göttingen, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3243-vd-krawallbruedern",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/15057-von-den-krawallbruedern/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.5158,
+    "lng": 10.2385
+  },
+  {
+    "id": "br-DE-37445-eylauerhof",
+    "name": "vom Eylauer Hof",
+    "plz": "37445",
+    "ort": "Walkenried / Zorge",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3043-eylauer-hof",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.5833,
+    "lng": 10.6167
+  },
+  {
+    "id": "br-DE-38170-heidebaeren",
+    "name": "vom Heidebären",
+    "plz": "38170",
+    "ort": "Schöppenstedt",
+    "country": "DE",
+    "region": "Wolfenbüttel, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/645-vom-heidebaeren",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8449-vom-heidebaeren/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.1333,
+    "lng": 10.7833
+  },
+  {
+    "id": "br-DE-38550-lesharo",
+    "name": "von Lesharo",
+    "plz": "38550",
+    "ort": "Isenbüttel",
+    "country": "DE",
+    "region": "Gifhorn, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/684-von-lesharo",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6286-von-lesharo/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.4336,
+    "lng": 10.5865
+  },
+  {
+    "id": "br-DE-38723-boesewicht",
+    "name": "vom Bösewicht",
+    "plz": "38723",
+    "ort": "Seesen",
+    "country": "DE",
+    "region": "Goslar, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2569-vom-boesewicht",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6278-vom-boesewicht/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.9073,
+    "lng": 10.1661
+  },
+  {
+    "id": "br-DE-38820-kleinenloewen",
+    "name": "vom Kleinen Löwen",
+    "plz": "38820",
+    "ort": "Halberdstadt",
+    "country": "DE",
+    "region": "Harz, Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/666-vom-kleinen-loewen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12962-vom-kleinen-loewen/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.8883,
+    "lng": 11.0572
+  },
+  {
+    "id": "br-DE-38871-denharzereulen",
+    "name": "von den Harzer Eulen",
+    "plz": "38871",
+    "ort": "Ilsenburg",
+    "country": "DE",
+    "region": "Harz, Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK",
+      "VDH"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/20311-von-den-harzer-eulen/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 51.8667,
+    "lng": 10.6833
+  },
+  {
+    "id": "br-DE-38899-harzerland",
+    "name": "vom Harzer Land",
+    "plz": "38899",
+    "ort": "Hasselfelde",
+    "country": "DE",
+    "region": "Harz, Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/615-vom-harzer-land",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/2929-vom-harzer-land/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.6833,
+    "lng": 10.7833
+  },
+  {
+    "id": "br-DE-39110-denkleinenhelden",
+    "name": "von den Kleinen Helden",
+    "plz": "39110",
+    "ort": "Magdeburg",
+    "country": "DE",
+    "region": "Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/10301-von-den-kleinen-helden/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 15003,
+    "lng": 52.1263
+  },
+  {
+    "id": "br-DE-39143-goldenenstern",
+    "name": "vom Goldenen Stern",
+    "plz": "39143",
+    "ort": "Altenhausen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen / Hessen / Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/604-vom-goldenen-stern",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ]
+  },
+  {
+    "id": "br-DE-39164-belgiantigers",
+    "name": "Belgian Tigers",
+    "plz": "39164",
+    "ort": "Wanzleben Börde - OT Stadt Frankfurt",
+    "country": "DE",
+    "region": "Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3225-belgian-tigers",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7583-belgian-tigers/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.058,
+    "lng": 11.4254
+  },
+  {
+    "id": "br-DE-39340-teufelskueche",
+    "name": "von der Teufelsküche",
+    "plz": "39340",
+    "ort": "Haldensleben",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/index.php/de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2101-von-der-teufelskueche-neu",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 52.3006,
+    "lng": 11.4303
+  },
+  {
+    "id": "br-DE-39443-spitzbubenberg",
+    "name": "vom Spitzbubenberg",
+    "plz": "39443",
+    "ort": "Staßfurt",
+    "country": "DE",
+    "region": "Salzlandkreis, Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/21428-vom-spitzbubenberg/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 51.8583,
+    "lng": 11.6833
+  },
+  {
+    "id": "br-DE-40670-hausewenk",
+    "name": "vom Hause Wenk",
+    "plz": "40670",
+    "ort": "Meerbusch",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3435-zwinger-vom-hause-wenk",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.2734,
+    "lng": 6.6484
+  },
+  {
+    "id": "br-DE-40764-altenzollhaus",
+    "name": "vom alten Zollhaus",
+    "plz": "40764",
+    "ort": "Langenfeld",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3429-vom-alten-zollhaus",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.1102,
+    "lng": 6.9604
+  },
+  {
+    "id": "br-DE-41468-rheinfaehre",
+    "name": "von der Rheinfähre",
+    "plz": "41468",
+    "ort": "Neuss Uedesheim",
+    "country": "DE",
+    "region": "Rhein-Kreis Neuss, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/736-von-der-rheinfaehre",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/4125-von-der-rheinfaehre/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.1646,
+    "lng": 6.7519
+  },
+  {
+    "id": "br-DE-41836-junkerberg",
+    "name": "vom Junkerberg",
+    "plz": "41836",
+    "ort": "Hückelhoven",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/662-vom-junkerberg",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.049,
+    "lng": 6.226
+  },
+  {
+    "id": "br-DE-41844-zauberwald",
+    "name": "vom Zauberwald",
+    "plz": "41844",
+    "ort": "Wegberg",
+    "country": "DE",
+    "region": "Heinsberg, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/818-vom-zauberwald",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12865-vom-zauberwald/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.15,
+    "lng": 6.2667
+  },
+  {
+    "id": "br-DE-42551-rottberg",
+    "name": "vom Rottberg",
+    "plz": "42551",
+    "ort": "Velbert",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/738-vom-rottberg",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.3434,
+    "lng": 7.0594
+  },
+  {
+    "id": "br-DE-42579-isenbuegelerkopf",
+    "name": "vom Isenbügeler Kopf",
+    "plz": "42579",
+    "ort": "Heiligenhaus",
+    "country": "DE",
+    "region": "Mettmann, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2410-vom-isenbuegeler-kopf",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8822-vom-isenbuegeler-kopf/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.3167,
+    "lng": 6.9667
+  },
+  {
+    "id": "br-DE-42657-aachenertor",
+    "name": "vom Aachener Tor",
+    "plz": "42657",
+    "ort": "Solingen",
+    "country": "DE",
+    "region": "Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/511-vom-aachener-tor",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8174-vom-aachener-tor/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 5122,
+    "lng": 51.1532
+  },
+  {
+    "id": "br-CH-4433-wildensteinersch",
+    "name": "vom Wildensteiner Schloss",
+    "plz": "4433",
+    "ort": "Ramlinsburg (BL)",
+    "country": "CH",
+    "region": "Liestal, Basel-Landschaft",
+    "bundesland": "Schweiz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK",
+      "SRC"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7551-vom-wildensteiner-schloss/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 47.4495,
+    "lng": 7.7675
+  },
+  {
+    "id": "br-DE-44357-emsinghof",
+    "name": "vom Emsinghof",
+    "plz": "44357",
+    "ort": "Dortmund",
+    "country": "DE",
+    "region": "Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3297-vom-emsinghof",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/22682-vom-emsinghof/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 5913,
+    "lng": 51.5161
+  },
+  {
+    "id": "br-DE-44388-everstal",
+    "name": "vom Everstal",
+    "plz": "44388",
+    "ort": "Dortmund",
+    "country": "DE",
+    "region": "Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/585-vom-everstal",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8345-vom-everstal/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 5913,
+    "lng": 51.501
+  },
+  {
+    "id": "br-CH-4463-stjakobanbirs",
+    "name": "von St. Jakob an der Birs",
+    "plz": "4463",
+    "ort": "Buus (BL)",
+    "country": "CH",
+    "region": "Sissach, Basel-Landschaft",
+    "bundesland": "Schweiz",
+    "adrkMember": false,
+    "badges": [
+      "SRC"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7691-von-st-jakob-an-der-birs/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 47.5062,
+    "lng": 7.8681
+  },
+  {
+    "id": "br-CH-4467-isoheimet",
+    "name": "vom Isoheimet",
+    "plz": "4467",
+    "ort": "Rothenfluh (BL)",
+    "country": "CH",
+    "region": "Sissach, Basel-Landschaft",
+    "bundesland": "Schweiz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK",
+      "SRC"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7451-vom-isoheimet/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 47.4681,
+    "lng": 7.9163
+  },
+  {
+    "id": "br-DE-44797-ruhrpott",
+    "name": "vom Ruhrpott",
+    "plz": "44797",
+    "ort": "Bochum",
+    "country": "DE",
+    "region": "Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/235451-rottweiler-ruhrpott/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 5911,
+    "lng": 51.4285
+  },
+  {
+    "id": "br-DE-44892-galgenfeld",
+    "name": "vom Galgenfeld",
+    "plz": "44892",
+    "ort": "Bochum",
+    "country": "DE",
+    "region": "Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/597-vom-galgenfeld",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/4744-vom-galgenfeld/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 5911,
+    "lng": 51.4745
+  },
+  {
+    "id": "br-DE-45711-muensterlandtor",
+    "name": "vom Münsterland-Tor",
+    "plz": "45711",
+    "ort": "Datteln",
+    "country": "DE",
+    "region": "Recklinghausen, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/705-vom-muensterland-tor",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8614-vom-muensterland-tor/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.6436,
+    "lng": 7.3338
+  },
+  {
+    "id": "br-DE-46240-hausfeiler",
+    "name": "vom Haus Feiler",
+    "plz": "46240",
+    "ort": "Bottrop",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3441-vom-haus-feiler",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 5512,
+    "lng": 51.5167
+  },
+  {
+    "id": "br-CH-4626-erzengellupus",
+    "name": "vom Erzengel Lupus",
+    "plz": "4626",
+    "ort": "Niederbuchsiten (SO)",
+    "country": "CH",
+    "region": "Thal-Gäu, Solothurn",
+    "bundesland": "Schweiz",
+    "adrkMember": false,
+    "badges": [
+      "SRC"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/131661-vom-erzengel-lupus/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 47.2881,
+    "lng": 7.7782
+  },
+  {
+    "id": "br-DE-46348-erlerteufelsstei",
+    "name": "vom Erler Teufelsstein",
+    "plz": "46348",
+    "ort": "Raesfeld-Erle",
+    "country": "DE",
+    "region": "Borken, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/581-vom-erler-teufelsstein",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8342-vom-erler-teufelsstein/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.7667,
+    "lng": 6.85
+  },
+  {
+    "id": "br-DE-46569-oberhausenernord",
+    "name": "vom Oberhausener Norden",
+    "plz": "46569",
+    "ort": "Hünxe",
+    "country": "DE",
+    "region": "Wesel, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8616-vom-oberhausener-norden/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 51.65,
+    "lng": 6.7833
+  },
+  {
+    "id": "br-DE-47269-heltorferforst",
+    "name": "vom Heltorfer Forst",
+    "plz": "47269",
+    "ort": "Duisburg",
+    "country": "DE",
+    "region": "Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK",
+      "VDH"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8420-vom-heltorfer-forst/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 5112,
+    "lng": 51.36
+  },
+  {
+    "id": "br-DE-47443-cassanova",
+    "name": "vom Cassanova",
+    "plz": "47443",
+    "ort": "Moers",
+    "country": "DE",
+    "region": "Wesel, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/559-vom-cassanova",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6279-vom-cassanova/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.4542,
+    "lng": 6.6679
+  },
+  {
+    "id": "br-DE-47443-wratzaberg",
+    "name": "von Wratzaberg",
+    "plz": "47443",
+    "ort": "Moers",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3399-von-wratzaberg",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.4542,
+    "lng": 6.6679
+  },
+  {
+    "id": "br-DE-47447-hausekamp",
+    "name": "vom Hause Kamp",
+    "plz": "47447",
+    "ort": "Moers",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/633-vom-hause-kamp",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.45,
+    "lng": 6.65
+  },
+  {
+    "id": "br-DE-47447-holzmichl",
+    "name": "vom Holzmichl",
+    "plz": "47447",
+    "ort": "Moers",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/656-vom-holzmichl",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.45,
+    "lng": 6.65
+  },
+  {
+    "id": "br-DE-47506-heltorferforst",
+    "name": "vom Heltorfer Forst",
+    "plz": "47506",
+    "ort": "Neukirchen-Vluyn",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/647-vom-heltorfer-forst",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.45,
+    "lng": 6.55
+  },
+  {
+    "id": "br-DE-47608-eisernenkreuz",
+    "name": "vom Eisernen Kreuz",
+    "plz": "47608",
+    "ort": "Geldern",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/572-vom-eisernen-kreuz",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.5203,
+    "lng": 6.34
+  },
+  {
+    "id": "br-DE-47803-willicherwappen",
+    "name": "vom Willicher Wappen",
+    "plz": "47803",
+    "ort": "Krefeld",
+    "country": "DE",
+    "region": "Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/813-vom-willicher-wappen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/9384-vom-willicher-wappen/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 5114,
+    "lng": 51.3516
+  },
+  {
+    "id": "br-DE-47929-hagelkreuz",
+    "name": "vom Hagelkreuz",
+    "plz": "47929",
+    "ort": "Grefrath",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/612-vom-hagelkreuz",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.3451,
+    "lng": 6.35
+  },
+  {
+    "id": "br-DE-48153-zumreichsgrafenv",
+    "name": "zum Reichsgrafen von Velen",
+    "plz": "48153",
+    "ort": "Münster",
+    "country": "DE",
+    "region": "Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/733-zum-reichsgrafen-von-velen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/591-zum-reichsgrafen-von-velen/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 5515,
+    "lng": 51.9268
+  },
+  {
+    "id": "br-DE-48527-grafschaft",
+    "name": "aus der Grafschaft",
+    "plz": "48527",
+    "ort": "Nordhorn",
+    "country": "DE",
+    "region": "Grafschaft Bentheim, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/606-aus-der-grafschaft",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/2027-aus-der-grafschaft/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.4491,
+    "lng": 7.0518
+  },
+  {
+    "id": "br-DE-48653-gorchfock",
+    "name": "von der Gorch-Fock",
+    "plz": "48653",
+    "ort": "Coesfeld",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/1940-von-der-gorch-fock",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.9312,
+    "lng": 7.1714
+  },
+  {
+    "id": "br-DE-48703-toepferstadt",
+    "name": "von der Töpferstadt",
+    "plz": "48703",
+    "ort": "Stadtlohn",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/790-von-der-toepferstadt",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 51.9814,
+    "lng": 6.9346
+  },
+  {
+    "id": "br-DE-49163-bohmterheide",
+    "name": "aus der Bohmter Heide",
+    "plz": "49163",
+    "ort": "Bohmte",
+    "country": "DE",
+    "region": "Osnabrück, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/548-aus-der-bohmter-heide",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8790-aus-der-bohmter-heide/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.3585,
+    "lng": 8.3046
+  },
+  {
+    "id": "br-DE-49163-lakotacamp",
+    "name": "vom Lakotacamp",
+    "plz": "49163",
+    "ort": "Bohmte",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2572-vom-lakotacamp",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 52.3585,
+    "lng": 8.3046
+  },
+  {
+    "id": "br-DE-49324-mellerberg",
+    "name": "vom Meller Berg",
+    "plz": "49324",
+    "ort": "Melle",
+    "country": "DE",
+    "region": "Osnabrück, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/695-vom-meller-berg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8556-vom-meller-berg/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.1977,
+    "lng": 8.3389
+  },
+  {
+    "id": "br-DE-49393-braegelermoor",
+    "name": "vom Brägeler Moor",
+    "plz": "49393",
+    "ort": "Lohne",
+    "country": "DE",
+    "region": "Vechta, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/550-vom-braegeler-moor",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8189-vom-braegeler-moor/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.6589,
+    "lng": 8.225
+  },
+  {
+    "id": "br-DE-49401-capgutenhoffnung",
+    "name": "vom Cap der Guten Hoffnung",
+    "plz": "49401",
+    "ort": "Damme",
+    "country": "DE",
+    "region": "Vechta, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/558-vom-cap-der-guten-hoffnung",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8192-vom-cap-der-guten-hoffnung/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.5167,
+    "lng": 8.2
+  },
+  {
+    "id": "br-DE-49593-goldhuegel",
+    "name": "vom Goldhügel",
+    "plz": "49593",
+    "ort": "Bersenbrück",
+    "country": "DE",
+    "region": "Osnabrück, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK",
+      "VDH"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/98792-vom-goldhuegel/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 52.5518,
+    "lng": 7.9453
+  },
+  {
+    "id": "br-DE-49681-spellermoor",
+    "name": "vom Speller Moor",
+    "plz": "49681",
+    "ort": "Garrel",
+    "country": "DE",
+    "region": "Cloppenburg, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/238761-vom-speller-moor/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 52.95,
+    "lng": 8.0167
+  },
+  {
+    "id": "br-DE-49811-burgtor",
+    "name": "vom Burgtor",
+    "plz": "49811",
+    "ort": "Lingen",
+    "country": "DE",
+    "region": "Emsland, Niedersachsen",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2596-vom-burgtor",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/234661-vom-burgtor/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 52.5167,
+    "lng": 7.3167
+  },
+  {
+    "id": "br-DE-49824-oberhausenernord",
+    "name": "vom Oberhausener Norden",
+    "plz": "49824",
+    "ort": "Laar",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Niedersachsen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/715-vom-oberhausener-norden",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 52.5833,
+    "lng": 6.9333
+  },
+  {
+    "id": "br-DE-50129-altentroll",
+    "name": "vom alten Troll",
+    "plz": "50129",
+    "ort": "Bergheim",
+    "country": "DE",
+    "region": "Rhein-Erft-Kreis, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK",
+      "VDH"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/4100-vom-alten-troll/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 50.9741,
+    "lng": 6.6794
+  },
+  {
+    "id": "br-DE-50171-kommandeursburg",
+    "name": "von der Kommandeursburg",
+    "plz": "50171",
+    "ort": "Kerpen",
+    "country": "DE",
+    "region": "Rhein-Erft-Kreis, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": false,
+    "badges": [
+      "VDH"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8672-von-der-kommandeursburg/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 50.8791,
+    "lng": 6.6939
+  },
+  {
+    "id": "br-DE-50259-briemengarten",
+    "name": "vom Briemengarten",
+    "plz": "50259",
+    "ort": "Puhlheim",
+    "country": "DE",
+    "region": "Rhein-Erft-Kreis, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2131-vom-briemengarten",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8820-vom-briemengarten/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.9734,
+    "lng": 6.7984
+  },
+  {
+    "id": "br-DE-50767-altentroll",
+    "name": "vom Alten Troll",
+    "plz": "50767",
+    "ort": "Köln",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/516-vom-alten-troll",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 5315,
+    "lng": 51.0049
+  },
+  {
+    "id": "br-DE-52074-aachenerschneebe",
+    "name": "vom Aachener Schneeberg",
+    "plz": "52074",
+    "ort": "Aachen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/510-vom-aachener-schneeberg",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.7479,
+    "lng": 6.0486
+  },
+  {
+    "id": "br-DE-52156-shambala",
+    "name": "von Shambala",
+    "plz": "52156",
+    "ort": "Monschau-Rohren",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/761-von-shambala",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.5608,
+    "lng": 6.2569
+  },
+  {
+    "id": "br-DE-52249-shambala",
+    "name": "von Shambala",
+    "plz": "52249",
+    "ort": "Eschweiler",
+    "country": "DE",
+    "region": "Städteregion Aachen, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/4404-von-shambala/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 50.8237,
+    "lng": 6.2675
+  },
+  {
+    "id": "br-CH-5234-holzbruenneli",
+    "name": "vom Holzbrünneli",
+    "plz": "5234",
+    "ort": "Villigen (AG)",
+    "country": "CH",
+    "region": "Brugg, Aargau",
+    "bundesland": "Schweiz",
+    "adrkMember": false,
+    "badges": [
+      "SRC"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7447-vom-holzbruenneli/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 47.5294,
+    "lng": 8.1974
+  },
+  {
+    "id": "br-DE-52382-baerenschlucht",
+    "name": "von der Bärenschlucht",
+    "plz": "52382",
+    "ort": "Niederzier",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/526-von-der-baerenschlucht",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.866,
+    "lng": 6.4346
+  },
+  {
+    "id": "br-DE-52457-charco",
+    "name": "vom Charco",
+    "plz": "52457",
+    "ort": "Aldenhoven",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/560-vom-charco",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.8924,
+    "lng": 6.2746
+  },
+  {
+    "id": "br-DE-53547-bluetenstadt",
+    "name": "von der Blütenstadt",
+    "plz": "53547",
+    "ort": "Hümmerich",
+    "country": "DE",
+    "region": "Neuwied, Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3055-von-der-bluetenstadt",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/9013-von-der-bluetenstadt/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.55,
+    "lng": 7.3
+  },
+  {
+    "id": "br-DE-53859-hauseschrader",
+    "name": "vom Hause Schrader",
+    "plz": "53859",
+    "ort": "Niederkassel",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/641-vom-hause-schrader",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.8001,
+    "lng": 7.049
+  },
+  {
+    "id": "br-DE-53881-teufelsader",
+    "name": "von der Teufelsader",
+    "plz": "53881",
+    "ort": "Euskirchen",
+    "country": "DE",
+    "region": "Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/15279-von-der-teufelsader/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 50.6272,
+    "lng": 6.8478
+  },
+  {
+    "id": "br-DE-53945-fuchsfarm",
+    "name": "von der Fuchsfarm",
+    "plz": "53945",
+    "ort": "Blankenheim",
+    "country": "DE",
+    "region": "Euskirchen, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/593-von-der-fuchsfarm",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/592-von-der-fuchsfarm/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.4333,
+    "lng": 6.65
+  },
+  {
+    "id": "br-DE-54597-schmugglerwald",
+    "name": "vom Schmugglerwald",
+    "plz": "54597",
+    "ort": "Auw bei Prüm",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3351-vom-schmugglerwald",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.1333,
+    "lng": 6.3167
+  },
+  {
+    "id": "br-DE-54640-desgladiateursde",
+    "name": "des Gladiateurs de l'Est",
+    "plz": "54640",
+    "ort": "Tucquegnieux  Frankreich",
+    "country": "DE",
+    "region": "Meurthe-et-Moselle (54), Grand Est",
+    "bundesland": "Saarland",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/25748-des-gladiateurs-de-l-est/",
+    "sources": [
+      "rottweiler.de"
+    ]
+  },
+  {
+    "id": "br-DE-54640-felsenkraft",
+    "name": "Felsen der Kraft",
+    "plz": "54640",
+    "ort": "Bettainvillers  Frankreich",
+    "country": "DE",
+    "region": "Meurthe-et-Moselle (54), Grand Est",
+    "bundesland": "Saarland",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/116236-felsen-der-kraft/",
+    "sources": [
+      "rottweiler.de"
+    ]
+  },
+  {
+    "id": "br-DE-54662-hauseenzian",
+    "name": "vom Hause Enzian",
+    "plz": "54662",
+    "ort": "Speicher",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/630-vom-hause-enzian",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.95,
+    "lng": 6.6333
+  },
+  {
+    "id": "br-DE-55411-mittelrheintal",
+    "name": "vom Mittelrheintal",
+    "plz": "55411",
+    "ort": "Bingen",
+    "country": "DE",
+    "region": "Mainz-Bingen, Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/697-vom-mittelrheintal",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8608-vom-mittelrheintal/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.9596,
+    "lng": 7.9194
+  },
+  {
+    "id": "br-CH-5636-schwingerhuus",
+    "name": "vom Schwingerhuus",
+    "plz": "5636",
+    "ort": "Benzenschwil (AG)",
+    "country": "CH",
+    "region": "Muri, Aargau",
+    "bundesland": "Schweiz",
+    "adrkMember": false,
+    "badges": [
+      "SRC"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7518-vom-schwingerhuus/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 47.2466,
+    "lng": 8.3646
+  },
+  {
+    "id": "br-DE-56564-altheddesdorf",
+    "name": "von Alt-Heddesdorf",
+    "plz": "56564",
+    "ort": "Neuwied",
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2509-von-alt-heddesdorf",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/5540-von-alt-heddesdorf/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.4326,
+    "lng": 7.463
+  },
+  {
+    "id": "br-DE-56567-karbach",
+    "name": "von der Karbach",
+    "plz": "56567",
+    "ort": "Neuwied",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3062-von-der-karbach",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.4565,
+    "lng": 7.4693
+  },
+  {
+    "id": "br-DE-56575-emserhuette",
+    "name": "von der Emser Hütte",
+    "plz": "56575",
+    "ort": "Weißenthurm",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3170-von-der-emser-huette",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.4088,
+    "lng": 7.4751
+  },
+  {
+    "id": "br-DE-56599-meesenburg",
+    "name": "von der Meesenburg",
+    "plz": "56599",
+    "ort": "Leutesdorf",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3282-von-der-meesenburg",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.45,
+    "lng": 7.3833
+  },
+  {
+    "id": "br-DE-56637-burgwernerseck",
+    "name": "von der Burg Wernerseck",
+    "plz": "56637",
+    "ort": "Plaidt",
+    "country": "DE",
+    "region": "Mayen-Koblenz, Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3264-von-der-burg-wernerseck",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12097-von-der-burg-wernerseck/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.4,
+    "lng": 7.4
+  },
+  {
+    "id": "br-DE-57339-siegquelle",
+    "name": "von der Siegquelle",
+    "plz": "57339",
+    "ort": "Erndtebrück",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/762-von-der-siegquelle",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.9833,
+    "lng": 8.2667
+  },
+  {
+    "id": "br-DE-57420-descompagnonsduk",
+    "name": "des Compagnons d'Ukraine",
+    "plz": "57420",
+    "ort": "Secourt  Frankreich",
+    "country": "DE",
+    "region": "Moselle (57), Grand Est",
+    "bundesland": "Saarland",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/116239-des-compagnons-d-ukraine/",
+    "sources": [
+      "rottweiler.de"
+    ]
+  },
+  {
+    "id": "br-DE-57525-desducsdelafonta",
+    "name": "des Ducs de la Fontaine",
+    "plz": "57525",
+    "ort": "Talange  Frankreich",
+    "country": "DE",
+    "region": "Moselle (57), Grand Est",
+    "bundesland": "Saarland",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/100806-des-ducs-de-la-fontaine/",
+    "sources": [
+      "rottweiler.de"
+    ]
+  },
+  {
+    "id": "br-DE-57590-lessaphirsdelarj",
+    "name": "les Saphirs de Larjekda",
+    "plz": "57590",
+    "ort": "Chicourt  Frankreich",
+    "country": "DE",
+    "region": "Moselle (57), Grand Est",
+    "bundesland": "Saarland",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/170526-les-saphirs-de-larjekda/",
+    "sources": [
+      "rottweiler.de"
+    ]
+  },
+  {
+    "id": "br-DE-57620-delaconstellatio",
+    "name": "de la Constellation de Sirius",
+    "plz": "57620",
+    "ort": "Lemberg  Frankreich",
+    "country": "DE",
+    "region": "Moselle (57), Grand Est",
+    "bundesland": "Saarland",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/116240-de-la-constellation-de-sirius/",
+    "sources": [
+      "rottweiler.de"
+    ]
+  },
+  {
+    "id": "br-DE-57635-heeresgruppe",
+    "name": "von der Heeresgruppe",
+    "plz": "57635",
+    "ort": "Oberirsen",
+    "country": "DE",
+    "region": "Altenkirchen, Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3095-von-der-heeresgruppe",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8508-von-der-heeresgruppe/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.7167,
+    "lng": 7.55
+  },
+  {
+    "id": "br-DE-57655-desgardiensdulag",
+    "name": "des Gardiens du Lagoon",
+    "plz": "57655",
+    "ort": "Boulange  Frankreich",
+    "country": "DE",
+    "region": "Moselle (57), Grand Est",
+    "bundesland": "Saarland",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/176770-des-gardiens-du-lagoon/",
+    "sources": [
+      "rottweiler.de"
+    ]
+  },
+  {
+    "id": "br-DE-57670-hellimerhof",
+    "name": "vom Hellimer Hof",
+    "plz": "57670",
+    "ort": "Torcheville  Frankreich",
+    "country": "DE",
+    "region": "Moselle (57), Grand Est",
+    "bundesland": "Saarland",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/30993-vom-hellimer-hof/",
+    "sources": [
+      "rottweiler.de"
+    ]
+  },
+  {
+    "id": "br-DE-57690-prigord",
+    "name": "von Périgord",
+    "plz": "57690",
+    "ort": "Marange-Zondrange  Frankreich",
+    "country": "DE",
+    "region": "Moselle (57), Grand Est",
+    "bundesland": "Saarland",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/100086-von-perigord/",
+    "sources": [
+      "rottweiler.de"
+    ]
+  },
+  {
+    "id": "br-DE-57880-duvalhalladesang",
+    "name": "du Valhalla des Anges Noirs",
+    "plz": "57880",
+    "ort": "Ham-sous-Varsberg  Frankreich",
+    "country": "DE",
+    "region": "Moselle (57), Grand Est",
+    "bundesland": "Saarland",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/100085-du-valhalla-des-anges-noirs/",
+    "sources": [
+      "rottweiler.de"
+    ]
+  },
+  {
+    "id": "br-DE-57950-dessaphirsducopp",
+    "name": "des Saphirs du Copper Canyon",
+    "plz": "57950",
+    "ort": "Metz  Frankreich",
+    "country": "DE",
+    "region": "Moselle (57), Grand Est",
+    "bundesland": "Saarland",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/110685-des-saphirs-du-copper-canyon/",
+    "sources": [
+      "rottweiler.de"
+    ]
+  },
+  {
+    "id": "br-DE-58285-hardebuscherhof",
+    "name": "vom Hardebuscher Hof",
+    "plz": "58285",
+    "ort": "Gevelsberg",
+    "country": "DE",
+    "region": "Ennepe-Ruhr-Kreis, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/614-vom-hardebuscher-hof",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/2672-vom-hardebuscher-hof/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.3264,
+    "lng": 7.3559
+  },
+  {
+    "id": "br-DE-58644-lenneufer",
+    "name": "vom Lenneufer",
+    "plz": "58644",
+    "ort": "Iserlohn",
+    "country": "DE",
+    "region": "Märkischer Kreis, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3255-vom-lenneufer",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/15106-vom-lenneufer/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.3246,
+    "lng": 7.6968
+  },
+  {
+    "id": "br-DE-59394-arenbergerland",
+    "name": "vom Arenberger Land",
+    "plz": "59394",
+    "ort": "Nordkirchen",
+    "country": "DE",
+    "region": "Coesfeld, Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/520-vom-arenberger-land",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8176-vom-arenberger-land/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.7333,
+    "lng": 7.5333
+  },
+  {
+    "id": "br-DE-61389-sanktkasimir",
+    "name": "von Sankt Kasimir",
+    "plz": "61389",
+    "ort": "Schmitten",
+    "country": "DE",
+    "region": "Hochtaunuskreis, Hessen",
+    "bundesland": "Hessen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3396-von-sankt-kasimir",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/131049-von-sankt-kasimir/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.2868,
+    "lng": 8.4608
+  },
+  {
+    "id": "br-DE-63543-pulvermuehle",
+    "name": "von der Pulvermühle",
+    "plz": "63543",
+    "ort": "Neuberg",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Hessen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/725-von-der-pulvermuehle",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.2,
+    "lng": 8.9833
+  },
+  {
+    "id": "br-DE-64823-rottweilerzucht",
+    "name": "Rottweilerzucht",
+    "plz": "64823",
+    "ort": "Groß-Umstadt",
+    "country": "DE",
+    "region": "Darmstadt-Dieburg, Hessen",
+    "bundesland": "Hessen",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/200351-rottweilerzucht/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 49.8678,
+    "lng": 8.9339
+  },
+  {
+    "id": "br-DE-64823-herrnberg",
+    "name": "vom Herrnberg",
+    "plz": "64823",
+    "ort": "Groß-Umstadt",
+    "country": "DE",
+    "region": "Darmstadt-Dieburg, Hessen",
+    "bundesland": "Hessen",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/248652-vom-herrnberg/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 49.8678,
+    "lng": 8.9339
+  },
+  {
+    "id": "br-DE-65366-dennibelungen",
+    "name": "von den Nibelungen",
+    "plz": "65366",
+    "ort": "Geisenheim",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Hessen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/710-von-den-nibelungen",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 50.0056,
+    "lng": 7.9793
+  },
+  {
+    "id": "br-DE-66539-neunkircherschlo",
+    "name": "vom Neunkircher Schloss",
+    "plz": "66539",
+    "ort": "Neunkirchen",
+    "country": "DE",
+    "region": "Saarland",
+    "bundesland": "Saarland",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/709-vom-neunkircher-schloss",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/1772-vom-neunkircher-schloss/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.3366,
+    "lng": 7.2192
+  },
+  {
+    "id": "br-DE-66540-brunnenpfad",
+    "name": "vom Brunnenpfad",
+    "plz": "66540",
+    "ort": "Neunkirchen",
+    "country": "DE",
+    "region": "Saarland",
+    "bundesland": "Saarland",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/553-vom-brunnenpfad",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8191-vom-brunnenpfad/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.367,
+    "lng": 7.184
+  },
+  {
+    "id": "br-DE-66540-kuchenberg",
+    "name": "vom Kuchenberg",
+    "plz": "66540",
+    "ort": "Neunkirchen-Wiebl.",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Saarland",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/678-vom-kuchenberg",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.367,
+    "lng": 7.184
+  },
+  {
+    "id": "br-DE-66540-ostertal",
+    "name": "vom Ostertal",
+    "plz": "66540",
+    "ort": "Neunkirchen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Saarland",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/717-vom-ostertal",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.367,
+    "lng": 7.184
+  },
+  {
+    "id": "br-DE-66578-pumpenhaus",
+    "name": "vom Pumpenhaus",
+    "plz": "66578",
+    "ort": "Schiffweiler",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Saarland",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3104-vom-pumpenhaus",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.3667,
+    "lng": 7.1333
+  },
+  {
+    "id": "br-DE-66589-merch",
+    "name": "von der Merch",
+    "plz": "66589",
+    "ort": "Merchweiler",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Saarland",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/696-von-der-merch",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.35,
+    "lng": 7.05
+  },
+  {
+    "id": "br-DE-66663-burgskiva",
+    "name": "von der Burg Skiva",
+    "plz": "66663",
+    "ort": "Merzig",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Saarland",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/556-von-der-burg-skiva",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.4471,
+    "lng": 6.6312
+  },
+  {
+    "id": "br-DE-66953-arius",
+    "name": "vom Arius",
+    "plz": "66953",
+    "ort": "Pirmasens",
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "bundesland": "Saarland",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2536-vom-arius",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8877-vom-arius/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 7317,
+    "lng": 49.2149
+  },
+  {
+    "id": "br-DE-66981-dengladiatoren",
+    "name": "von den Gladiatoren",
+    "plz": "66981",
+    "ort": "Münchweiler",
+    "country": "DE",
+    "region": "Südwestpfalz, Rheinland-Pfalz",
+    "bundesland": "Saarland",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3084-vd-gladiatoren",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8533-von-den-gladiatoren/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.2167,
+    "lng": 7.7
+  },
+  {
+    "id": "br-DE-67069-dominus",
+    "name": "vom Dominus",
+    "plz": "67069",
+    "ort": "Ludwigshafen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/567-vom-dominus",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 7314,
+    "lng": 49.5235
+  },
+  {
+    "id": "br-DE-67071-kreuzgraben",
+    "name": "vom Kreuzgraben",
+    "plz": "67071",
+    "ort": "Ludwigshafen am Rhein",
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK",
+      "VDH"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/98250-vom-kreuzgraben/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 7314,
+    "lng": 49.489
+  },
+  {
+    "id": "br-DE-67133-pfaelzermichel",
+    "name": "vom Pfälzer Michel",
+    "plz": "67133",
+    "ort": "Marxdorf",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/722-vom-pfaelzer-michel",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.4881,
+    "lng": 8.2917
+  },
+  {
+    "id": "br-DE-67346-dickenbub",
+    "name": "vom Dicken Bub",
+    "plz": "67346",
+    "ort": "Speyer",
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3059-vom-dicken-bub",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8886-vom-dicken-bub/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 7318,
+    "lng": 49.3228
+  },
+  {
+    "id": "br-DE-67346-speyermerkarl",
+    "name": "vom Speyermerkarl",
+    "plz": "67346",
+    "ort": "Speyer",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/768-vom-speyermerkarl",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 7318,
+    "lng": 49.3228
+  },
+  {
+    "id": "br-DE-67360-krabbennest",
+    "name": "vom Krabbennest",
+    "plz": "67360",
+    "ort": "Lingenfeld (Pfalz)",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/672-vom-krabbennest",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.2539,
+    "lng": 8.3386
+  },
+  {
+    "id": "br-DE-67360-suedpfalz",
+    "name": "von der Südpfalz",
+    "plz": "67360",
+    "ort": "Lingenfeld",
+    "country": "DE",
+    "region": "Germersheim, Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK",
+      "VDH"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/121586-von-der-suedpfalz/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 49.2539,
+    "lng": 8.3386
+  },
+  {
+    "id": "br-DE-67363-koenigsforst",
+    "name": "vom Königsforst",
+    "plz": "67363",
+    "ort": "Lustadt",
+    "country": "DE",
+    "region": "Germersheim, Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/669-vom-koenigsforst",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/5442-vom-koenigsforst/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.2508,
+    "lng": 8.2694
+  },
+  {
+    "id": "br-DE-67363-suedpfalz",
+    "name": "von der Südpfalz",
+    "plz": "67363",
+    "ort": "Lustadt",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/782-von-der-suedpfalz",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.2508,
+    "lng": 8.2694
+  },
+  {
+    "id": "br-DE-67368-wildenwesten",
+    "name": "vom Wilden Westen",
+    "plz": "67368",
+    "ort": "Westheim",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/810-vom-wilden-westen",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.2492,
+    "lng": 8.3244
+  },
+  {
+    "id": "br-DE-67435-pfaelzerweinstra",
+    "name": "von der Pfälzer Weinstraße",
+    "plz": "67435",
+    "ort": "Neustadt a. d. Weinstraße",
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2626-von-der-pfaelzer-weinstrasse",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8882-von-der-pfaelzer-weinstrasse/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 7316,
+    "lng": 49.3567
+  },
+  {
+    "id": "br-DE-67459-bruchgraben",
+    "name": "vom Bruchgraben",
+    "plz": "67459",
+    "ort": "Böhl-Iggelheim",
+    "country": "DE",
+    "region": "Rhein-Pfalz-Kreis, Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/552-vom-bruchgraben",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8190-vom-bruchgraben/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.3806,
+    "lng": 8.3039
+  },
+  {
+    "id": "br-DE-67551-heiligenhaeusche",
+    "name": "vom heiligen Häuschen",
+    "plz": "67551",
+    "ort": "Worms",
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7714-vom-heiligen-haeuschen/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 7319,
+    "lng": 49.6163
+  },
+  {
+    "id": "br-DE-67657-sadasa",
+    "name": "von Sadasa",
+    "plz": "67657",
+    "ort": "Kaiserslautern",
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK",
+      "VDH"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/1608-von-sadasa/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 7312,
+    "lng": 49.4495
+  },
+  {
+    "id": "br-DE-67678-kirmesplatz",
+    "name": "vom Kirmesplatz",
+    "plz": "67678",
+    "ort": "Mehlingen",
+    "country": "DE",
+    "region": "Kaiserslautern, Rheinland-Pfalz",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/665-vom-kirmesplatz",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/5562-vom-kirmesplatz/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.5,
+    "lng": 7.85
+  },
+  {
+    "id": "br-DE-67697-otterburg",
+    "name": "von der Otterburg",
+    "plz": "67697",
+    "ort": "Otterberg",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2128-von-der-otterburg",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.5,
+    "lng": 7.7667
+  },
+  {
+    "id": "br-DE-67705-felsenschlucht",
+    "name": "von der Felsenschlucht",
+    "plz": "67705",
+    "ort": "Trippstadt",
+    "country": "DE",
+    "region": "Kaiserslautern, Rheinland-Pfalz",
+    "bundesland": "Saarland",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2695-von-der-felsenschlucht",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12360-von-der-felsenschlucht/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.3667,
+    "lng": 7.7667
+  },
+  {
+    "id": "br-DE-67714-arotti",
+    "name": "A Rotti",
+    "plz": "67714",
+    "ort": "Waldfischbach-Burgalben  Deutschland",
+    "country": "DE",
+    "region": "Südwestpfalz, Rheinland-Pfalz",
+    "bundesland": "Saarland",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/200353-a-rotti/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 49.2833,
+    "lng": 7.6667
+  },
+  {
+    "id": "br-DE-67735-sadasa",
+    "name": "von Sadasa",
+    "plz": "67735",
+    "ort": "Mehlbach",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Rheinland-Pfalz",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/742-von-sadasa",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.5167,
+    "lng": 7.7167
+  },
+  {
+    "id": "br-DE-68794-goligo",
+    "name": "vom Goligo",
+    "plz": "68794",
+    "ort": "Oberhausen-Rheinhausen",
+    "country": "DE",
+    "region": "Karlsruhe, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2446-vom-goligo",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8875-vom-goligo/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.2739,
+    "lng": 8.4717
+  },
+  {
+    "id": "br-DE-68794-kronenberg",
+    "name": "vom Kronenberg",
+    "plz": "68794",
+    "ort": "Oberhausen",
+    "country": "DE",
+    "region": "Karlsruhe, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/676-vom-kronenberg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/3964-vom-kronenberg/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.2739,
+    "lng": 8.4717
+  },
+  {
+    "id": "br-DE-69198-strahlenburg",
+    "name": "von der Strahlenburg",
+    "plz": "69198",
+    "ort": "Schriesheim",
+    "country": "DE",
+    "region": "Rhein-Neckar-Kreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/22917-von-der-strahlenburg/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 49.4706,
+    "lng": 8.6604
+  },
+  {
+    "id": "br-DE-71409-zipfelbach",
+    "name": "vom Zipfelbach",
+    "plz": "71409",
+    "ort": "Schwaikheim",
+    "country": "DE",
+    "region": "Rems-Murr-Kreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7558-vom-zipfelbach/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 48.8687,
+    "lng": 9.3554
+  },
+  {
+    "id": "br-DE-71665-vaihingerschloss",
+    "name": "vom Vaihinger Schloss",
+    "plz": "71665",
+    "ort": "Vaihingen an der Enz",
+    "country": "DE",
+    "region": "Ludwigsburg, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3234-vom-vaihinger-schloss",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12406-vom-vaihinger-schloss/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.9354,
+    "lng": 8.9606
+  },
+  {
+    "id": "br-DE-72178-hauserupp",
+    "name": "vom Hause Rupp",
+    "plz": "72178",
+    "ort": "Waldachtal",
+    "country": "DE",
+    "region": "Freudenstadt, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/238950-vom-hause-rupp/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 48.5,
+    "lng": 8.5667
+  },
+  {
+    "id": "br-DE-72275-kinzigtal",
+    "name": "vom Kinzigtal",
+    "plz": "72275",
+    "ort": "Alpirsbach",
+    "country": "DE",
+    "region": "Freudenstadt, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8544-vom-kinzigtal/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 48.3436,
+    "lng": 8.3998
+  },
+  {
+    "id": "br-DE-72280-koenigskanzel",
+    "name": "von der Königskanzel",
+    "plz": "72280",
+    "ort": "Dornstett.-Hallwangen",
+    "country": "DE",
+    "region": "Freudenstadt, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/671-von-der-koenigskanzel",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8545-von-der-koenigskanzel/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.45,
+    "lng": 8.5
+  },
+  {
+    "id": "br-DE-72297-rheinufer",
+    "name": "vom Rheinufer",
+    "plz": "72297",
+    "ort": "Seewald",
+    "country": "DE",
+    "region": "Freudenstadt, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/3642-vom-rheinufer/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 48.5919,
+    "lng": 8.4178
+  },
+  {
+    "id": "br-DE-72364-roemerstadtrottw",
+    "name": "von der Römerstadt Rottweil",
+    "plz": "72364",
+    "ort": "Obernheim",
+    "country": "DE",
+    "region": "Zollernalbkreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/20239-von-der-roemerstadt-rottweil/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 48.15,
+    "lng": 8.8667
+  },
+  {
+    "id": "br-DE-72582-schreckenfels",
+    "name": "vom Schreckenfels",
+    "plz": "72582",
+    "ort": "Grabenstetten",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3378-vom-schreckenfels",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 48.5247,
+    "lng": 9.4623
+  },
+  {
+    "id": "br-DE-72587-lauberg",
+    "name": "vom Lauberg",
+    "plz": "72587",
+    "ort": "Römerstein-Böhringen",
+    "country": "DE",
+    "region": "Reutlingen, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/681-vom-lauberg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/5290-vom-lauberg/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.4962,
+    "lng": 9.5148
+  },
+  {
+    "id": "br-DE-72587-berghalbinsel",
+    "name": "von der Berghalbinsel",
+    "plz": "72587",
+    "ort": "Römerstein-Böhringen",
+    "country": "DE",
+    "region": "Reutlingen, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/532-von-der-berghalbinsel",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/837-von-der-berghalbinsel/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.4962,
+    "lng": 9.5148
+  },
+  {
+    "id": "br-DE-72813-hannerfels",
+    "name": "vom Hannerfels",
+    "plz": "72813",
+    "ort": "St. Johann",
+    "country": "DE",
+    "region": "Reutlingen, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3390-vom-hannerfeld",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/129246-vom-hannerfels/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.4833,
+    "lng": 9.3167
+  },
+  {
+    "id": "br-DE-73434-hausetranchino",
+    "name": "vom Hause Tranchino",
+    "plz": "73434",
+    "ort": "Aalen",
+    "country": "DE",
+    "region": "Ostalbkreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/81326-vom-hause-tranchino/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 48.8333,
+    "lng": 10.1
+  },
+  {
+    "id": "br-DE-73479-denellwangerberg",
+    "name": "von den Ellwanger Bergen",
+    "plz": "73479",
+    "ort": "Ellwangen",
+    "country": "DE",
+    "region": "Ostalbkreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/578-von-den-ellwanger-bergen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/3645-von-den-ellwanger-bergen/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.9623,
+    "lng": 10.1545
+  },
+  {
+    "id": "br-DE-73566-kleinenparadies",
+    "name": "vom Kleinen Paradies",
+    "plz": "73566",
+    "ort": "Bartholomä",
+    "country": "DE",
+    "region": "Ostalbkreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/10543-vom-kleinen-paradies/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 48.75,
+    "lng": 9.9833
+  },
+  {
+    "id": "br-DE-74193-hohenbeilstein",
+    "name": "von Hohenbeilstein",
+    "plz": "74193",
+    "ort": "Schwaigern",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3327-von-hohenbeilstein-01",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.1419,
+    "lng": 9.042
+  },
+  {
+    "id": "br-DE-74382-hausehundshammer",
+    "name": "vom Hause Hundshammer",
+    "plz": "74382",
+    "ort": "Neckarwestheim",
+    "country": "DE",
+    "region": "Heilbronn, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3237-vom-hause-hundshammer",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12407-vom-hause-hundshammer/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.0469,
+    "lng": 9.19
+  },
+  {
+    "id": "br-DE-74613-lasuerte",
+    "name": "von La Suerte",
+    "plz": "74613",
+    "ort": "Öhringen",
+    "country": "DE",
+    "region": "Hohenlohekreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8861-von-la-suerte/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 49.2012,
+    "lng": 9.5022
+  },
+  {
+    "id": "br-DE-74740-krummenacker",
+    "name": "vom Krummen Acker",
+    "plz": "74740",
+    "ort": "Adelsheim",
+    "country": "DE",
+    "region": "Neckar-Odenwald-Kreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8549-vom-krummen-acker/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 49.4044,
+    "lng": 9.3902
+  },
+  {
+    "id": "br-DE-74918-hortuspalatinus",
+    "name": "vom Hortus Palatinus",
+    "plz": "74918",
+    "ort": "Angelbachtal",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3348-vom-hortus-palatinus",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.2331,
+    "lng": 8.7705
+  },
+  {
+    "id": "br-DE-75196-eisplatz",
+    "name": "vom Eisplatz",
+    "plz": "75196",
+    "ort": "Remchingen",
+    "country": "DE",
+    "region": "Enzkreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/573-vom-eisplatz",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/2660-vom-eisplatz/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.95,
+    "lng": 8.5833
+  },
+  {
+    "id": "br-DE-75245-bleichstrasse",
+    "name": "von der Bleichstrasse",
+    "plz": "75245",
+    "ort": "Neulingen-Nussb.",
+    "country": "DE",
+    "region": "Enzkreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/538-von-der-bleichstrasse",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/2709-von-der-bleichstrasse/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.9667,
+    "lng": 8.7
+  },
+  {
+    "id": "br-DE-75248-kressbach",
+    "name": "vom Kressbach",
+    "plz": "75248",
+    "ort": "Ölbronn-Dürrn",
+    "country": "DE",
+    "region": "Enzkreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/673-vom-kressbach",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8547-vom-kressbach/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.9667,
+    "lng": 8.75
+  },
+  {
+    "id": "br-DE-75365-herzblut",
+    "name": "vom Herzblut",
+    "plz": "75365",
+    "ort": "Calw-Wimberg",
+    "country": "DE",
+    "region": "Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/651-vom-herzblut",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8451-vom-herzblut/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.708,
+    "lng": 8.7529
+  },
+  {
+    "id": "br-DE-75378-monbachtal",
+    "name": "vom Monbachtal",
+    "plz": "75378",
+    "ort": "Bad Liebenzell",
+    "country": "DE",
+    "region": "Calw, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/700-vom-monbachtal",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8611-vom-monbachtal/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.7667,
+    "lng": 8.7333
+  },
+  {
+    "id": "br-DE-76139-gefaehrtenschmie",
+    "name": "Gefährten Schmiede",
+    "plz": "76139",
+    "ort": "Karlsruhe",
+    "country": "DE",
+    "region": "Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/185586-gefaehrten-schmiede/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 49.0047,
+    "lng": 8.3858
+  },
+  {
+    "id": "br-DE-76297-luisenhof",
+    "name": "vom Luisenhof",
+    "plz": "76297",
+    "ort": "Stutensee",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/689-vom-luisenhof",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.0967,
+    "lng": 8.4896
+  },
+  {
+    "id": "br-DE-76297-spoeckerwald",
+    "name": "vom Spöcker Wald",
+    "plz": "76297",
+    "ort": "Stutensee",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/770-vom-spoecker-wald",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.0967,
+    "lng": 8.4896
+  },
+  {
+    "id": "br-DE-76307-bocksbachtal",
+    "name": "vom Bocksbachtal",
+    "plz": "76307",
+    "ort": "Karlsbad",
+    "country": "DE",
+    "region": "Karlsruhe, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/543-vom-bocksbachtal",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8187-vom-bocksbachtal/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.9167,
+    "lng": 8.5
+  },
+  {
+    "id": "br-DE-76448-bickesheim",
+    "name": "von Bickesheim",
+    "plz": "76448",
+    "ort": "Durmersheim",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/533-von-bickesheim",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 48.9386,
+    "lng": 8.274
+  },
+  {
+    "id": "br-DE-76661-hexenkiste",
+    "name": "aus der Hexenkiste",
+    "plz": "76661",
+    "ort": "Philippsburg",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3098-aus-der-hexenkiste",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.2189,
+    "lng": 8.4405
+  },
+  {
+    "id": "br-DE-76661-glockenturm",
+    "name": "vom Glockenturm",
+    "plz": "76661",
+    "ort": "Philippsb.-Hutt.",
+    "country": "DE",
+    "region": "Karlsruhe, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/600-vom-glockenturm",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6273-vom-glockenturm/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.2189,
+    "lng": 8.4405
+  },
+  {
+    "id": "br-DE-76661-storchengaessle",
+    "name": "vom Storchengässle",
+    "plz": "76661",
+    "ort": "Philippsb.-Hutten.",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/779-vom-storchengaessle",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.2189,
+    "lng": 8.4405
+  },
+  {
+    "id": "br-DE-76764-terrasigillata",
+    "name": "Von der Terra Sigillata",
+    "plz": "76764",
+    "ort": "Rheinzabern",
+    "country": "DE",
+    "region": "Germersheim, Rheinland-Pfalz",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/index.php/de/verein/kontakte/2054-von-der-terra-sigillata",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/5733-von-der-terra-sigillata/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.1181,
+    "lng": 8.2781
+  },
+  {
+    "id": "br-DE-76872-hausenuss",
+    "name": "vom Hause Nuss",
+    "plz": "76872",
+    "ort": "Freckenfeld",
+    "country": "DE",
+    "region": "Germersheim, Rheinland-Pfalz",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/637-vom-hause-nuss",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8445-vom-hause-nuss/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.1211,
+    "lng": 8.1414
+  },
+  {
+    "id": "br-DE-78056-tuernleberg",
+    "name": "vom Türnleberg",
+    "plz": "78056",
+    "ort": "VS-Schwenningen",
+    "country": "DE",
+    "region": "Schwarzwald-Baar-Kreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/794-vom-tuernleberg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8806-vom-tuernleberg/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.0667,
+    "lng": 8.45
+  },
+  {
+    "id": "br-DE-78087-uhustein",
+    "name": "vom Uhustein",
+    "plz": "78087",
+    "ort": "Mönchweiler",
+    "country": "DE",
+    "region": "Schwarzwald-Baar-Kreis, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/795-vom-uhustein",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8807-vom-uhustein/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.1,
+    "lng": 8.4333
+  },
+  {
+    "id": "br-DE-78250-tengen",
+    "name": "von Tengen",
+    "plz": "78250",
+    "ort": "Tengen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/784-von-tengen",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 47.8167,
+    "lng": 8.6667
+  },
+  {
+    "id": "br-DE-78628-kriegsdamm",
+    "name": "vom Kriegsdamm",
+    "plz": "78628",
+    "ort": "Rottweil",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/674-vom-kriegsdamm",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 48.1697,
+    "lng": 8.6422
+  },
+  {
+    "id": "br-DE-78652-hausespiegel",
+    "name": "vom Hause Spiegel",
+    "plz": "78652",
+    "ort": "Deißlingen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/642-vom-hause-spiegel",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 48.1167,
+    "lng": 8.6
+  },
+  {
+    "id": "br-DE-78655-hauserall",
+    "name": "vom Hause Rall",
+    "plz": "78655",
+    "ort": "Dunningen",
+    "country": "DE",
+    "region": "Rottweil, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8447-vom-hause-rall/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 48.2107,
+    "lng": 8.5071
+  },
+  {
+    "id": "br-DE-78664-drachenhoehle",
+    "name": "von der Drachenhöhle",
+    "plz": "78664",
+    "ort": "Eschbronn",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/568-von-der-drachenhoehle",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 48.25,
+    "lng": 8.4667
+  },
+  {
+    "id": "br-DE-79285-sinnbrunnen",
+    "name": "vom Sinnbrunnen",
+    "plz": "79285",
+    "ort": "Ebringen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/764-vom-sinnbrunnen",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 47.95,
+    "lng": 7.7833
+  },
+  {
+    "id": "br-DE-79336-bleichtal",
+    "name": "vom Bleichtal",
+    "plz": "79336",
+    "ort": "Herbolzheim",
+    "country": "DE",
+    "region": "Emmendingen, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3420-vom-bleichtal",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/21533-vom-bleichtal/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.227,
+    "lng": 7.7508
+  },
+  {
+    "id": "br-DE-79369-wyhlernaescht",
+    "name": "vom Wyhler Näscht",
+    "plz": "79369",
+    "ort": "Wyhl",
+    "country": "DE",
+    "region": "Emmendingen, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3107-vom-wyhler-naescht",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/2378-vom-wyhler-naescht/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.1667,
+    "lng": 7.65
+  },
+  {
+    "id": "br-DE-79639-hauseronin",
+    "name": "vom Hause Ronin",
+    "plz": "79639",
+    "ort": "Grenzach-Wyhlen",
+    "country": "DE",
+    "region": "Lörrach, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3450-vom-hause-ronin",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/234940-vom-hause-ronin/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 47.55,
+    "lng": 7.6833
+  },
+  {
+    "id": "br-DE-79689-wiesental",
+    "name": "vom Wiesental",
+    "plz": "79689",
+    "ort": "Maulburg",
+    "country": "DE",
+    "region": "Lörrach, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3270-vom-wiesental",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/23374-vom-wiesental/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 47.65,
+    "lng": 7.7833
+  },
+  {
+    "id": "br-DE-79725-tengen",
+    "name": "von Tengen",
+    "plz": "79725",
+    "ort": "Laufenburg",
+    "country": "DE",
+    "region": "Waldshut, Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6287-von-tengen/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 47.5667,
+    "lng": 8.05
+  },
+  {
+    "id": "br-DE-79736-eichenersee",
+    "name": "vom Eichener See",
+    "plz": "79736",
+    "ort": "Rickenbach (Hotzenw.)",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3176-vom-eichener-see",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 47.6167,
+    "lng": 7.9833
+  },
+  {
+    "id": "br-DE-84051-vilstalerland",
+    "name": "vom Vilstaler Land",
+    "plz": "84051",
+    "ort": "Essenbach",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/1937-vom-vilstaler-land-2",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 48.6134,
+    "lng": 12.2188
+  },
+  {
+    "id": "br-DE-84547-teufelsquelle",
+    "name": "von der Teufelsquelle",
+    "plz": "84547",
+    "ort": "Emmerting",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/788-von-der-teufelsquelle",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 48.2,
+    "lng": 12.7667
+  },
+  {
+    "id": "br-DE-85368-vilstalerland",
+    "name": "vom Vilstaler Land",
+    "plz": "85368",
+    "ort": "Aich-Moosburg",
+    "country": "DE",
+    "region": "Freising, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/800-vom-vilstaler-land",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8809-vom-vilstaler-land/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.5,
+    "lng": 11.95
+  },
+  {
+    "id": "br-DE-86405-reinhardssitz",
+    "name": "vom Reinhardssitz",
+    "plz": "86405",
+    "ort": "Meitingen",
+    "country": "DE",
+    "region": "Augsburg, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/734-vom-reinhardssitz",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8693-vom-reinhardssitz/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.5486,
+    "lng": 10.8531
+  },
+  {
+    "id": "br-DE-87764-schwarzengrat",
+    "name": "vom Schwarzen Grat",
+    "plz": "87764",
+    "ort": "Legau",
+    "country": "DE",
+    "region": "Unterallgäu, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/756-vom-schwarzen-grat",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8699-vom-schwarzen-grat/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 47.85,
+    "lng": 10.1333
+  },
+  {
+    "id": "br-DE-88045-hauseneubrand",
+    "name": "vom Hause Neubrand",
+    "plz": "88045",
+    "ort": "Friedrichshafen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/635-vom-hause-neubrand",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 47.6544,
+    "lng": 9.4726
+  },
+  {
+    "id": "br-DE-88074-wotansdamm",
+    "name": "vom Wotansdamm",
+    "plz": "88074",
+    "ort": "Meckenbeuren",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/817-vom-wotansdamm",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 47.6908,
+    "lng": 9.5572
+  },
+  {
+    "id": "br-DE-88400-rottifamily",
+    "name": "Rottifamily",
+    "plz": "88400",
+    "ort": "Biberach",
+    "country": "DE",
+    "region": "Baden-Württemberg",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/200352-rottifamily/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 48.0894,
+    "lng": 9.7994
+  },
+  {
+    "id": "br-DE-88634-bambergertal",
+    "name": "vom Bamberger-Tal",
+    "plz": "88634",
+    "ort": "Herdwangen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Baden-Württemberg",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/527-vom-bamberger-tal",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 47.85,
+    "lng": 9.2
+  },
+  {
+    "id": "br-DE-89415-schlossmuehle",
+    "name": "von der Schlossmühle",
+    "plz": "89415",
+    "ort": "Lauingen",
+    "country": "DE",
+    "region": "Dillingen an der Donau, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/748-von-der-schlossmuehle",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/20327-von-der-schlossmuehle/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 48.5654,
+    "lng": 10.4297
+  },
+  {
+    "id": "br-DE-90427-reuthwiese",
+    "name": "von der Reuthwiese",
+    "plz": "90427",
+    "ort": "Nürnberg",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/735-von-der-reuthwiese",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.5178,
+    "lng": 11.0058
+  },
+  {
+    "id": "br-DE-90571-schwaigerwappen",
+    "name": "vom Schwaiger Wappen",
+    "plz": "90571",
+    "ort": "Schwaig",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/754-vom-schwaiger-wappen",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.4701,
+    "lng": 11.1971
+  },
+  {
+    "id": "br-DE-90579-rangau",
+    "name": "vom Rangau",
+    "plz": "90579",
+    "ort": "Langenzenn",
+    "country": "DE",
+    "region": "Fürth, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/729-vom-rangau",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/3607-vom-rangau/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.4942,
+    "lng": 10.7897
+  },
+  {
+    "id": "br-DE-91207-moritzberg",
+    "name": "vom Moritzberg",
+    "plz": "91207",
+    "ort": "Lauf",
+    "country": "DE",
+    "region": "Nürnberger Land, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/703-vom-moritzberg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8613-vom-moritzberg/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.5152,
+    "lng": 11.2763
+  },
+  {
+    "id": "br-DE-91217-nuernbergerland",
+    "name": "vom Nürnberger Land",
+    "plz": "91217",
+    "ort": "Hersbruck",
+    "country": "DE",
+    "region": "Nürnberger Land, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/714-vom-nuernberger-land",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12964-vom-nuernberger-land/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.5081,
+    "lng": 11.4317
+  },
+  {
+    "id": "br-DE-91238-scherau",
+    "name": "von der Scherau",
+    "plz": "91238",
+    "ort": "Offenhausen",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/744-von-der-scherau",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.45,
+    "lng": 11.4167
+  },
+  {
+    "id": "br-DE-91257-kruzifix",
+    "name": "vom Kruzifix",
+    "plz": "91257",
+    "ort": "Pegnitz",
+    "country": "DE",
+    "region": "Bayreuth, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/234941-vom-kruzifix/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 49.7512,
+    "lng": 11.5395
+  },
+  {
+    "id": "br-DE-91555-colmbergerburg",
+    "name": "von der Colmberger Burg",
+    "plz": "91555",
+    "ort": "Feuchtwangen",
+    "country": "DE",
+    "region": "Ansbach, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/238762-von-der-colmberger-burg/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 49.1678,
+    "lng": 10.3312
+  },
+  {
+    "id": "br-DE-92277-immenstetten",
+    "name": "von Immenstetten",
+    "plz": "92277",
+    "ort": "Hohenburg",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3438-von-immenstetten",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.3,
+    "lng": 11.8
+  },
+  {
+    "id": "br-DE-92363-hausegrosenick",
+    "name": "vom Hause Grosenick",
+    "plz": "92363",
+    "ort": "Breitenbrunn",
+    "country": "DE",
+    "region": "Neumarkt in der Oberpfalz, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/81996-vom-hause-grosenick/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 49.0833,
+    "lng": 11.6167
+  },
+  {
+    "id": "br-DE-93142-sauforst",
+    "name": "vom Sauforst",
+    "plz": "93142",
+    "ort": "Maxhütte",
+    "country": "DE",
+    "region": "",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2167-vom-sauforst",
+    "rottweilerDeUrl": null,
+    "sources": [
+      "adrk.de"
+    ],
+    "lat": 49.2025,
+    "lng": 12.0981
+  },
+  {
+    "id": "br-DE-93426-chamerland",
+    "name": "vom Chamer Land",
+    "plz": "93426",
+    "ort": "Roding",
+    "country": "DE",
+    "region": "Cham, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2593-vom-chamer-land",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8879-vom-chamer-land/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.1953,
+    "lng": 12.5163
+  },
+  {
+    "id": "br-DE-95460-burgruine",
+    "name": "von der Burgruine",
+    "plz": "95460",
+    "ort": "Bad Berneck",
+    "country": "DE",
+    "region": "Bayreuth, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/555-von-der-burgruine",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/131349-von-der-burgruine/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.0389,
+    "lng": 11.6741
+  },
+  {
+    "id": "br-DE-95473-bierweg",
+    "name": "vom Bierweg",
+    "plz": "95473",
+    "ort": "Creußen OT Lindenhardt",
+    "country": "DE",
+    "region": "Bayreuth, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/534-vom-bierweg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8182-vom-bierweg/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.8333,
+    "lng": 11.6833
+  },
+  {
+    "id": "br-DE-95488-schlosshof",
+    "name": "vom Schlosshof",
+    "plz": "95488",
+    "ort": "Eckersdorf (Oberfr.)",
+    "country": "DE",
+    "region": "Bayreuth, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/746-vom-schlosshof",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8695-vom-schlosshof/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 49.9333,
+    "lng": 11.4833
+  },
+  {
+    "id": "br-DE-96476-steineiche",
+    "name": "von der Steineiche",
+    "plz": "96476",
+    "ort": "Rodach-Heldritt",
+    "country": "DE",
+    "region": "Coburg, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/774-von-der-steineiche",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8295-von-der-steineiche/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.3333,
+    "lng": 10.7833
+  },
+  {
+    "id": "br-DE-96515-reiterlein",
+    "name": "vom Reiterlein",
+    "plz": "96515",
+    "ort": "Sonneberg",
+    "country": "DE",
+    "region": "Thüringen",
+    "bundesland": "Thüringen",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/235454-vom-reiterlein/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 50.45,
+    "lng": 11.225
+  },
+  {
+    "id": "br-DE-96515-sonnebergerland",
+    "name": "vom Sonneberger Land",
+    "plz": "96515",
+    "ort": "Judenbach",
+    "country": "DE",
+    "region": "Sonneberg, Thüringen",
+    "bundesland": "Thüringen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/767-vom-sonneberger-land",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8701-vom-sonneberger-land/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.45,
+    "lng": 11.225
+  },
+  {
+    "id": "br-DE-96515-blockhuette",
+    "name": "von der Blockhütte",
+    "plz": "96515",
+    "ort": "Sonneberg",
+    "country": "DE",
+    "region": "Thüringen",
+    "bundesland": "Thüringen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/539-von-der-blockhuette",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8185-von-der-blockhuette/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 50.45,
+    "lng": 11.225
+  },
+  {
+    "id": "br-DE-97762-schlosssaaleck",
+    "name": "vom Schloss Saaleck",
+    "plz": "97762",
+    "ort": "Untereschenbach",
+    "country": "DE",
+    "region": "Bad Kissingen, Bayern",
+    "bundesland": "Bayern",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/193254-vom-schloss-saaleck/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 50.1067,
+    "lng": 9.8913
+  },
+  {
+    "id": "br-DE-98630-wuthaburg",
+    "name": "von der Wuthaburg",
+    "plz": "98630",
+    "ort": "Römhild",
+    "country": "DE",
+    "region": "Hildburghausen, Thüringen",
+    "bundesland": "Thüringen",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/11941-von-der-wuthaburg/",
+    "sources": [
+      "rottweiler.de"
+    ]
+  },
+  {
+    "id": "br-DE-99974-tonbergerhoehe",
+    "name": "von der Tonberger Höhe",
+    "plz": "99974",
+    "ort": "Mühlhausen",
+    "country": "DE",
+    "region": "Unstrut-Hainich-Kreis, Thüringen",
+    "bundesland": "Thüringen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/791-von-der-tonberger-hoehe",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8708-von-der-tonberger-hoehe/",
+    "sources": [
+      "adrk.de",
+      "rottweiler.de"
+    ],
+    "lat": 51.2639,
+    "lng": 10.4472
+  }
+]

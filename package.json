@@ -1,0 +1,11 @@
+{
+  "name": "rotty-zuechter-deutschland",
+  "version": "1.0.0",
+  "description": "Rottweiler Züchter & Wurfplanungen in Deutschland – Karte, Datums-Suche, Umkreissuche & Kontakt-Assistent",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-data.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {}
+}

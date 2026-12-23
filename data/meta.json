@@ -1,0 +1,20 @@
+{
+  "syncedAt": "2026-12-23T21:39:47.402Z",
+  "breederCount": 303,
+  "litterCount": 282,
+  "deckaktePeriod": "12.2026",
+  "sources": [
+    {
+      "name": "ADRK e.V.",
+      "url": "https://adrk.de/index.php/de/"
+    },
+    {
+      "name": "Rottweiler.de",
+      "url": "https://www.rottweiler.de/rottweiler-zuechter-und-welpen-in-deutschland/"
+    },
+    {
+      "name": "Deine-Tierwelt (Direktsuche)",
+      "url": "https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/"
+    }
+  ]
+}

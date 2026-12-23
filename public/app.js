@@ -1,0 +1,1007 @@
+const state = {
+  breeders: [],
+  litters: [],
+  meta: {},
+  center: null, // { lat, lng, label }
+  radiusKm: 100,
+  favorites: new Set(JSON.parse(localStorage.getItem('rotty_favs') || '[]')),
+  notes: JSON.parse(localStorage.getItem('rotty_notes') || '{}'),
+  activeTab: 'litters',
+  currentContactContext: null
+};
+
+const els = {
+  statBreeders: document.getElementById('stat-breeders'),
+  statLitters: document.getElementById('stat-litters'),
+  statSync: document.getElementById('stat-sync'),
+  btnSync: document.getElementById('btn-sync'),
+  inputLocation: document.getElementById('input-location'),
+  selectRadius: document.getElementById('select-radius'),
+  btnGeolocate: document.getElementById('btn-geolocate'),
+  btnRadiusGo: document.getElementById('btn-radius-go'),
+  radiusStatus: document.getElementById('radius-status'),
+  selectDateMode: document.getElementById('select-date-mode'),
+  inputDateFrom: document.getElementById('input-date-from'),
+  inputDateTo: document.getElementById('input-date-to'),
+  inputSearch: document.getElementById('input-search'),
+  selectCountry: document.getElementById('select-country'),
+  selectState: document.getElementById('select-state'),
+  chkOnlyLitters: document.getElementById('chk-only-litters'),
+  chkOnlyAdrk: document.getElementById('chk-only-adrk'),
+  chkOnlyFavs: document.getElementById('chk-only-favs'),
+  favCount: document.getElementById('fav-count'),
+  btnReset: document.getElementById('btn-reset'),
+  countLitters: document.getElementById('count-litters'),
+  countBreeders: document.getElementById('count-breeders'),
+  littersList: document.getElementById('litters-list'),
+  breedersList: document.getElementById('breeders-list'),
+  linkTierwelt: document.getElementById('link-tierwelt-dynamic'),
+  dialog: document.getElementById('contact-dialog'),
+  dialogTitle: document.getElementById('dialog-title'),
+  dialogLocation: document.getElementById('dialog-location'),
+  dialogLitterSummary: document.getElementById('dialog-litter-summary'),
+  contactLoading: document.getElementById('contact-loading'),
+  contactResults: document.getElementById('contact-results'),
+  inqName: document.getElementById('inq-name'),
+  inqCity: document.getElementById('inq-city'),
+  inqPhone: document.getElementById('inq-phone'),
+  inqHousing: document.getElementById('inq-housing'),
+  inqExperience: document.getElementById('inq-experience'),
+  inqPreference: document.getElementById('inq-preference'),
+  inqMessage: document.getElementById('inq-message'),
+  btnCopyMsg: document.getElementById('btn-copy-msg'),
+  btnMailto: document.getElementById('btn-mailto'),
+  copyFeedback: document.getElementById('copy-feedback'),
+  btnDialogFav: document.getElementById('btn-dialog-fav')
+};
+
+function getFavKey(breeder, litter) {
+  return (breeder && breeder.id) || (litter && (litter.breederId || litter.id)) || '';
+}
+
+function toggleFavorite(key) {
+  if (!key) return;
+  if (state.favorites.has(key)) state.favorites.delete(key);
+  else state.favorites.add(key);
+  localStorage.setItem('rotty_favs', JSON.stringify([...state.favorites]));
+  render();
+}
+
+// Leaflet map setup: Satellite (Navi Hybrid) + Dark OSM toggle
+const osmDarkLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; OpenStreetMap-Mitwirkende'
+});
+
+const satelliteImagery = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+  maxZoom: 19,
+  attribution: '&copy; Esri, Maxar, Earthstar Geographics'
+});
+const satelliteRoads = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}', {
+  maxZoom: 19
+});
+const satelliteLabels = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', {
+  maxZoom: 19
+});
+const satelliteNaviGroup = L.layerGroup([satelliteImagery, satelliteRoads, satelliteLabels]);
+
+const mapEl = document.getElementById('map');
+const map = L.map('map', {
+  scrollWheelZoom: true,
+  layers: [satelliteNaviGroup]
+}).setView([51.1657, 10.4515], 6);
+
+L.control.layers(
+  {
+    'Satellit (Navi)': satelliteNaviGroup,
+    'Karte (Dark)': osmDarkLayer
+  },
+  null,
+  { position: 'topright', collapsed: false }
+).addTo(map);
+
+map.on('baselayerchange', e => {
+  mapEl.classList.toggle('map-dark-tiles', e.name === 'Karte (Dark)');
+});
+
+const clusterGroup = L.markerClusterGroup({
+  maxClusterRadius: 42,
+  spiderfyOnMaxZoom: true,
+  showCoverageOnHover: false
+});
+map.addLayer(clusterGroup);
+
+let radiusLayer = null;
+let centerMarker = null;
+const markerByBreederKey = new Map();
+
+const GLOSSARY = [
+  {
+    cat: 'Gesundheit & Genetik',
+    items: [
+      { key: 'HD-Frei', desc: 'Hüftgelenksdysplasie: frei (bestmögliches Röntgenergebnis, A).' },
+      { key: 'HD +/-', desc: 'Hüftgelenksdysplasie: Übergangsform (leicht, B) – zur Zucht zugelassen.' },
+      { key: 'ED-Frei', desc: 'Ellbogendysplasie: frei (keine Anzeichen von Gelenkveränderungen).' },
+      { key: 'ED +/-', desc: 'Ellbogendysplasie: Grenzfall / leichte Ausprägung.' },
+      { key: 'JLPP-N/N', desc: 'Juvenile Laryngeale Paralyse & Polyneuropathie: reinerbig frei (kein Träger, Welpen können nicht erkranken).' },
+      { key: 'JLPP-N/m', desc: 'JLPP-Anlageträger (gesund, darf nur mit N/N verpaart werden).' }
+    ]
+  },
+  {
+    cat: 'Prüfungen & Ausbildung',
+    items: [
+      { key: 'BH', desc: 'Begleithundeprüfung (Grundgehorsam & Verkehrssicherheit).' },
+      { key: 'AD/IAD', desc: 'Ausdauerprüfung (20 km Lauf neben dem Fahrrad).' },
+      { key: 'IPO/IGP', desc: 'Internationale Gebrauchshundeprüfung (Fährte, Unterordnung, Schutzdienst – Stufen I bis III).' },
+      { key: 'FH/IFH', desc: 'Fährtenhundeprüfung (anspruchsvolle Nasenarbeit).' },
+      { key: 'ZTP', desc: 'Zuchttauglichkeitsprüfung (Wesenstest, Schussfestigkeit & Formwert).' },
+      { key: 'Gek.b.', desc: 'Gekört bis … (höchste Zuchtzulassung im ADRK für besondere Wesens- und Formwertqualität).' }
+    ]
+  },
+  {
+    cat: 'Zuchtklassen & Titel',
+    items: [
+      { key: 'ADRK', desc: 'Allgemeiner Deutscher Rottweiler-Klub e.V. (offizieller Rassezuchtverein im VDH/FCI).' },
+      { key: 'EZ', desc: 'Einfachzucht (beide Eltern haben ZTP, erfüllen alle Gesundheitsvorgaben).' },
+      { key: 'GZ', desc: 'Gebrauchshundzucht (mind. ein Elternteil hat eine bestandene IGP/IPO-Prüfung).' },
+      { key: 'KZ', desc: 'Körzucht (Eltern sind gekört).' },
+      { key: 'KLZ / Leistungszucht', desc: 'Kör- und Leistungszucht (höchste ADRK-Zuchtklasse: Körung + Leistungsprüfungen).' },
+      { key: 'ZB', desc: 'Zuchtbuchnummer (eindeutige ADRK/VDH-Registrierungsnummer).' },
+      { key: 'DT.(ADRK)-CH / VDH-CH', desc: 'Deutscher Champion (ADRK / VDH) auf Zuchtschauen.' },
+      { key: 'KS / BS / WS', desc: 'Klubsieger (KS), Bundessieger (BS), Weltsieger (WS).' }
+    ]
+  }
+];
+
+const TOOLTIP_RULES = [
+  [/\bHD-Frei\b/gi, 'Hüftgelenksdysplasie: frei (bestes Ergebnis)'],
+  [/\bHD\s*\+\/-/gi, 'Hüftgelenksdysplasie: Übergangsform (B)'],
+  [/\bED-Frei\b/gi, 'Ellbogendysplasie: frei'],
+  [/\bED\s*\+\/-/gi, 'Ellbogendysplasie: Grenzfall'],
+  [/\bJLPP-N\/N\b/gi, 'JLPP-Gentest: reinerbig frei (kein Träger)'],
+  [/\bJLPP-N\/m\b/gi, 'JLPP-Gentest: Anlageträger (gesund)'],
+  [/\bIPO\/IGP(?:\s+[I1-3]+)?\b/gi, 'Gebrauchshundeprüfung (Fährte, Unterordnung, Schutzdienst)'],
+  [/\bFH\/IFH(?:\s+[I1-3]+)?\b/gi, 'Fährtenhundeprüfung'],
+  [/\bAD\/IAD\b/gi, 'Ausdauerprüfung (20 km Lauf)'],
+  [/\bBH\b/g, 'Begleithundeprüfung'],
+  [/\bZTP\b/g, 'Zuchttauglichkeitsprüfung'],
+  [/\bGek\.b\.[0-9.]*/gi, 'Gekört bis (höchste ADRK-Zuchtzulassung)'],
+  [/\bLeistungszucht\b/gi, 'Kör- und Leistungszucht (höchste ADRK-Zuchtklasse)'],
+  [/\bGebrauchshundzucht\b/gi, 'Zucht mit geprüften Gebrauchshunden (IGP/IPO)'],
+  [/\bKörzucht\b/gi, 'Zucht aus gekörten Elterntieren'],
+  [/\bEinfachzucht\b/gi, 'Basis-Zuchtklasse mit ZTP & Gesundheitsprüfung'],
+  [/\bZB\b/g, 'Zuchtbuchnummer im ADRK']
+];
+
+function annotateAbbr(rawText = '') {
+  let html = escapeHtml(rawText);
+  for (const [regex, title] of TOOLTIP_RULES) {
+    html = html.replace(regex, match => `<abbr class="abbr-tip" title="${escapeHtml(title)}">${match}</abbr>`);
+  }
+  return html;
+}
+
+function getTagMeta(token) {
+  if (/^(HD|ED)-Frei$/i.test(token) || /^JLPP-N\/N/i.test(token)) {
+    const title = TOOLTIP_RULES.find(([r]) => r.test(token))?.[1] || 'Gesundheitswert: frei / unbedenklich';
+    return { cls: 'tag-bubble--ok', title };
+  }
+  if (/^(HD|ED)\s*\+\/-/i.test(token) || /^JLPP-N\/m/i.test(token)) {
+    const title = TOOLTIP_RULES.find(([r]) => r.test(token))?.[1] || 'Übergangsform / Anlageträger';
+    return { cls: 'tag-bubble--warn', title };
+  }
+  if (/^(IPO\/IGP|FH\/IFH|BH|AD\/IAD|ZTP)/i.test(token)) {
+    const title = TOOLTIP_RULES.find(([r]) => r.test(token))?.[1] || 'Ausbildungs- / Leistungsprüfung';
+    return { cls: 'tag-bubble--sport', title };
+  }
+  if (/Gek\.b\.|CH\b|KS|BS|WS|WJS|KJS|LDM|VDH-ES|GW/i.test(token)) {
+    const title = /Gek\.b\./i.test(token)
+      ? 'Gekört bis (höchste ADRK-Zuchtzulassung)'
+      : 'Schau- / Sieger- / Championtitel';
+    return { cls: 'tag-bubble--title', title };
+  }
+  if (/^ADRK/i.test(token)) {
+    return { cls: '', title: 'ADRK-Registrierungs- / Zuchtbuchnummer' };
+  }
+  return { cls: '', title: '' };
+}
+
+function renderHealthBubbles(hd, ed, details = '') {
+  const combined = [hd, ed, details].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
+  if (!combined) return '';
+
+  // Tokenize keeping multi-word phrases like "HD +/-", "IPO/IGP III", "ADRK 142225" intact
+  const regex = /(?:HD|ED)-(?:Frei|\+\/-)|(?:HD|ED)\s+\+\/-|(?:IPO\/IGP|FH\/IFH)\s+[I1-3]+|JLPP-N\/[Nm](?:\(\*\))?|AD\/IAD|ADRK\s+\d+|Gek\.b\.[0-9.]+|\S+/gi;
+  const tokens = combined.match(regex) || [];
+
+  return `<div class="tag-bubbles">${tokens.map(tok => {
+    const { cls, title } = getTagMeta(tok);
+    const titleAttr = title ? ` title="${escapeHtml(title)}"` : '';
+    return `<span class="tag-bubble ${cls}"${titleAttr}>${escapeHtml(tok)}</span>`;
+  }).join('')}</div>`;
+}
+
+function renderGlossary() {
+  const box = document.getElementById('glossary-box');
+  if (!box) return;
+  box.innerHTML = GLOSSARY.map(group => `
+    <div class="glossary-group">
+      <h3>${escapeHtml(group.cat)}</h3>
+      <dl class="glossary-grid">
+        ${group.items.map(i => `<div class="glossary-item"><dt>${escapeHtml(i.key)}</dt><dd>${escapeHtml(i.desc)}</dd></div>`).join('')}
+      </dl>
+    </div>
+  `).join('');
+}
+
+function escapeHtml(str = '') {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function formatDateDE(iso) {
+  if (!iso) return '–';
+  const [y, m, d] = iso.split('-');
+  return `${d}.${m}.${y}`;
+}
+
+function toIsoDate(d) {
+  return d.toISOString().slice(0, 10);
+}
+
+function haversineKm(lat1, lon1, lat2, lon2) {
+  if (lat1 == null || lon1 == null || lat2 == null || lon2 == null) return null;
+  const R = 6371;
+  const dLat = ((lat2 - lat1) * Math.PI) / 180;
+  const dLon = ((lon2 - lon1) * Math.PI) / 180;
+  const a =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos((lat1 * Math.PI) / 180) * Math.cos((lat2 * Math.PI) / 180) * Math.sin(dLon / 2) ** 2;
+  return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+}
+
+function getLitterStatus(litter) {
+  const today = toIsoDate(new Date());
+  if (today < litter.expectedBirth) {
+    return { label: 'Wurf erwartet', cls: 'pill--expected', priority: 1 };
+  }
+  if (today <= litter.expectedHandover) {
+    return { label: 'Welpen ca. 0–8 Wo.', cls: 'pill--puppies', priority: 0 };
+  }
+  const fourWeeksAfter = new Date(`${litter.expectedHandover}T12:00:00Z`);
+  fourWeeksAfter.setUTCDate(fourWeeksAfter.getUTCDate() + 28);
+  if (today <= toIsoDate(fourWeeksAfter)) {
+    return { label: 'Abgabebereit / Kürzlich', cls: 'pill--puppies', priority: 2 };
+  }
+  return { label: 'Deckakt gemeldet', cls: '', priority: 3 };
+}
+
+function applyPreset(preset) {
+  const now = new Date();
+  const from = new Date(now);
+  const to = new Date(now);
+
+  if (preset === 'upcoming') {
+    from.setDate(from.getDate() - 60);
+    to.setMonth(to.getMonth() + 4);
+  } else if (preset === '3m') {
+    to.setMonth(to.getMonth() + 3);
+  } else if (preset === '6m') {
+    to.setMonth(to.getMonth() + 6);
+  } else if (preset === 'all') {
+    els.inputDateFrom.value = '';
+    els.inputDateTo.value = '';
+    document.querySelectorAll('.chip[data-preset]').forEach(c => c.classList.toggle('is-active', c.dataset.preset === preset));
+    render();
+    return;
+  }
+
+  els.inputDateFrom.value = toIsoDate(from);
+  els.inputDateTo.value = toIsoDate(to);
+  document.querySelectorAll('.chip[data-preset]').forEach(c => c.classList.toggle('is-active', c.dataset.preset === preset));
+  render();
+}
+
+function getFilteredData() {
+  const q = els.inputSearch.value.trim().toLowerCase();
+  const selectedCountry = els.selectCountry.value;
+  const selectedState = els.selectState.value;
+  const onlyAdrk = els.chkOnlyAdrk.checked;
+  const onlyFavs = els.chkOnlyFavs.checked;
+  const onlyLitters = els.chkOnlyLitters.checked;
+  const dateMode = els.selectDateMode.value;
+  const dateFrom = els.inputDateFrom.value;
+  const dateTo = els.inputDateTo.value;
+  const radius = Number(els.selectRadius.value);
+  const center = state.center;
+
+  const litters = state.litters
+    .map(l => {
+      const dist = center ? haversineKm(center.lat, center.lng, l.lat, l.lng) : null;
+      return { ...l, dist, statusInfo: getLitterStatus(l) };
+    })
+    .filter(l => {
+      const targetDate =
+        dateMode === 'handover' ? l.expectedHandover : dateMode === 'mating' ? l.deckdatum : l.expectedBirth;
+      if (dateFrom && targetDate < dateFrom) return false;
+      if (dateTo && targetDate > dateTo) return false;
+      if (center && radius > 0 && (l.dist == null || l.dist > radius)) return false;
+      if (selectedCountry && (l.country || 'DE') !== selectedCountry) return false;
+      if (selectedState && l.bundesland !== selectedState) return false;
+      if (onlyFavs) {
+        const key = l.breederId || l.id;
+        if (!state.favorites.has(key) && !state.favorites.has(l.id)) return false;
+      }
+      if (q) {
+        const hay = `${l.breederName || ''} ${l.plz} ${l.ort} ${l.zuchtklasse} ${l.sire.name} ${l.dam.name}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    })
+    .sort((a, b) => {
+      if (center && a.dist != null && b.dist != null && Math.abs(a.dist - b.dist) > 1) {
+        return a.dist - b.dist;
+      }
+      return a.statusInfo.priority - b.statusInfo.priority || b.deckdatum.localeCompare(a.deckdatum);
+    });
+
+  const activeBreederIds = new Set(litters.map(l => l.breederId).filter(Boolean));
+  const activePlzs = new Set(litters.map(l => l.plz));
+
+  const breeders = state.breeders
+    .map(b => {
+      const dist = center ? haversineKm(center.lat, center.lng, b.lat, b.lng) : null;
+      const hasLitter = activeBreederIds.has(b.id) || activePlzs.has(b.plz);
+      return { ...b, dist, hasLitter };
+    })
+    .filter(b => {
+      if (onlyAdrk && !b.adrkMember) return false;
+      if (onlyFavs && !state.favorites.has(b.id)) return false;
+      if (onlyLitters && !b.hasLitter) return false;
+      if (selectedCountry && (b.country || 'DE') !== selectedCountry) return false;
+      if (selectedState && b.bundesland !== selectedState) return false;
+      if (center && radius > 0 && (b.dist == null || b.dist > radius)) return false;
+      if (q) {
+        const hay = `${b.name} ${b.plz} ${b.ort} ${b.bundesland || ''} ${b.region || ''}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    })
+    .sort((a, b) => {
+      if (center && a.dist != null && b.dist != null) return a.dist - b.dist;
+      if (a.hasLitter !== b.hasLitter) return a.hasLitter ? -1 : 1;
+      return a.plz.localeCompare(b.plz);
+    });
+
+  return { litters, breeders };
+}
+
+function updateMap(breeders, litters) {
+  clusterGroup.clearLayers();
+  markerByBreederKey.clear();
+
+  if (radiusLayer) {
+    map.removeLayer(radiusLayer);
+    radiusLayer = null;
+  }
+  if (centerMarker) {
+    map.removeLayer(centerMarker);
+    centerMarker = null;
+  }
+
+  const radius = Number(els.selectRadius.value);
+  if (state.center) {
+    centerMarker = L.circleMarker([state.center.lat, state.center.lng], {
+      radius: 8,
+      color: '#ffffff',
+      weight: 2,
+      fillColor: '#1d5fa7',
+      fillOpacity: 1
+    })
+      .bindPopup(`<strong>Suchzentrum</strong><br>${escapeHtml(state.center.label)}`)
+      .addTo(map);
+
+    if (radius > 0) {
+      radiusLayer = L.circle([state.center.lat, state.center.lng], {
+        radius: radius * 1000,
+        color: '#1d5fa7',
+        weight: 1.5,
+        fillColor: '#1d5fa7',
+        fillOpacity: 0.06
+      }).addTo(map);
+    }
+  }
+
+  const littersByBreeder = new Map();
+  for (const l of litters) {
+    const key = l.breederId || `plz:${l.plz}`;
+    if (!littersByBreeder.has(key)) littersByBreeder.set(key, []);
+    littersByBreeder.get(key).push(l);
+  }
+
+  for (const b of breeders) {
+    if (b.lat == null || b.lng == null) continue;
+    const matchedLitters = littersByBreeder.get(b.id) || littersByBreeder.get(`plz:${b.plz}`) || [];
+    const hasLitter = matchedLitters.length > 0;
+
+    const icon = L.divIcon({
+      className: `custom-pin ${hasLitter ? 'custom-pin--litter' : 'custom-pin--breeder'}`,
+      iconSize: hasLitter ? [16, 16] : [12, 12],
+      iconAnchor: hasLitter ? [8, 8] : [6, 6]
+    });
+
+    const marker = L.marker([b.lat, b.lng], { icon });
+    const distText = b.dist != null ? ` · <strong>${Math.round(b.dist)} km</strong>` : '';
+    const litterHtml = hasLitter
+      ? `<div style="margin-top:6px;padding:4px 6px;background:rgba(224,138,46,0.16);border:1px solid rgba(224,138,46,0.35);border-radius:5px;font-size:12px;">
+           <strong>${matchedLitters.length} Wurfplanung(en)</strong><br>
+           Erwartet: ${formatDateDE(matchedLitters[0].expectedBirth)}
+         </div>`
+      : '';
+
+    const popupEl = document.createElement('div');
+    popupEl.innerHTML = `
+      <div style="min-width:190px">
+        <strong style="font-size:13px">${escapeHtml(b.name)}</strong><br>
+        <span style="color:#8a94a6;font-size:12px">${escapeHtml(b.plz)} ${escapeHtml(b.ort)}${distText}</span>
+        ${litterHtml}
+        <div style="margin-top:7px">
+          <button type="button" class="btn btn--primary btn--sm js-popup-contact">Kontakt &amp; Anfrage</button>
+        </div>
+      </div>
+    `;
+    popupEl.querySelector('.js-popup-contact').addEventListener('click', () => {
+      openContactDialog({ breeder: b, litter: matchedLitters[0] || null });
+    });
+
+    marker.bindPopup(popupEl);
+    clusterGroup.addLayer(marker);
+    markerByBreederKey.set(b.id, marker);
+  }
+}
+
+function focusOnMap(lat, lng, breederId) {
+  if (lat == null || lng == null) return;
+  map.setView([lat, lng], 10, { animate: true });
+  const marker = breederId ? markerByBreederKey.get(breederId) : null;
+  if (marker) {
+    clusterGroup.zoomToShowLayer(marker, () => marker.openPopup());
+  }
+}
+
+function renderLitters(litters) {
+  if (litters.length === 0) {
+    els.littersList.innerHTML = `
+      <div class="empty-state">
+        <p><strong>Keine Wurfplanungen im gewählten Zeitraum / Umkreis gefunden.</strong></p>
+        <p>Tipp: Erweitere den Radius oder klicke oben auf „Alle 2026“, um alle gemeldeten ADRK-Deckakte zu sehen.</p>
+      </div>`;
+    return;
+  }
+
+  const fragment = document.createDocumentFragment();
+  for (const l of litters.slice(0, 120)) {
+    const card = document.createElement('article');
+    card.className = 'card card--highlight';
+    const breederTitle = l.breederName || `ADRK-Züchter in ${l.ort}`;
+    const distBadge = l.dist != null ? `<span class="pill pill--dist">${Math.round(l.dist)} km</span>` : '';
+
+    const favKey = l.breederId || l.id;
+    const isFav = state.favorites.has(favKey) || state.favorites.has(l.id);
+    const noteVal = state.notes[favKey] || '';
+
+    card.innerHTML = `
+      <div class="card__top">
+        <div>
+          <h3 class="card__title">${escapeHtml(breederTitle)}</h3>
+          <div class="card__meta">${escapeHtml(l.plz)} ${escapeHtml(l.ort)}${l.bundesland ? ` · ${escapeHtml(l.bundesland)}` : ''}</div>
+        </div>
+        <div class="card__badges">
+          <span class="pill ${l.statusInfo.cls}">${escapeHtml(l.statusInfo.label)}</span>
+          <span class="pill pill--adrk">${annotateAbbr(l.zuchtklasse || 'ADRK')}</span>
+          ${distBadge}
+          <button type="button" class="fav-btn ${isFav ? 'is-fav' : ''}" aria-label="Als Favorit speichern" title="Favorit speichern">${isFav ? '★' : '☆'}</button>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline__step">Deckdatum<strong>${formatDateDE(l.deckdatum)}</strong></div>
+        <div class="timeline__step">Erw. Wurftermin<strong>${formatDateDE(l.expectedBirth)}</strong></div>
+        <div class="timeline__step">Abgabe (~8 Wo.)<strong>${formatDateDE(l.expectedHandover)}</strong></div>
+      </div>
+
+      <div class="pairing">
+        <div class="pairing__dog">
+          <div class="pairing__role">Rüde (${annotateAbbr('ZB')} ${escapeHtml(l.sire.zbNr || '–')})</div>
+          <div class="pairing__name">${escapeHtml(l.sire.name)}</div>
+          ${renderHealthBubbles(l.sire.hd, l.sire.ed, l.sire.details)}
+        </div>
+        <div class="pairing__dog">
+          <div class="pairing__role">Hündin (${annotateAbbr('ZB')} ${escapeHtml(l.dam.zbNr || '–')})</div>
+          <div class="pairing__name">${escapeHtml(l.dam.name || 'Laut ADRK-Meldung')}</div>
+          ${renderHealthBubbles(l.dam.hd, l.dam.ed, l.dam.details)}
+        </div>
+      </div>
+
+      ${isFav ? `<input type="text" class="fav-note-input" placeholder="Eigene Notiz (z. B. angerufen, Warteliste)…" value="${escapeHtml(noteVal)}" aria-label="Notiz zu diesem Favoriten" />` : ''}
+
+      <div class="card__actions">
+        <button type="button" class="btn btn--primary btn--sm js-contact"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Kontakt</button>
+        ${l.lat != null ? '<button type="button" class="btn btn--sm js-map"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21c-4-4-7-7.5-7-11a7 7 0 1 1 14 0c0 3.5-3 7-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> Karte</button>' : ''}
+        <a class="btn btn--sm" href="${escapeHtml(l.adrkDeckakteUrl)}" target="_blank" rel="noopener">ADRK ↗</a>
+        <a class="btn btn--sm" href="https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/?q=${encodeURIComponent(l.ort)}" target="_blank" rel="noopener">Tierwelt ↗</a>
+      </div>
+    `;
+
+    card.querySelector('.fav-btn').addEventListener('click', () => toggleFavorite(favKey));
+    const noteEl = card.querySelector('.fav-note-input');
+    if (noteEl) {
+      noteEl.addEventListener('input', e => {
+        state.notes[favKey] = e.target.value;
+        localStorage.setItem('rotty_notes', JSON.stringify(state.notes));
+      });
+    }
+
+    card.querySelector('.js-contact').addEventListener('click', () => {
+      const breeder = state.breeders.find(b => b.id === l.breederId) || {
+        id: l.breederId,
+        name: breederTitle,
+        plz: l.plz,
+        ort: l.ort,
+        bundesland: l.bundesland,
+        adrkUrl: l.adrkUrl,
+        rottweilerDeUrl: l.rottweilerDeUrl
+      };
+      openContactDialog({ breeder, litter: l });
+    });
+
+    const mapBtn = card.querySelector('.js-map');
+    if (mapBtn) {
+      mapBtn.addEventListener('click', () => focusOnMap(l.lat, l.lng, l.breederId));
+    }
+
+    fragment.appendChild(card);
+  }
+
+  els.littersList.innerHTML = '';
+  els.littersList.appendChild(fragment);
+}
+
+function renderBreeders(breeders) {
+  if (breeders.length === 0) {
+    els.breedersList.innerHTML = `
+      <div class="empty-state">
+        <p><strong>Keine Züchter für diese Filterkombination gefunden.</strong></p>
+      </div>`;
+    return;
+  }
+
+  const fragment = document.createDocumentFragment();
+  for (const b of breeders.slice(0, 150)) {
+    const card = document.createElement('article');
+    card.className = `card ${b.hasLitter ? 'card--highlight' : ''}`;
+    const isFav = state.favorites.has(b.id);
+    const noteVal = state.notes[b.id] || '';
+    const distBadge = b.dist != null ? `<span class="pill pill--dist">${Math.round(b.dist)} km</span>` : '';
+
+    card.innerHTML = `
+      <div class="card__top">
+        <div>
+          <h3 class="card__title">${escapeHtml(b.name)}</h3>
+          <div class="card__meta">${escapeHtml(b.plz)} ${escapeHtml(b.ort)}${b.bundesland ? ` · ${escapeHtml(b.bundesland)}` : ''}</div>
+        </div>
+        <div class="card__badges">
+          ${b.hasLitter ? '<span class="pill pill--expected">Wurfplanung</span>' : ''}
+          ${b.adrkMember ? '<span class="pill pill--adrk">ADRK</span>' : ''}
+          ${distBadge}
+          <button type="button" class="fav-btn ${isFav ? 'is-fav' : ''}" aria-label="Zur Merkliste">${isFav ? '★' : '☆'}</button>
+        </div>
+      </div>
+
+      ${isFav ? `<input type="text" class="fav-note-input" placeholder="Eigene Notiz (z. B. angerufen, Warteliste)…" value="${escapeHtml(noteVal)}" aria-label="Notiz zu diesem Züchter" />` : ''}
+
+      <div class="card__actions">
+        <button type="button" class="btn btn--primary btn--sm js-contact"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Kontakt</button>
+        ${b.lat != null ? '<button type="button" class="btn btn--sm js-map"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21c-4-4-7-7.5-7-11a7 7 0 1 1 14 0c0 3.5-3 7-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> Karte</button>' : ''}
+        ${b.adrkUrl ? `<a class="btn btn--sm" href="${escapeHtml(b.adrkUrl)}" target="_blank" rel="noopener">ADRK ↗</a>` : ''}
+        ${b.rottweilerDeUrl ? `<a class="btn btn--sm" href="${escapeHtml(b.rottweilerDeUrl)}" target="_blank" rel="noopener">Rottweiler.de ↗</a>` : ''}
+      </div>
+    `;
+
+    card.querySelector('.fav-btn').addEventListener('click', () => toggleFavorite(b.id));
+    const noteEl = card.querySelector('.fav-note-input');
+    if (noteEl) {
+      noteEl.addEventListener('input', e => {
+        state.notes[b.id] = e.target.value;
+        localStorage.setItem('rotty_notes', JSON.stringify(state.notes));
+      });
+    }
+
+    card.querySelector('.js-contact').addEventListener('click', () => {
+      const litter = state.litters.find(l => l.breederId === b.id || l.plz === b.plz) || null;
+      openContactDialog({ breeder: b, litter });
+    });
+
+    const mapBtn = card.querySelector('.js-map');
+    if (mapBtn) {
+      mapBtn.addEventListener('click', () => focusOnMap(b.lat, b.lng, b.id));
+    }
+
+    fragment.appendChild(card);
+  }
+
+  els.breedersList.innerHTML = '';
+  els.breedersList.appendChild(fragment);
+}
+
+function render() {
+  const { litters, breeders } = getFilteredData();
+  els.countLitters.textContent = litters.length;
+  els.countBreeders.textContent = breeders.length;
+  els.favCount.textContent = state.favorites.size;
+
+  if (state.center) {
+    const r = Number(els.selectRadius.value);
+    els.linkTierwelt.href = `https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/?q=${encodeURIComponent(state.center.label)}${r > 0 ? `&r=${r}` : ''}`;
+  } else {
+    els.linkTierwelt.href = 'https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/';
+  }
+
+  renderLitters(litters);
+  renderBreeders(breeders);
+  updateMap(breeders, litters);
+}
+
+// Contact Assistant Dialog
+function loadInquiryProfile() {
+  const saved = JSON.parse(localStorage.getItem('rotty_profile') || '{}');
+  if (saved.name) els.inqName.value = saved.name;
+  if (saved.city) els.inqCity.value = saved.city;
+  if (saved.phone) els.inqPhone.value = saved.phone;
+  if (saved.housing) els.inqHousing.value = saved.housing;
+  if (saved.experience) els.inqExperience.value = saved.experience;
+  if (saved.preference) els.inqPreference.value = saved.preference;
+  else els.inqPreference.value = 'Rüde';
+}
+
+function saveInquiryProfile() {
+  localStorage.setItem('rotty_profile', JSON.stringify({
+    name: els.inqName.value,
+    city: els.inqCity.value,
+    phone: els.inqPhone.value,
+    housing: els.inqHousing.value,
+    experience: els.inqExperience.value,
+    preference: els.inqPreference.value
+  }));
+}
+
+function buildInquiryText() {
+  const ctx = state.currentContactContext;
+  if (!ctx) return;
+  const { breeder, litter } = ctx;
+  const name = els.inqName.value.trim() || '[Dein Name]';
+  const city = els.inqCity.value.trim() || '[Dein Wohnort]';
+  const phone = els.inqPhone.value.trim();
+  const housing = els.inqHousing.value;
+  const exp = els.inqExperience.value;
+  const pref = els.inqPreference.value;
+
+  const litterLine = litter
+    ? `mit großem Interesse habe ich Ihre aktuelle Deckmeldung (${litter.sire.name} × ${litter.dam.name || 'Ihre Hündin'}, erwarteter Wurftermin ca. ${formatDateDE(litter.expectedBirth)}) gesehen.`
+    : `ich bin auf der Suche nach einem gesunden, wesensfesten Rottweiler-Welpen aus kontrollierter Zucht und möchte mich gerne nach Ihrer aktuellen bzw. nächsten Wurfplanung erkundigen.`;
+
+  els.inqMessage.value = [
+    `Sehr geehrte(r) Züchter(in) des Zwingers „${breeder.name}“,`,
+    '',
+    litterLine,
+    '',
+    `Kurz zu mir: Ich komme aus ${city} (${housing}) und ${exp}. Mein Wunsch wäre ein ${pref}.`,
+    '',
+    `Gerne würde ich mich vorab persönlich vorstellen und erfahren, ob für die kommende Wurfplanung noch Interessenten auf der Warteliste aufgenommen werden und wann ein erstes Kennenlernen möglich wäre.`,
+    '',
+    `Vielen Dank im Voraus und herzliche Grüße`,
+    name,
+    phone ? `Tel.: ${phone}` : ''
+  ].filter((line, i, arr) => !(line === '' && i === arr.length - 1)).join('\n');
+}
+
+async function openContactDialog({ breeder, litter }) {
+  state.currentContactContext = { breeder, litter };
+  const favKey = getFavKey(breeder, litter);
+  const syncDialogFavBtn = () => {
+    const active = favKey && state.favorites.has(favKey);
+    els.btnDialogFav.classList.toggle('is-fav', Boolean(active));
+    els.btnDialogFav.textContent = active ? '★ Favorit' : '☆ Favorit';
+  };
+  syncDialogFavBtn();
+  els.btnDialogFav.onclick = () => {
+    toggleFavorite(favKey);
+    syncDialogFavBtn();
+  };
+
+  els.dialogTitle.textContent = breeder.name;
+  els.dialogLocation.textContent = `${breeder.plz} ${breeder.ort}${breeder.bundesland ? ` · ${breeder.bundesland}` : ''}`;
+
+  if (litter) {
+    els.dialogLitterSummary.hidden = false;
+    els.dialogLitterSummary.innerHTML = `
+      <strong>Wurfplanung (${escapeHtml(litter.zuchtklasse || 'ADRK')}):</strong>
+      ${escapeHtml(litter.sire.name)} × ${escapeHtml(litter.dam.name || 'Hündin')}<br>
+      Deckdatum: ${formatDateDE(litter.deckdatum)} · Erwarteter Wurf: <strong>${formatDateDE(litter.expectedBirth)}</strong> · Abgabe ca.: ${formatDateDE(litter.expectedHandover)}
+    `;
+  } else {
+    els.dialogLitterSummary.hidden = true;
+  }
+
+  els.contactLoading.hidden = false;
+  els.contactResults.innerHTML = '';
+  els.btnMailto.hidden = true;
+  els.copyFeedback.textContent = '';
+
+  buildInquiryText();
+  els.dialog.showModal();
+
+  // Fetch live contact details from ADRK / Rottweiler.de
+  const params = new URLSearchParams();
+  if (breeder.adrkUrl) params.set('adrkUrl', breeder.adrkUrl);
+  if (breeder.rottweilerDeUrl) params.set('rwUrl', breeder.rottweilerDeUrl);
+
+  let contact = { emails: [], phones: [], websites: [] };
+  if (params.toString()) {
+    try {
+      const r = await fetch(`/api/breeder-contact?${params.toString()}`);
+      if (r.ok) contact = await r.json();
+    } catch {
+      // ignore
+    }
+  }
+
+  els.contactLoading.hidden = true;
+  const links = [];
+
+  for (const email of contact.emails) {
+    links.push(`<a class="btn btn--primary btn--sm" href="mailto:${escapeHtml(email)}">✉ ${escapeHtml(email)}</a>`);
+  }
+  for (const phone of contact.phones) {
+    links.push(`<a class="btn btn--secondary btn--sm" href="tel:${escapeHtml(phone)}">📞 ${escapeHtml(phone)}</a>`);
+  }
+  for (const web of contact.websites) {
+    let host = 'Züchter-Website';
+    try { host = new URL(web).hostname.replace(/^www\./, ''); } catch {}
+    links.push(`<a class="btn btn--secondary btn--sm" href="${escapeHtml(web)}" target="_blank" rel="noopener">🌐 ${escapeHtml(host)} ↗</a>`);
+  }
+  if (breeder.adrkUrl) {
+    links.push(`<a class="btn btn--secondary btn--sm" href="${escapeHtml(breeder.adrkUrl)}" target="_blank" rel="noopener">ADRK-Eintrag ↗</a>`);
+  }
+  if (breeder.rottweilerDeUrl) {
+    links.push(`<a class="btn btn--secondary btn--sm" href="${escapeHtml(breeder.rottweilerDeUrl)}" target="_blank" rel="noopener">Rottweiler.de Visitenkarte ↗</a>`);
+  }
+  const googleQ = encodeURIComponent(`Rottweiler Zwinger "${breeder.name}" ${breeder.ort}`);
+  links.push(`<a class="btn btn--secondary btn--sm" href="https://www.google.com/search?q=${googleQ}" target="_blank" rel="noopener">Google-Suche ↗</a>`);
+
+  els.contactResults.innerHTML = links.join('');
+
+  if (contact.emails[0]) {
+    els.btnMailto.hidden = false;
+    const updateMailto = () => {
+      const subj = encodeURIComponent(`Welpen-Anfrage – Zwinger ${breeder.name}`);
+      const body = encodeURIComponent(els.inqMessage.value);
+      els.btnMailto.href = `mailto:${contact.emails[0]}?subject=${subj}&body=${body}`;
+    };
+    updateMailto();
+    els.inqMessage.oninput = updateMailto;
+  }
+}
+
+// Event Listeners
+document.querySelectorAll('.tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    const target = tab.dataset.tab;
+    state.activeTab = target;
+    document.querySelectorAll('.tab').forEach(t => {
+      const active = t === tab;
+      t.classList.toggle('is-active', active);
+      t.setAttribute('aria-selected', String(active));
+    });
+    document.querySelectorAll('.tab-content').forEach(panel => {
+      const active = panel.id === `panel-${target}`;
+      panel.hidden = !active;
+      panel.classList.toggle('is-active', active);
+    });
+  });
+});
+
+document.querySelectorAll('.chip[data-preset]').forEach(chip => {
+  chip.addEventListener('click', () => applyPreset(chip.dataset.preset));
+});
+
+[els.inputDateFrom, els.inputDateTo, els.selectDateMode, els.selectCountry, els.selectState, els.chkOnlyLitters, els.chkOnlyAdrk, els.chkOnlyFavs, els.selectRadius].forEach(el => {
+  el.addEventListener('change', render);
+});
+els.inputSearch.addEventListener('input', render);
+
+async function runRadiusSearch() {
+  const q = els.inputLocation.value.trim();
+  if (!q) {
+    state.center = null;
+    els.radiusStatus.textContent = 'Kein Umkreis aktiv – zeige ganz Deutschland.';
+    els.radiusStatus.classList.remove('is-active');
+    render();
+    return;
+  }
+  els.radiusStatus.textContent = 'Suche Standort…';
+  try {
+    let geo = null;
+    const res = await fetch(`/api/geocode?q=${encodeURIComponent(q)}`).catch(() => null);
+    if (res && res.ok) {
+      geo = await res.json();
+    } else if (/^\d{5}$/.test(q)) {
+      const z = await fetch(`https://api.zippopotam.us/de/${q}`);
+      if (z.ok) {
+        const zd = await z.json();
+        const p = zd.places?.[0];
+        if (p) geo = { lat: Number(p.latitude), lng: Number(p.longitude), label: `${q} ${p['place name']}` };
+      }
+    } else {
+      const n = await fetch(`https://nominatim.openstreetmap.org/search?countrycodes=de&format=json&limit=1&q=${encodeURIComponent(q)}`);
+      if (n.ok) {
+        const arr = await n.json();
+        if (arr[0]) geo = { lat: Number(arr[0].lat), lng: Number(arr[0].lon), label: arr[0].display_name.split(',').slice(0, 2).join(', ') };
+      }
+    }
+    if (!geo) {
+      els.radiusStatus.textContent = 'Ort oder PLZ nicht gefunden.';
+      els.radiusStatus.classList.remove('is-active');
+      return;
+    }
+    state.center = geo;
+    const r = Number(els.selectRadius.value);
+    els.radiusStatus.textContent = r > 0 ? `Aktiv: ${r} km um ${geo.label}` : `Sortiert nach Entfernung zu ${geo.label}`;
+    els.radiusStatus.classList.add('is-active');
+    render();
+    map.setView([geo.lat, geo.lng], r > 0 && r <= 50 ? 9 : 8);
+  } catch {
+    els.radiusStatus.textContent = 'Standortsuche fehlgeschlagen.';
+  }
+}
+
+els.btnRadiusGo.addEventListener('click', runRadiusSearch);
+els.inputLocation.addEventListener('keydown', e => {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    runRadiusSearch();
+  }
+});
+
+els.btnGeolocate.addEventListener('click', () => {
+  if (!navigator.geolocation) {
+    els.radiusStatus.textContent = 'Browser unterstützt keine Standortabfrage.';
+    return;
+  }
+  els.radiusStatus.textContent = 'Ermittle deinen Standort…';
+  navigator.geolocation.getCurrentPosition(
+    pos => {
+      state.center = { lat: pos.coords.latitude, lng: pos.coords.longitude, label: 'Mein Standort' };
+      els.inputLocation.value = 'Mein Standort';
+      const r = Number(els.selectRadius.value);
+      els.radiusStatus.textContent = `Aktiv: ${r > 0 ? `${r} km` : 'Sortiert'} um deinen Standort`;
+      els.radiusStatus.classList.add('is-active');
+      render();
+      map.setView([state.center.lat, state.center.lng], 8);
+    },
+    () => {
+      els.radiusStatus.textContent = 'Standortzugriff verweigert – bitte PLZ eingeben.';
+    }
+  );
+});
+
+els.btnReset.addEventListener('click', () => {
+  state.center = null;
+  els.inputLocation.value = '';
+  els.selectRadius.value = '100';
+  els.radiusStatus.textContent = 'Kein Umkreis aktiv – zeige ganz Deutschland.';
+  els.radiusStatus.classList.remove('is-active');
+  els.inputSearch.value = '';
+  els.selectCountry.value = '';
+  els.selectState.value = '';
+  els.chkOnlyLitters.checked = false;
+  els.chkOnlyAdrk.checked = false;
+  els.chkOnlyFavs.checked = false;
+  applyPreset('upcoming');
+  map.setView([51.1657, 10.4515], 6);
+});
+
+els.btnSync.addEventListener('click', async () => {
+  els.btnSync.disabled = true;
+  els.btnSync.textContent = 'Aktualisiere…';
+  try {
+    const res = await fetch('/api/sync', { method: 'POST' });
+    if (res.ok) {
+      await loadInitialData();
+    }
+  } finally {
+    els.btnSync.disabled = false;
+    els.btnSync.innerHTML = '<span class="btn__icon" aria-hidden="true">↻</span> Daten aktualisieren';
+  }
+});
+
+[els.inqName, els.inqCity, els.inqPhone, els.inqHousing, els.inqExperience, els.inqPreference].forEach(el => {
+  el.addEventListener('input', () => {
+    saveInquiryProfile();
+    buildInquiryText();
+  });
+  el.addEventListener('change', () => {
+    saveInquiryProfile();
+    buildInquiryText();
+  });
+});
+
+els.btnCopyMsg.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(els.inqMessage.value);
+    els.copyFeedback.textContent = '✓ In die Zwischenablage kopiert!';
+    setTimeout(() => { els.copyFeedback.textContent = ''; }, 2500);
+  } catch {
+    els.inqMessage.select();
+    els.copyFeedback.textContent = 'Bitte mit Strg+C kopieren.';
+  }
+});
+
+// Light-dismiss fallback for browsers without <dialog closedby="any">
+if (!('closedBy' in HTMLDialogElement.prototype)) {
+  const outside = (e, dialog) => {
+    const r = dialog.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  let pressedOutside = false;
+  els.dialog.addEventListener('pointerdown', e => { pressedOutside = outside(e, els.dialog); });
+  els.dialog.addEventListener('pointerup', e => {
+    if (pressedOutside && outside(e, els.dialog)) els.dialog.close();
+  });
+}
+
+async function loadInitialData() {
+  let data = null;
+  try {
+    const res = await fetch('/api/data');
+    if (res.ok) data = await res.json();
+  } catch {
+    // fallback to static JSON files (GitHub Pages)
+  }
+  if (!data) {
+    const [meta, breeders, litters] = await Promise.all([
+      fetch('data/meta.json').then(r => r.json()).catch(() => ({})),
+      fetch('data/breeders.json').then(r => r.json()).catch(() => []),
+      fetch('data/litters.json').then(r => r.json()).catch(() => [])
+    ]);
+    data = { meta, breeders, litters };
+    if (els.btnSync) els.btnSync.hidden = true;
+  }
+  state.breeders = data.breeders || [];
+  state.litters = data.litters || [];
+  state.meta = data.meta || {};
+
+  els.statBreeders.textContent = state.breeders.length;
+  els.statLitters.textContent = state.litters.length;
+  if (state.meta.syncedAt) {
+    const d = new Date(state.meta.syncedAt);
+    const diffH = Math.max(0, Math.floor((Date.now() - d.getTime()) / 3600000));
+    const ageText = diffH < 1 ? 'gerade eben' : diffH < 24 ? `vor ${diffH} Std.` : `vor ${Math.floor(diffH / 24)} Tagen`;
+    els.statSync.textContent = `Stand: ${d.toLocaleDateString('de-DE')} (${ageText})`;
+    els.statSync.title = `Letzter Datenabruf von adrk.de & rottweiler.de: ${d.toLocaleString('de-DE')} (Deckakte-Periode: ${state.meta.deckaktePeriod || '–'})`;
+  }
+
+  // Populate Bundesländer select
+  const states = [...new Set(state.breeders.map(b => b.bundesland).filter(b => b && !b.includes('/')))].sort((a, b) => a.localeCompare(b, 'de'));
+  els.selectState.innerHTML = '<option value="">Alle Bundesländer</option>' +
+    states.map(s => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join('');
+
+  applyPreset('upcoming');
+}
+
+renderGlossary();
+loadInquiryProfile();
+loadInitialData();

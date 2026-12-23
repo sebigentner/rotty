@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RottyAtlas DE – Rottweiler Züchter &amp; Wurfplanungen</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="brand">
+        <svg class="brand__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 21c-4-4-7-7.5-7-11a7 7 0 1 1 14 0c0 3.5-3 7-7 11Z"/>
+          <circle cx="12" cy="10" r="2.5"/>
+        </svg>
+        <h1 class="brand__title">RottyAtlas <span class="brand__tag">DACH</span></h1>
+      </div>
+
+      <div class="topbar__right">
+        <div class="stats" aria-live="polite">
+          <span class="stat"><strong id="stat-breeders">–</strong> Züchter</span>
+          <span class="stat stat--accent"><strong id="stat-litters">–</strong> Wurfplanungen</span>
+          <span class="stat stat--muted" id="stat-sync">–</span>
+        </div>
+        <a href="ratgeber.html" class="btn btn--ghost" title="Kauf-Ratgeber &amp; Recht (D/A/CH)">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Ratgeber &amp; Recht</span>
+        </a>
+        <a href="glossar.html" class="btn btn--ghost" title="Abkürzungs-Glossar öffnen">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Glossar</span>
+        </a>
+        <a href="quellen.html" class="btn btn--ghost" title="Alle Datenquellen &amp; Verbände">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          <span>Quellen</span>
+        </a>
+        <button type="button" id="btn-sync" class="btn btn--ghost" title="Daten von ADRK &amp; Rottweiler.de neu laden">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+          <span>Sync</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="toolbar" aria-label="Filter">
+    <div class="toolbar__inner">
+      <!-- Umkreis -->
+      <div class="tool-block">
+        <div class="field-group">
+          <svg class="ico ico--muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+          <input id="input-location" type="text" placeholder="PLZ oder Stadt…" autocomplete="postal-code" aria-label="PLZ oder Stadt" />
+          <select id="select-radius" aria-label="Umkreis">
+            <option value="0">Ganz DE</option>
+            <option value="25">25 km</option>
+            <option value="50">50 km</option>
+            <option value="100" selected>100 km</option>
+            <option value="150">150 km</option>
+            <option value="250">250 km</option>
+          </select>
+          <button type="button" id="btn-geolocate" class="btn btn--icon" title="Mein Standort" aria-label="Mein Standort">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          </button>
+          <button type="button" id="btn-radius-go" class="btn btn--primary">OK</button>
+        </div>
+        <span id="radius-status" class="tool-hint">Ganz Deutschland</span>
+      </div>
+
+      <!-- Zeitraum -->
+      <div class="tool-block">
+        <div class="field-group">
+          <svg class="ico ico--muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <select id="select-date-mode" aria-label="Datumsbezug">
+            <option value="birth">Wurf</option>
+            <option value="handover">Abgabe</option>
+            <option value="mating">Deckakt</option>
+          </select>
+          <input id="input-date-from" type="date" aria-label="Von" />
+          <span class="sep">–</span>
+          <input id="input-date-to" type="date" aria-label="Bis" />
+        </div>
+        <div class="preset-row" role="group" aria-label="Zeitraum-Presets">
+          <button type="button" class="chip" data-preset="upcoming">Aktuell</button>
+          <button type="button" class="chip" data-preset="3m">+3 Mon.</button>
+          <button type="button" class="chip" data-preset="6m">+6 Mon.</button>
+          <button type="button" class="chip" data-preset="all">Alle 2026</button>
+        </div>
+      </div>
+
+      <!-- Suche & Filter -->
+      <div class="tool-block">
+        <div class="field-group">
+          <svg class="ico ico--muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="input-search" type="search" placeholder="Zwinger, Ort, Hund…" aria-label="Textsuche" />
+          <select id="select-country" aria-label="Land">
+            <option value="">D/A/CH</option>
+            <option value="DE">Deutschland</option>
+            <option value="AT">Österreich</option>
+            <option value="CH">Schweiz</option>
+          </select>
+          <select id="select-state" aria-label="Bundesland / Region">
+            <option value="">Alle Regionen</option>
+          </select>
+        </div>
+        <div class="preset-row">
+          <label class="toggle"><input type="checkbox" id="chk-only-litters" /><span>Mit Wurf</span></label>
+          <label class="toggle"><input type="checkbox" id="chk-only-adrk" /><span>ADRK</span></label>
+          <label class="toggle"><input type="checkbox" id="chk-only-favs" /><span>★ <span id="fav-count">0</span></span></label>
+          <button type="button" id="btn-reset" class="btn-link">Reset</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="workspace">
+    <section class="map-panel" aria-label="Karte">
+      <div id="map" class="map-canvas"></div>
+      <div class="map-legend">
+        <span class="legend"><span class="dot dot--litter"></span> Wurfplanung</span>
+        <span class="legend"><span class="dot dot--breeder"></span> Züchter</span>
+        <span class="legend"><span class="dot dot--center"></span> Suchzentrum</span>
+      </div>
+    </section>
+
+    <section class="list-panel" aria-label="Ergebnisse">
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab is-active" role="tab" aria-selected="true" data-tab="litters">
+          Wurfplanungen <span class="badge" id="count-litters">0</span>
+        </button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="breeders">
+          Züchter <span class="badge" id="count-breeders">0</span>
+        </button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="sources">
+          Quellen
+        </button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="glossary">
+          Glossar
+        </button>
+      </div>
+
+      <div id="panel-litters" class="tab-content is-active" role="tabpanel">
+        <div id="litters-list" class="cards-list"></div>
+      </div>
+
+      <div id="panel-breeders" class="tab-content" role="tabpanel" hidden>
+        <div id="breeders-list" class="cards-list"></div>
+      </div>
+
+      <div id="panel-sources" class="tab-content" role="tabpanel" hidden>
+        <div class="sources-box">
+          <div class="source-cards">
+            <a class="source-card" href="https://adrk.de/index.php/de/home/zuechter/suche-zuechter" target="_blank" rel="noopener">
+              <strong>ADRK Züchterverzeichnis ↗</strong>
+              <span>Offizielle VDH/ADRK-Zwinger nach PLZ &amp; Ort</span>
+            </a>
+            <a class="source-card" href="https://adrk.de/index.php/de/home/zuechter/deckakte" target="_blank" rel="noopener">
+              <strong>ADRK Deckakte ↗</strong>
+              <span>Monatliche Deckmeldungen des ADRK e.V.</span>
+            </a>
+            <a class="source-card" href="https://adrk.de/index.php/de/service/rottweilervermittlung/adrk-boerse" target="_blank" rel="noopener">
+              <strong>ADRK Welpenvermittlung ↗</strong>
+              <span>Vermittlung über die ADRK-Hauptgeschäftsstelle</span>
+            </a>
+            <a class="source-card" href="https://www.rottweiler.de/rottweiler-zuechter-und-welpen-in-deutschland/" target="_blank" rel="noopener">
+              <strong>Rottweiler.de Verzeichnis ↗</strong>
+              <span>Züchter-Visitenkarten nach Bundesland</span>
+            </a>
+            <a class="source-card" id="link-tierwelt-dynamic" href="https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/" target="_blank" rel="noopener">
+              <strong>Deine-Tierwelt (Direktsuche) ↗</strong>
+              <span>Aktuelle Kleinanzeigen (gefiltert nach deinem Suchort)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-glossary" class="tab-content" role="tabpanel" hidden>
+        <div id="glossary-box" class="glossary-box"></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="contact-dialog" class="modal" closedby="any" aria-labelledby="dialog-title">
+    <div class="modal__header">
+      <div>
+        <h1 id="dialog-title" class="modal__title">Zwinger</h1>
+        <p id="dialog-location" class="modal__subtitle"></p>
+      </div>
+      <div class="modal__header-actions">
+        <button type="button" id="btn-dialog-fav" class="fav-btn" aria-label="Als Favorit speichern">☆ Favorit</button>
+        <form method="dialog">
+          <button type="submit" class="modal__close" aria-label="Schließen">✕</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="modal__body">
+      <div id="dialog-litter-summary" class="litter-highlight" hidden></div>
+
+      <div class="contact-section">
+        <div id="contact-loading" class="tool-hint">Lade Kontaktdaten…</div>
+        <div id="contact-results" class="contact-results"></div>
+      </div>
+
+      <div class="inquiry-section">
+        <div class="inquiry-form-grid">
+          <label>Name <input type="text" id="inq-name" placeholder="Max Mustermann" /></label>
+          <label>Wohnort <input type="text" id="inq-city" placeholder="80331 München" /></label>
+          <label>Telefon <input type="tel" id="inq-phone" placeholder="0170 1234567" /></label>
+          <label>Wohnsituation
+            <select id="inq-housing">
+              <option value="Haus mit eingezäuntem Garten">Haus mit Garten</option>
+              <option value="Wohnung mit viel Auslauf in der Nähe">Wohnung + Auslauf</option>
+              <option value="Grundstück / ländliche Lage">Grundstück / ländlich</option>
+            </select>
+          </label>
+          <label>Erfahrung
+            <select id="inq-experience">
+              <option value="habe Rottweiler- bzw. Gebrauchshunderfahrung">Rottweiler- / Gebrauchshunderfahrung</option>
+              <option value="habe allgemeine Hundeerfahrung">Allgemeine Hundeerfahrung</option>
+              <option value="bin engagierter Ersthundebesitzer mit Hundeschul-Plan">Einsteiger (mit Hundeschule)</option>
+            </select>
+          </label>
+          <label>Wunsch
+            <select id="inq-preference">
+              <option value="Rüde" selected>Rüde</option>
+              <option value="Hündin">Hündin</option>
+              <option value="Rüde oder Hündin (offen für Empfehlung)">Offen</option>
+            </select>
+          </label>
+        </div>
+
+        <textarea id="inq-message" rows="8" aria-label="Anfrage-Text"></textarea>
+
+        <div class="modal__footer">
+          <button type="button" id="btn-copy-msg" class="btn btn--primary">Text kopieren</button>
+          <a id="btn-mailto" class="btn btn--ghost" href="#" hidden>E-Mail öffnen</a>
+          <span id="copy-feedback" class="copy-feedback" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
