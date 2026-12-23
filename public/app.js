@@ -337,7 +337,8 @@ function escapeHtml(str = '') {
 function formatDateDE(iso) {
   if (!iso) return '–';
   const [y, m, d] = iso.split('-');
-  return `${d}.${m}.${y}`;
+  const formatted = `${d}.${m}.${y}`;
+  return iso === toIsoDate(new Date()) ? `Heute (${formatted})` : formatted;
 }
 
 function toIsoDate(d) {
