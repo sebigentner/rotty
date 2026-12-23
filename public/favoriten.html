@@ -53,7 +53,15 @@
   <main class="fav-page">
     <div class="fav-header">
       <h2>Gespeicherte Favoriten &amp; Notizen <span id="fav-total" class="badge">0</span></h2>
-      <a href="./" class="btn btn--primary">Weitere Würfe &amp; Züchter suchen</a>
+      <div class="card__actions" style="border:none;padding:0;margin:0">
+        <button type="button" id="btn-export-csv" class="btn btn--sm">CSV (Excel)</button>
+        <button type="button" id="btn-export-json" class="btn btn--sm">JSON Export</button>
+        <label class="btn btn--sm" style="cursor:pointer">
+          JSON Import
+          <input type="file" id="input-import-json" accept="application/json,.json" hidden />
+        </label>
+        <a href="./" class="btn btn--primary btn--sm">Weitere Würfe suchen</a>
+      </div>
     </div>
     <div id="fav-content" class="fav-grid"></div>
   </main>
@@ -189,6 +197,86 @@
     }
 
     render();
+
+    function downloadFile(filename, content, mime) {
+      const blob = new Blob([content], { type: mime });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }
+
+    document.getElementById('btn-export-json').addEventListener('click', () => {
+      const today = new Date().toISOString().slice(0, 10);
+      const payload = {
+        exportedAt: new Date().toISOString(),
+        favorites: [...favSet],
+        notes
+      };
+      downloadFile(`rotty-favoriten-${today}.json`, JSON.stringify(payload, null, 2), 'application/json');
+    });
+
+    document.getElementById('btn-export-csv').addEventListener('click', () => {
+      const today = new Date().toISOString().slice(0, 10);
+      const favLitters = litters.filter(l => favSet.has(l.breederId || l.id) || favSet.has(l.id));
+      const matchedBreederIds = new Set(favLitters.map(l => l.breederId).filter(Boolean));
+      const favBreeders = breeders.filter(b => favSet.has(b.id) && !matchedBreederIds.has(b.id));
+
+      const csvCell = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+      const rows = [['Typ', 'Zwinger', 'PLZ', 'Ort', 'Deckdatum', 'Erw. Wurf', 'Abgabe', 'Verpaarung', 'Notiz', 'Google Maps', 'ADRK']];
+
+      for (const l of favLitters) {
+        const key = l.breederId || l.id;
+        rows.push([
+          'Wurfplanung',
+          l.breederName || `ADRK-Züchter in ${l.ort}`,
+          l.plz,
+          l.ort,
+          l.deckdatum,
+          l.expectedBirth,
+          l.expectedHandover,
+          `${l.sire.name} x ${l.dam.name || ''}`,
+          notes[key] || '',
+          mapsUrl(l),
+          l.adrkDeckakteUrl || ''
+        ]);
+      }
+      for (const b of favBreeders) {
+        rows.push([
+          'Züchter',
+          b.name,
+          b.plz,
+          b.ort,
+          '', '', '', '',
+          notes[b.id] || '',
+          mapsUrl(b),
+          b.adrkUrl || b.rottweilerDeUrl || ''
+        ]);
+      }
+      const csv = '\uFEFF' + rows.map(r => r.map(csvCell).join(';')).join('\r\n');
+      downloadFile(`rotty-favoriten-${today}.csv`, csv, 'text/csv;charset=utf-8');
+    });
+
+    document.getElementById('input-import-json').addEventListener('change', async e => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      try {
+        const data = JSON.parse(await file.text());
+        if (Array.isArray(data.favorites)) {
+          for (const id of data.favorites) favSet.add(id);
+          localStorage.setItem('rotty_favs', JSON.stringify([...favSet]));
+        }
+        if (data.notes && typeof data.notes === 'object') {
+          Object.assign(notes, data.notes);
+          localStorage.setItem('rotty_notes', JSON.stringify(notes));
+        }
+        render();
+      } catch {
+        alert('Ungültige JSON-Datei.');
+      }
+      e.target.value = '';
+    });
   </script>
 </body>
 </html>
