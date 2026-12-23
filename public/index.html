@@ -76,6 +76,11 @@
             <option value="all">Alle 2026</option>
             <option value="custom">Eigener Zeitraum…</option>
           </select>
+          <div id="custom-dates" class="custom-dates-inline" hidden>
+            <input id="input-date-from" type="date" aria-label="Von" />
+            <span class="sep">–</span>
+            <input id="input-date-to" type="date" aria-label="Bis" />
+          </div>
         </div>
 
         <span class="search-divider" aria-hidden="true"></span>
@@ -148,13 +153,6 @@
           </div>
         </details>
       </div>
-    </div>
-
-    <div id="custom-dates" class="custom-dates-bar" hidden>
-      <span class="tool-hint">Zeitraum wählen:</span>
-      <input id="input-date-from" type="date" aria-label="Von" />
-      <span class="sep">–</span>
-      <input id="input-date-to" type="date" aria-label="Bis" />
     </div>
   </div>
 
