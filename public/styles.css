@@ -42,11 +42,14 @@ body {
   color: var(--muted);
 }
 
-/* Header */
+/* Header (always visible sticky topbar) */
 .topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
   background: #0b0908;
   border-block-end: 2px solid var(--accent);
-  padding: 0.8rem 1.5rem;
+  padding: 0.65rem 1.5rem;
 }
 
 .topbar__inner {
@@ -579,7 +582,7 @@ input:not([type="range"]):user-invalid {
 
 .map-panel {
   position: sticky;
-  top: 0.75rem;
+  top: 72px;
 }
 
 @media (max-width: 960px) {
