@@ -1387,16 +1387,6 @@ document.addEventListener('click', e => {
   render();
 });
 
-const tipEl = document.getElementById('onboarding-tip');
-const tipBtn = document.getElementById('btn-dismiss-tip');
-if (tipEl && tipBtn) {
-  if (!localStorage.getItem('rotty_tip_dismissed')) tipEl.hidden = false;
-  tipBtn.addEventListener('click', () => {
-    tipEl.hidden = true;
-    localStorage.setItem('rotty_tip_dismissed', '1');
-  });
-}
-
 loadInquiryProfile();
 loadInitialData();
 detectUserLocationOnLoad();
