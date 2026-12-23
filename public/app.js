@@ -1014,5 +1014,38 @@ async function loadInitialData() {
 }
 
 renderGlossary();
+// Global fixed tooltip so scroll containers never clip tooltips
+const tooltipEl = document.getElementById('floating-tooltip');
+function showTooltip(target) {
+  const text = target?.getAttribute('data-tip');
+  if (!text || !tooltipEl) return;
+  tooltipEl.textContent = text;
+  tooltipEl.hidden = false;
+  const r = target.getBoundingClientRect();
+  const tipRect = tooltipEl.getBoundingClientRect();
+  const left = Math.max(8, Math.min(r.left, window.innerWidth - tipRect.width - 8));
+  const top = r.top - tipRect.height - 8 >= 8 ? r.top - tipRect.height - 8 : r.bottom + 8;
+  tooltipEl.style.left = `${left}px`;
+  tooltipEl.style.top = `${top}px`;
+}
+function hideTooltip() {
+  if (tooltipEl) tooltipEl.hidden = true;
+}
+document.addEventListener('pointerover', e => {
+  const t = e.target.closest('[data-tip]');
+  if (t) showTooltip(t);
+});
+document.addEventListener('pointerout', e => {
+  if (e.target.closest('[data-tip]')) hideTooltip();
+});
+document.addEventListener('focusin', e => {
+  const t = e.target.closest('[data-tip]');
+  if (t) showTooltip(t);
+});
+document.addEventListener('focusout', e => {
+  if (e.target.closest('[data-tip]')) hideTooltip();
+});
+window.addEventListener('scroll', hideTooltip, true);
+
 loadInquiryProfile();
 loadInitialData();
