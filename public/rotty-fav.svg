@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0b0908"/>
+  <!-- Floppy Rottweiler Ears -->
+  <path d="M13 18 L5 33 C4 37 8 40 12 37 L18 28 Z" fill="#1c1614" stroke="#d47022" stroke-width="2"/>
+  <path d="M51 18 L59 33 C60 37 56 40 52 37 L46 28 Z" fill="#1c1614" stroke="#d47022" stroke-width="2"/>
+  <!-- Head -->
+  <circle cx="32" cy="30" r="18" fill="#1c1614" stroke="#d47022" stroke-width="2.5"/>
+  <!-- Tan Eyebrow Spots -->
+  <circle cx="24" cy="22" r="2.8" fill="#e88435"/>
+  <circle cx="40" cy="22" r="2.8" fill="#e88435"/>
+  <!-- Eyes -->
+  <circle cx="24" cy="27" r="2.2" fill="#f3ede7"/>
+  <circle cx="40" cy="27" r="2.2" fill="#f3ede7"/>
+  <!-- Tan Muzzle & Nose -->
+  <ellipse cx="32" cy="37" rx="9.5" ry="7" fill="#d47022"/>
+  <path d="M27.5 34.5 Q32 32 36.5 34.5 L32 39.5 Z" fill="#080707"/>
+  <!-- Prominent Heart in bottom right -->
+  <path d="M46 42 C46 37.8 51.5 36.5 54 40 C56.5 36.5 62 37.8 62 42 C62 48 54 54 54 54 C54 54 46 48 46 42 Z" fill="#e5484d" stroke="#0b0908" stroke-width="2"/>
+</svg>
