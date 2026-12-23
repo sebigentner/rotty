@@ -377,7 +377,6 @@ function applyPreset(preset) {
   const to = new Date(now);
 
   if (preset === 'upcoming') {
-    from.setDate(from.getDate() - 60);
     to.setMonth(to.getMonth() + 4);
   } else if (preset === '3m') {
     to.setMonth(to.getMonth() + 3);
