@@ -227,6 +227,84 @@ input:not([type="range"]):user-invalid {
   gap: 1rem 1.4rem;
 }
 
+/* Simplified Single-Row Search Bar */
+.simple-bar {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 0.9rem !important;
+}
+
+.simple-field {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.simple-field--grow {
+  flex: 1 1 220px;
+}
+
+.simple-field--grow input {
+  inline-size: 100%;
+}
+
+.custom-dates {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.simple-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-inline-start: auto;
+}
+
+.toolbar__status {
+  max-inline-size: 1640px;
+  margin-inline: auto;
+  margin-block-start: 0.4rem;
+}
+
+.more-filters {
+  position: relative;
+}
+
+.more-filters summary {
+  list-style: none;
+}
+
+.more-filters summary::-webkit-details-marker {
+  display: none;
+}
+
+.more-filters__menu {
+  position: absolute;
+  inset-inline-end: 0;
+  inset-block-start: calc(100% + 6px);
+  z-index: 1000;
+  min-inline-size: 270px;
+  padding: 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.more-filters__menu > label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
 .tool-block {
   display: flex;
   flex-direction: column;

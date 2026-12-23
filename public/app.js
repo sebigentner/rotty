@@ -19,8 +19,9 @@ const els = {
   inputLocation: document.getElementById('input-location'),
   selectRadius: document.getElementById('select-radius'),
   btnGeolocate: document.getElementById('btn-geolocate'),
-  btnRadiusGo: document.getElementById('btn-radius-go'),
   radiusStatus: document.getElementById('radius-status'),
+  selectTimeframe: document.getElementById('select-timeframe'),
+  customDates: document.getElementById('custom-dates'),
   selectDateMode: document.getElementById('select-date-mode'),
   inputDateFrom: document.getElementById('input-date-from'),
   inputDateTo: document.getElementById('input-date-to'),
@@ -834,11 +835,25 @@ document.querySelectorAll('.tab').forEach(tab => {
   });
 });
 
-document.querySelectorAll('.chip[data-preset]').forEach(chip => {
-  chip.addEventListener('click', () => applyPreset(chip.dataset.preset));
+if (els.selectTimeframe) {
+  els.selectTimeframe.addEventListener('change', () => {
+    const val = els.selectTimeframe.value;
+    if (val === 'custom') {
+      if (els.customDates) els.customDates.hidden = false;
+    } else {
+      if (els.customDates) els.customDates.hidden = true;
+      applyPreset(val);
+    }
+  });
+}
+
+// Auto-trigger radius search when radius changes or location input finishes
+els.selectRadius.addEventListener('change', () => {
+  if (els.inputLocation.value.trim()) runRadiusSearch();
+  else render();
 });
 
-[els.inputDateFrom, els.inputDateTo, els.selectDateMode, els.selectCountry, els.selectState, els.chkOnlyLitters, els.chkOnlyAdrk, els.chkOnlyFavs, els.selectRadius].forEach(el => {
+[els.inputDateFrom, els.inputDateTo, els.selectDateMode, els.selectCountry, els.selectState, els.chkOnlyLitters, els.chkOnlyAdrk, els.chkOnlyFavs].forEach(el => {
   el.addEventListener('change', render);
 });
 els.inputSearch.addEventListener('input', render);
@@ -888,11 +903,22 @@ async function runRadiusSearch() {
   }
 }
 
-els.btnRadiusGo.addEventListener('click', runRadiusSearch);
+let locationTimer = null;
 els.inputLocation.addEventListener('keydown', e => {
   if (e.key === 'Enter') {
     e.preventDefault();
     runRadiusSearch();
+  }
+});
+els.inputLocation.addEventListener('input', () => {
+  clearTimeout(locationTimer);
+  const v = els.inputLocation.value.trim();
+  if (!v) {
+    runRadiusSearch();
+    return;
+  }
+  if (/^\d{5}$/.test(v) || v.length >= 3) {
+    locationTimer = setTimeout(runRadiusSearch, 450);
   }
 });
 
@@ -930,6 +956,8 @@ els.btnReset.addEventListener('click', () => {
   els.chkOnlyLitters.checked = false;
   els.chkOnlyAdrk.checked = false;
   els.chkOnlyFavs.checked = false;
+  if (els.selectTimeframe) els.selectTimeframe.value = 'upcoming';
+  if (els.customDates) els.customDates.hidden = true;
   applyPreset('upcoming');
   map.setView([51.1657, 10.4515], 6);
 });
