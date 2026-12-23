@@ -35,7 +35,6 @@ const els = {
   countBreeders: document.getElementById('count-breeders'),
   littersList: document.getElementById('litters-list'),
   breedersList: document.getElementById('breeders-list'),
-  linkTierwelt: document.getElementById('link-tierwelt-dynamic'),
   dialog: document.getElementById('contact-dialog'),
   dialogTitle: document.getElementById('dialog-title'),
   dialogLocation: document.getElementById('dialog-location'),
@@ -649,11 +648,13 @@ function render() {
   els.countBreeders.textContent = breeders.length;
   els.favCount.textContent = state.favorites.size;
 
-  if (state.center) {
-    const r = Number(els.selectRadius.value);
-    els.linkTierwelt.href = `https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/?q=${encodeURIComponent(state.center.label)}${r > 0 ? `&r=${r}` : ''}`;
-  } else {
-    els.linkTierwelt.href = 'https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/';
+  if (els.linkTierwelt) {
+    if (state.center) {
+      const r = Number(els.selectRadius.value);
+      els.linkTierwelt.href = `https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/?q=${encodeURIComponent(state.center.label)}${r > 0 ? `&r=${r}` : ''}`;
+    } else {
+      els.linkTierwelt.href = 'https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/';
+    }
   }
 
   renderLitters(litters);
@@ -750,18 +751,22 @@ async function openContactDialog({ breeder, litter }) {
   buildInquiryText();
   els.dialog.showModal();
 
-  // Fetch live contact details from ADRK / Rottweiler.de
-  const params = new URLSearchParams();
-  if (breeder.adrkUrl) params.set('adrkUrl', breeder.adrkUrl);
-  if (breeder.rottweilerDeUrl) params.set('rwUrl', breeder.rottweilerDeUrl);
+  // Use pre-collected contacts first (works on GitHub Pages), fallback to live local API
+  let contact = breeder.contact && (breeder.contact.emails?.length || breeder.contact.phones?.length || breeder.contact.websites?.length)
+    ? breeder.contact
+    : { emails: [], phones: [], websites: [] };
 
-  let contact = { emails: [], phones: [], websites: [] };
-  if (params.toString()) {
-    try {
-      const r = await fetch(`/api/breeder-contact?${params.toString()}`);
-      if (r.ok) contact = await r.json();
-    } catch {
-      // ignore
+  if (!contact.emails.length && !contact.phones.length && !contact.websites.length) {
+    const params = new URLSearchParams();
+    if (breeder.adrkUrl) params.set('adrkUrl', breeder.adrkUrl);
+    if (breeder.rottweilerDeUrl) params.set('rwUrl', breeder.rottweilerDeUrl);
+    if (params.toString()) {
+      try {
+        const r = await fetch(`/api/breeder-contact?${params.toString()}`);
+        if (r.ok) contact = await r.json();
+      } catch {
+        // ignore on static hosting
+      }
     }
   }
 

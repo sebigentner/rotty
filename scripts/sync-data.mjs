@@ -326,16 +326,103 @@ async function geocodePlzs(entries, cachePath) {
   return cache;
 }
 
+const SKIP_CONTACT_DOMAINS = /adrk\.de|adrk-shop\.de|rottweiler\.de|dogweb\.|facebook\.com|instagram\.com|twitter\.com|x\.com|youtube\.com|tiktok\.com|google|gstatic|googletagmanager|doubleclick|schema\.org|w3\.org|ogp\.me|gmpg\.org|wordpress\.org|joomla\.org|addtoany|jquery|jsdelivr|unpkg|leaflet|openstreetmap|fontawesome|cookie|consent|datenschutz|impressum|caniva\.com|working-dog/i;
+
+async function isLiveWebsite(url) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 3000);
+  try {
+    let r = await fetch(url, { method: 'HEAD', redirect: 'follow', signal: controller.signal, headers: { 'User-Agent': UA } });
+    if (r.status === 405 || r.status === 403) {
+      r = await fetch(url, { method: 'GET', redirect: 'follow', signal: controller.signal, headers: { 'User-Agent': UA } });
+    }
+    return r.ok;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function enrichBreederContacts(breeders) {
+  console.log(`Sammle öffentliche Kontaktdaten für ${breeders.length} Züchter...`);
+  const CONCURRENCY = 10;
+  let idx = 0;
+
+  async function scanUrl(url, emailSet, phoneSet, webSet) {
+    if (!url) return;
+    try {
+      const html = await fetchText(url);
+      for (const m of html.matchAll(/href=["']mailto:([^"'?]+)/gi)) {
+        const em = m[1].trim();
+        if (em && !/info@adrk|info@rottweiler|datenschutz|webmaster/i.test(em)) emailSet.add(em);
+      }
+      for (const m of html.matchAll(/href=["']tel:([^"']+)/gi)) {
+        phoneSet.add(m[1].trim());
+      }
+      for (const m of html.matchAll(/href=["'](https?:\/\/[^"']+)["']/gi)) {
+        const u = m[1].trim();
+        if (!SKIP_CONTACT_DOMAINS.test(u) && !/\.(css|js|png|jpg|jpeg|webp|svg|ico|woff2?)(\?|$)/i.test(u)) {
+          webSet.add(u);
+        }
+      }
+      const stripped = html.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<style[\s\S]*?<\/style>/gi, '').replace(/<[^>]+>/g, ' ');
+      for (const m of stripped.matchAll(/\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b/gi)) {
+        const em = m[0];
+        if (!/info@adrk|info@rottweiler|datenschutz|webmaster|example\./i.test(em)) emailSet.add(em);
+      }
+    } catch {
+      // ignore transient errors
+    }
+  }
+
+  async function worker() {
+    while (idx < breeders.length) {
+      const b = breeders[idx++];
+      const emailSet = new Set();
+      const phoneSet = new Set();
+      const webSet = new Set();
+      await Promise.all([
+        scanUrl(b.rottweilerDeUrl, emailSet, phoneSet, webSet),
+        scanUrl(b.adrkUrl, emailSet, phoneSet, webSet)
+      ]);
+      const candidates = [...webSet].slice(0, 4);
+      const checked = await Promise.all(candidates.map(async u => ((await isLiveWebsite(u)) ? u : null)));
+      b.contact = {
+        emails: [...emailSet].slice(0, 3),
+        phones: [...phoneSet].slice(0, 3),
+        websites: checked.filter(Boolean).slice(0, 3)
+      };
+    }
+  }
+
+  await Promise.all(Array.from({ length: CONCURRENCY }, worker));
+}
+
 function linkLittersToBreeders(litters, breeders) {
   const byPlz = new Map();
+  const byNorm = new Map();
   for (const b of breeders) {
     if (!byPlz.has(b.plz)) byPlz.set(b.plz, []);
     byPlz.get(b.plz).push(b);
+    const norm = normalizeKennel(b.name);
+    if (norm.length >= 4) byNorm.set(norm, b);
   }
   for (const l of litters) {
     const candidates = byPlz.get(l.plz) || [];
     const damNorm = normalizeKennel(l.dam.name);
-    let matched = candidates.find(b => damNorm.includes(normalizeKennel(b.name)));
+    let matched = candidates.find(b => {
+      const bn = normalizeKennel(b.name);
+      return bn.length >= 4 && damNorm.includes(bn);
+    });
+    if (!matched && damNorm.length >= 4) {
+      for (const [norm, b] of byNorm.entries()) {
+        if (damNorm.endsWith(norm) || damNorm.includes(norm)) {
+          matched = b;
+          break;
+        }
+      }
+    }
     if (!matched && candidates.length === 1) matched = candidates[0];
     if (matched) {
       l.breederId = matched.id;
@@ -384,6 +471,7 @@ export async function runSync() {
     }
   }
 
+  await enrichBreederContacts(breeders);
   linkLittersToBreeders(deckData.litters, breeders);
 
   const meta = {

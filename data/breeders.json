@@ -17,7 +17,12 @@
       "rottweiler.de"
     ],
     "lat": 51.35,
-    "lng": 13.65
+    "lng": 13.65,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-01616-nixstein",
@@ -38,7 +43,16 @@
       "rottweiler.de"
     ],
     "lat": 51.3522,
-    "lng": 13.2259
+    "lng": 13.2259,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-nixstein.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-01768-luchberg",
@@ -59,7 +73,16 @@
       "rottweiler.de"
     ],
     "lat": 50.9,
-    "lng": 13.75
+    "lng": 13.75,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.vomluchberg.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-01877-grunaberg",
@@ -80,7 +103,16 @@
       "rottweiler.de"
     ],
     "lat": 51.1167,
-    "lng": 14.2333
+    "lng": 14.2333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://vomgrunaberg.com",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-01877-oberlausitzertor",
@@ -101,7 +133,16 @@
       "rottweiler.de"
     ],
     "lat": 51.1167,
-    "lng": 14.2333
+    "lng": 14.2333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-oberlausitzertor.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-01877-staubzerhoehe",
@@ -122,7 +163,16 @@
       "rottweiler.de"
     ],
     "lat": 51.1167,
-    "lng": 14.2333
+    "lng": 14.2333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-von-der-staubzer-hoehe.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-01906-ostsachsen",
@@ -143,7 +193,16 @@
       "rottweiler.de"
     ],
     "lat": 51.1833,
-    "lng": 14.1833
+    "lng": 14.1833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-04159-wahrenereck",
@@ -164,7 +223,16 @@
       "rottweiler.de"
     ],
     "lat": 51.3717,
-    "lng": 12.3321
+    "lng": 12.3321,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-wahrener-eck.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-04523-hauserabsch",
@@ -185,7 +253,16 @@
       "rottweiler.de"
     ],
     "lat": 51.1673,
-    "lng": 12.2528
+    "lng": 12.2528,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-rabsch.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-04523-schwarzendonner",
@@ -206,7 +283,16 @@
       "rottweiler.de"
     ],
     "lat": 51.1673,
-    "lng": 12.2528
+    "lng": 12.2528,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-vom-schwarzen-donner.de/",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-04617-hauszschammer",
@@ -227,7 +313,16 @@
       "rottweiler.de"
     ],
     "lat": 50.9797,
-    "lng": 12.345
+    "lng": 12.345,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-zschammer.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-04862-hausekleemann",
@@ -247,7 +342,16 @@
       "adrk.de"
     ],
     "lat": 51.5,
-    "lng": 12.8
+    "lng": 12.8,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-06237-auenwolf",
@@ -268,7 +372,16 @@
       "rottweiler.de"
     ],
     "lat": 51.3,
-    "lng": 12.0333
+    "lng": 12.0333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-06249-scherauerhof",
@@ -289,7 +402,16 @@
       "rottweiler.de"
     ],
     "lat": 51.3,
-    "lng": 11.8
+    "lng": 11.8,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.adrk-rottweilerzucht-sachsen-anhalt.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-06258-elsteraue",
@@ -310,7 +432,16 @@
       "rottweiler.de"
     ],
     "lat": 51.4,
-    "lng": 11.9833
+    "lng": 11.9833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-06268-espenstaette",
@@ -330,7 +461,16 @@
       "adrk.de"
     ],
     "lat": 51.3167,
-    "lng": 11.55
+    "lng": 11.55,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-06343-mansfelderwappen",
@@ -348,7 +488,14 @@
       "rottweiler.de"
     ],
     "lat": 51.5833,
-    "lng": 11.3667
+    "lng": 11.3667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-vom-mansfelder-wappen.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-06449-findberg",
@@ -368,7 +515,15 @@
       "adrk.de"
     ],
     "lat": 51.7333,
-    "lng": 11.4333
+    "lng": 11.4333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-06449-kleinenmuehlfeld",
@@ -386,7 +541,14 @@
       "rottweiler.de"
     ],
     "lat": 51.7333,
-    "lng": 11.4333
+    "lng": 11.4333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.xn--vom-kleinen-mhlfeld-ibc.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-06493-wachberg",
@@ -407,7 +569,15 @@
       "rottweiler.de"
     ],
     "lat": 51.6563,
-    "lng": 11.1621
+    "lng": 11.1621,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://rottweiler1.jimdofree.com/",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-06628-hausrosenberger",
@@ -427,7 +597,16 @@
       "adrk.de"
     ],
     "lat": 51.1083,
-    "lng": 11.7333
+    "lng": 11.7333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-haus-rosenberger.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-06766-mittelmark",
@@ -447,7 +626,14 @@
       "rottweiler.de"
     ],
     "lat": 51.65,
-    "lng": 12.1833
+    "lng": 12.1833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweilerzwinger-von-der-mittelmark.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-06772-wildwechsel",
@@ -465,7 +651,16 @@
     "rottweilerDeUrl": null,
     "sources": [
       "adrk.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-06809-roitzscherkobold",
@@ -485,7 +680,16 @@
       "adrk.de"
     ],
     "lat": 51.5667,
-    "lng": 12.2833
+    "lng": 12.2833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-06847-holzhaussiedlung",
@@ -506,7 +710,16 @@
       "rottweiler.de"
     ],
     "lat": 15001,
-    "lng": 51.8221
+    "lng": 51.8221,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.holzhaussiedlung.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-06886-herrenhaus",
@@ -526,7 +739,15 @@
       "adrk.de"
     ],
     "lat": 51.8744,
-    "lng": 12.606
+    "lng": 12.606,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-06925-silberdamm",
@@ -546,7 +767,15 @@
       "adrk.de"
     ],
     "lat": 51.7,
-    "lng": 13
+    "lng": 13,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-07989-steinberg",
@@ -567,7 +796,16 @@
       "rottweiler.de"
     ],
     "lat": 50.7167,
-    "lng": 12.25
+    "lng": 12.25,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweilerzwingervomsteinberg.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-08058-crossenerranch",
@@ -587,7 +825,16 @@
       "adrk.de"
     ],
     "lat": 50.7439,
-    "lng": 12.4781
+    "lng": 12.4781,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.crossener-ranch.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-08132-stniclas",
@@ -608,7 +855,16 @@
       "rottweiler.de"
     ],
     "lat": 50.7499,
-    "lng": 12.5742
+    "lng": 12.5742,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-st-niclas.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-08349-auersberg",
@@ -628,7 +884,15 @@
       "adrk.de"
     ],
     "lat": 50.4333,
-    "lng": 12.7333
+    "lng": 12.7333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-08451-paradiesgrund",
@@ -649,7 +913,16 @@
       "rottweiler.de"
     ],
     "lat": 50.809,
-    "lng": 12.3461
+    "lng": 12.3461,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-paradiesgrund.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-09526-uhrissen",
@@ -667,7 +940,14 @@
       "rottweiler.de"
     ],
     "lat": 50.7,
-    "lng": 13.35
+    "lng": 13.35,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://rottweiler-von-uhrissen.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-12355-spreeteufel",
@@ -687,7 +967,16 @@
       "adrk.de"
     ],
     "lat": 52.5167,
-    "lng": 13.4
+    "lng": 13.4,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-12355-hauptstadtgarde",
@@ -707,7 +996,15 @@
       "adrk.de"
     ],
     "lat": 52.5167,
-    "lng": 13.4
+    "lng": 13.4,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-12487-sternengucker",
@@ -728,7 +1025,16 @@
       "rottweiler.de"
     ],
     "lat": 52.5167,
-    "lng": 13.4
+    "lng": 13.4,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-sternengucker.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-12623-hausehegel",
@@ -749,7 +1055,16 @@
       "rottweiler.de"
     ],
     "lat": 52.5167,
-    "lng": 13.4
+    "lng": 13.4,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vomhausehegel.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-13059-schwarzenmilan",
@@ -770,7 +1085,16 @@
       "rottweiler.de"
     ],
     "lat": 52.5695,
-    "lng": 13.5171
+    "lng": 13.5171,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vomschwarzenmilan.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-14542-bismarckhoehe",
@@ -779,7 +1103,7 @@
     "ort": "Werder / Havel",
     "country": "DE",
     "region": "Potsdam-Mittelmark, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -791,7 +1115,16 @@
       "rottweiler.de"
     ],
     "lat": 52.3271,
-    "lng": 12.6625
+    "lng": 12.6625,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-bismarckhoehe.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-14778-kleinenraeuberto",
@@ -800,7 +1133,7 @@
     "ort": "Beetzseeheide OT Ketzür",
     "country": "DE",
     "region": "Potsdam-Mittelmark, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -812,7 +1145,16 @@
       "rottweiler.de"
     ],
     "lat": 52.3271,
-    "lng": 12.6625
+    "lng": 12.6625,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-von-der-kleinen-raeubertochter.com",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-14822-friedrichshof",
@@ -821,7 +1163,7 @@
     "ort": "Borkheide",
     "country": "DE",
     "region": "Potsdam-Mittelmark, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -833,7 +1175,16 @@
       "rottweiler.de"
     ],
     "lat": 52.1975,
-    "lng": 12.7851
+    "lng": 12.7851,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-friedrichshof.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-14943-mohrhof",
@@ -842,7 +1193,7 @@
     "ort": "Luckenw./Kolzenburg",
     "country": "DE",
     "region": "Teltow-Fläming, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -854,7 +1205,15 @@
       "rottweiler.de"
     ],
     "lat": 52.15,
-    "lng": 12.9667
+    "lng": 12.9667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-15306-kuestrinervorlan",
@@ -863,7 +1222,7 @@
     "ort": "Seelow",
     "country": "DE",
     "region": "Märkisch-Oderland, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": false,
     "badges": [
       "VDH"
@@ -874,7 +1233,14 @@
       "rottweiler.de"
     ],
     "lat": 52.4677,
-    "lng": 14.3455
+    "lng": 14.3455,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweilervomküstrinervorland.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-15741-safiedler",
@@ -883,7 +1249,7 @@
     "ort": "Bestensee",
     "country": "DE",
     "region": "Dahme-Spreewald, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": false,
     "badges": [],
     "adrkUrl": null,
@@ -892,7 +1258,12 @@
       "rottweiler.de"
     ],
     "lat": 52.25,
-    "lng": 13.65
+    "lng": 13.65,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-15749-maulbeergraben",
@@ -901,7 +1272,7 @@
     "ort": "Brusendorf",
     "country": "DE",
     "region": "Dahme-Spreewald, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -913,7 +1284,16 @@
       "rottweiler.de"
     ],
     "lat": 52.2833,
-    "lng": 13.55
+    "lng": 13.55,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.maulbeergraben.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-15806-luchweg",
@@ -922,7 +1302,7 @@
     "ort": "Zossen",
     "country": "DE",
     "region": "Teltow-Fläming, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -934,7 +1314,16 @@
       "rottweiler.de"
     ],
     "lat": 52.1667,
-    "lng": 13.4167
+    "lng": 13.4167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-luchweg.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-15827-havelhexe",
@@ -954,7 +1343,15 @@
       "adrk.de"
     ],
     "lat": 52.3333,
-    "lng": 13.4
+    "lng": 13.4,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-15831-blumental",
@@ -974,7 +1371,16 @@
       "adrk.de"
     ],
     "lat": 52.3667,
-    "lng": 13.4667
+    "lng": 13.4667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-15859-storkowerburg",
@@ -983,7 +1389,7 @@
     "ort": "Storkow",
     "country": "DE",
     "region": "Oder-Spree, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -995,7 +1401,16 @@
       "rottweiler.de"
     ],
     "lat": 52.15,
-    "lng": 13.9167
+    "lng": 13.9167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://rottweiler-storkow.webnode.page/",
+        "https://rottweiler-storkow.webnode.com",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-15913-spreewaldheide",
@@ -1013,7 +1428,14 @@
       "rottweiler.de"
     ],
     "lat": 51.9833,
-    "lng": 14.2
+    "lng": 14.2,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.drvev.de/zucht/zuechter/von-der-spreewaldheide"
+      ]
+    }
   },
   {
     "id": "br-DE-16230-barnimerland",
@@ -1022,7 +1444,7 @@
     "ort": "Breydin / OT Trampe",
     "country": "DE",
     "region": "Barnim, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1034,7 +1456,16 @@
       "rottweiler.de"
     ],
     "lat": 52.7274,
-    "lng": 13.723
+    "lng": 13.723,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-barnimer-land.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-16259-goldquelle",
@@ -1043,7 +1474,7 @@
     "ort": "Schiffmühle",
     "country": "DE",
     "region": "Märkisch-Oderland, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1055,7 +1486,16 @@
       "rottweiler.de"
     ],
     "lat": 52.7826,
-    "lng": 13.9351
+    "lng": 13.9351,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-gobien.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-CH-1627-fahrni",
@@ -1073,7 +1513,12 @@
       "rottweiler.de"
     ],
     "lat": 46.6175,
-    "lng": 6.982
+    "lng": 6.982,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-16321-bernaurehberge",
@@ -1082,7 +1527,7 @@
     "ort": "Bernau",
     "country": "DE",
     "region": "Barnim, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1094,7 +1539,16 @@
       "rottweiler.de"
     ],
     "lat": 52.6007,
-    "lng": 13.5162
+    "lng": 13.5162,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.von-bernau-rehberge.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-16348-bogenheide",
@@ -1103,7 +1557,7 @@
     "ort": "Wandlitz",
     "country": "DE",
     "region": "Barnim, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1115,7 +1569,16 @@
       "rottweiler.de"
     ],
     "lat": 52.85,
-    "lng": 13.6
+    "lng": 13.6,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.bogenheide.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-16727-grauenritter",
@@ -1124,7 +1587,7 @@
     "ort": "Oberkrämer",
     "country": "DE",
     "region": "Oberhavel, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1136,7 +1599,16 @@
       "rottweiler.de"
     ],
     "lat": 52.5833,
-    "lng": 13.3167
+    "lng": 13.3167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.vom-grauen-ritter.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-16833-ebereschengarten",
@@ -1145,7 +1617,7 @@
     "ort": "Fehrbellin",
     "country": "DE",
     "region": "Ostprignitz-Ruppin, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1157,7 +1629,16 @@
       "rottweiler.de"
     ],
     "lat": 52.85,
-    "lng": 12.7667
+    "lng": 12.7667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://ebereschengarten.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-17153-lupinenranch",
@@ -1177,7 +1658,15 @@
       "adrk.de"
     ],
     "lat": 53.7,
-    "lng": 12.9
+    "lng": 12.9,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-17159-sirius",
@@ -1198,7 +1687,16 @@
       "rottweiler.de"
     ],
     "lat": 53.8667,
-    "lng": 12.8167
+    "lng": 12.8167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-sirius.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-17358-haushildebrandt",
@@ -1219,7 +1717,16 @@
       "rottweiler.de"
     ],
     "lat": 53.6667,
-    "lng": 14.0333
+    "lng": 14.0333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.zwingervomhaushildebrandt.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-17379-rothemuehlerfors",
@@ -1240,7 +1747,16 @@
       "rottweiler.de"
     ],
     "lat": 53.7333,
-    "lng": 13.8333
+    "lng": 13.8333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.beyer-rottweiler-fotografie.de/",
+        "http://www.beyer-rottweiler-fotografie.de/",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-19089-amtsbach",
@@ -1260,7 +1776,16 @@
       "adrk.de"
     ],
     "lat": 53.5833,
-    "lng": 11.65
+    "lng": 11.65,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-amtsbach.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-19089-leuchtturm",
@@ -1280,7 +1805,12 @@
       "rottweiler.de"
     ],
     "lat": 53.5833,
-    "lng": 11.65
+    "lng": 11.65,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-CH-2127-ftb",
@@ -1298,7 +1828,12 @@
       "rottweiler.de"
     ],
     "lat": 46.9245,
-    "lng": 6.5405
+    "lng": 6.5405,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-21614-stoertebeker",
@@ -1318,7 +1853,16 @@
       "adrk.de"
     ],
     "lat": 53.466,
-    "lng": 9.6912
+    "lng": 9.6912,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.xn--strtebeker-rottweiler-iec.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-21762-elbfeuer",
@@ -1339,7 +1883,16 @@
       "rottweiler.de"
     ],
     "lat": 53.806,
-    "lng": 8.9162
+    "lng": 8.9162,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://vom-elbfeuer.de/",
+        "http://www.vom-elbfeuer.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-23824-segebergerforst",
@@ -1360,7 +1913,15 @@
       "rottweiler.de"
     ],
     "lat": 54.05,
-    "lng": 10.3167
+    "lng": 10.3167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-24223-schwentinetal",
@@ -1378,7 +1939,14 @@
       "rottweiler.de"
     ],
     "lat": 54.286,
-    "lng": 10.2212
+    "lng": 10.2212,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rotti-vom-schwentinetal.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-24589-nessaja",
@@ -1396,7 +1964,14 @@
       "rottweiler.de"
     ],
     "lat": 54.2,
-    "lng": 9.85
+    "lng": 9.85,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.hardy-meyer.de"
+      ]
+    }
   },
   {
     "id": "br-DE-25451-tanneneck",
@@ -1417,7 +1992,16 @@
       "rottweiler.de"
     ],
     "lat": 53.7293,
-    "lng": 9.9128
+    "lng": 9.9128,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-tanneneck.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-25782-zwischendenmeere",
@@ -1435,7 +2019,14 @@
       "rottweiler.de"
     ],
     "lat": 54.2167,
-    "lng": 9.35
+    "lng": 9.35,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweilerzwischendenmeeren.de"
+      ]
+    }
   },
   {
     "id": "br-DE-26129-hauseanin",
@@ -1456,7 +2047,16 @@
       "rottweiler.de"
     ],
     "lat": 3403,
-    "lng": 53.1547
+    "lng": 53.1547,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-hause-anin.net",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-26133-norderdiek",
@@ -1476,7 +2076,15 @@
       "adrk.de"
     ],
     "lat": 3403,
-    "lng": 53.1156
+    "lng": 53.1156,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-26209-schattenspiel",
@@ -1497,7 +2105,16 @@
       "rottweiler.de"
     ],
     "lat": 53.0167,
-    "lng": 8.35
+    "lng": 8.35,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://rottweiler-vom-schattenspiel.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-26340-fuhrenblick",
@@ -1517,7 +2134,15 @@
       "adrk.de"
     ],
     "lat": 53.4022,
-    "lng": 7.9645
+    "lng": 7.9645,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-26409-moenserhof",
@@ -1538,7 +2163,16 @@
       "rottweiler.de"
     ],
     "lat": 53.597,
-    "lng": 7.7438
+    "lng": 7.7438,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-26670-lengenerland",
@@ -1558,7 +2192,15 @@
       "adrk.de"
     ],
     "lat": 53.3056,
-    "lng": 7.7512
+    "lng": 7.7512,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-26810-steenfelderklost",
@@ -1579,7 +2221,16 @@
       "rottweiler.de"
     ],
     "lat": 53.15,
-    "lng": 7.4667
+    "lng": 7.4667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-steenfelder-kloster.de/",
+        "http://www.vom-steenfelder-kloster.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-26831-rheiderland",
@@ -1599,7 +2250,16 @@
       "adrk.de"
     ],
     "lat": 53.15,
-    "lng": 7.2667
+    "lng": 7.2667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.vomrheiderland.com",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-26871-fehnkolonie",
@@ -1619,7 +2279,15 @@
       "adrk.de"
     ],
     "lat": 53.0769,
-    "lng": 7.3997
+    "lng": 7.3997,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-27367-schailohranch",
@@ -1640,7 +2308,16 @@
       "rottweiler.de"
     ],
     "lat": 53.1333,
-    "lng": 9.2167
+    "lng": 9.2167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://rottweiler-von-der-schailoh-ranch.de/",
+        "http://www.rottweiler-von-der-schailoh-ranch.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-27404-fleischer",
@@ -1660,7 +2337,16 @@
       "adrk.de"
     ],
     "lat": 53.35,
-    "lng": 9.2333
+    "lng": 9.2333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-27412-belzebub",
@@ -1681,7 +2367,16 @@
       "rottweiler.de"
     ],
     "lat": 53.1833,
-    "lng": 9.15
+    "lng": 9.15,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-belzebub.de",
+        "http://rottweiler-vom-belzebub.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-27628-blauenstahl",
@@ -1701,7 +2396,16 @@
       "adrk.de"
     ],
     "lat": 53.3667,
-    "lng": 8.5333
+    "lng": 8.5333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vomblauenstahl.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-27777-leuchtturm",
@@ -1721,7 +2425,16 @@
       "adrk.de"
     ],
     "lat": 53.0635,
-    "lng": 8.5557
+    "lng": 8.5557,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweilervomleuchtturm.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-27801-hauseanin",
@@ -1741,7 +2454,16 @@
       "adrk.de"
     ],
     "lat": 52.9333,
-    "lng": 8.3833
+    "lng": 8.3833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-hause-anin.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-31556-dengolanhoehen",
@@ -1761,7 +2483,16 @@
       "adrk.de"
     ],
     "lat": 52.4193,
-    "lng": 9.2732
+    "lng": 9.2732,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.adrk-golan-hoehen.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-31556-woelpinghausen",
@@ -1782,7 +2513,16 @@
       "rottweiler.de"
     ],
     "lat": 52.4193,
-    "lng": 9.2732
+    "lng": 9.2732,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-woempner.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-31675-dengolanhoehen",
@@ -1803,7 +2543,16 @@
       "rottweiler.de"
     ],
     "lat": 52.2644,
-    "lng": 9.0626
+    "lng": 9.0626,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-oestermann-hugo.eu",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-31848-deisterhorst",
@@ -1824,7 +2573,15 @@
       "rottweiler.de"
     ],
     "lat": 52.1976,
-    "lng": 9.45
+    "lng": 9.45,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-32457-kaiserdenkmal",
@@ -1845,7 +2602,16 @@
       "rottweiler.de"
     ],
     "lat": 52.2489,
-    "lng": 8.9276
+    "lng": 8.9276,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-kaiserdenkmal.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-35094-denwichtelhaeuse",
@@ -1866,7 +2632,16 @@
       "rottweiler.de"
     ],
     "lat": 50.8619,
-    "lng": 8.6976
+    "lng": 8.6976,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.xn--wichtelhuser-ncb.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-35789-weiltal",
@@ -1886,7 +2661,16 @@
       "adrk.de"
     ],
     "lat": 50.4128,
-    "lng": 8.3917
+    "lng": 8.3917,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweilervomweiltal.com",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-37115-denkrawallbruede",
@@ -1907,7 +2691,16 @@
       "rottweiler.de"
     ],
     "lat": 51.5158,
-    "lng": 10.2385
+    "lng": 10.2385,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://rottweiler-krawallbrueder.de/",
+        "https://rottweiler-zucht.eu",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-37445-eylauerhof",
@@ -1927,7 +2720,15 @@
       "adrk.de"
     ],
     "lat": 51.5833,
-    "lng": 10.6167
+    "lng": 10.6167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-38170-heidebaeren",
@@ -1948,7 +2749,16 @@
       "rottweiler.de"
     ],
     "lat": 52.1333,
-    "lng": 10.7833
+    "lng": 10.7833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-grube.de/",
+        "http://www.rottweiler-grube.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-38550-lesharo",
@@ -1969,7 +2779,16 @@
       "rottweiler.de"
     ],
     "lat": 52.4336,
-    "lng": 10.5865
+    "lng": 10.5865,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweilerzwinger-von-lesharo.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-38723-boesewicht",
@@ -1990,7 +2809,16 @@
       "rottweiler.de"
     ],
     "lat": 51.9073,
-    "lng": 10.1661
+    "lng": 10.1661,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-vom-boesewicht.de/",
+        "http://rottweiler-vom-boesewicht.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-38820-kleinenloewen",
@@ -2011,7 +2839,16 @@
       "rottweiler.de"
     ],
     "lat": 51.8883,
-    "lng": 11.0572
+    "lng": 11.0572,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.kleinen-loewen.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-38871-denharzereulen",
@@ -2032,7 +2869,14 @@
       "rottweiler.de"
     ],
     "lat": 51.8667,
-    "lng": 10.6833
+    "lng": 10.6833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.metrotvnews.com/"
+      ]
+    }
   },
   {
     "id": "br-DE-38899-harzerland",
@@ -2053,7 +2897,16 @@
       "rottweiler.de"
     ],
     "lat": 51.6833,
-    "lng": 10.7833
+    "lng": 10.7833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.vom-harzer-land.de/",
+        "http://www.vom-harzer-land.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-39110-denkleinenhelden",
@@ -2071,7 +2924,14 @@
       "rottweiler.de"
     ],
     "lat": 15003,
-    "lng": 52.1263
+    "lng": 52.1263,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.magdeburg-kreuzgrund.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-39143-goldenenstern",
@@ -2089,7 +2949,15 @@
     "rottweilerDeUrl": null,
     "sources": [
       "adrk.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-39164-belgiantigers",
@@ -2110,7 +2978,16 @@
       "rottweiler.de"
     ],
     "lat": 52.058,
-    "lng": 11.4254
+    "lng": 11.4254,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.belgian-tigers.de/",
+        "https://www.belgian-tigers.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-39340-teufelskueche",
@@ -2130,7 +3007,18 @@
       "adrk.de"
     ],
     "lat": 52.3006,
-    "lng": 11.4303
+    "lng": 11.4303,
+    "contact": {
+      "emails": [
+        "support@md-softwaredesign.de"
+      ],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-39443-spitzbubenberg",
@@ -2148,7 +3036,14 @@
       "rottweiler.de"
     ],
     "lat": 51.8583,
-    "lng": 11.6833
+    "lng": 11.6833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.spitzbubenberg.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-40670-hausewenk",
@@ -2168,7 +3063,16 @@
       "adrk.de"
     ],
     "lat": 51.2734,
-    "lng": 6.6484
+    "lng": 6.6484,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-40764-altenzollhaus",
@@ -2188,7 +3092,16 @@
       "adrk.de"
     ],
     "lat": 51.1102,
-    "lng": 6.9604
+    "lng": 6.9604,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-41468-rheinfaehre",
@@ -2209,7 +3122,16 @@
       "rottweiler.de"
     ],
     "lat": 51.1646,
-    "lng": 6.7519
+    "lng": 6.7519,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-rheinfaehre.de/",
+        "http://www.rottweiler-rheinfaehre.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-41836-junkerberg",
@@ -2229,7 +3151,16 @@
       "adrk.de"
     ],
     "lat": 51.049,
-    "lng": 6.226
+    "lng": 6.226,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-junkerberg.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-41844-zauberwald",
@@ -2250,7 +3181,16 @@
       "rottweiler.de"
     ],
     "lat": 51.15,
-    "lng": 6.2667
+    "lng": 6.2667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-zauberwald.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-42551-rottberg",
@@ -2270,7 +3210,16 @@
       "adrk.de"
     ],
     "lat": 51.3434,
-    "lng": 7.0594
+    "lng": 7.0594,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-rottberg.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-42579-isenbuegelerkopf",
@@ -2291,7 +3240,16 @@
       "rottweiler.de"
     ],
     "lat": 51.3167,
-    "lng": 6.9667
+    "lng": 6.9667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://rottweiler-vom-isenbuegeler-kopf.de/",
+        "http://www.rottweiler-vom-isenbuegeler-kopf.de/",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-42657-aachenertor",
@@ -2312,7 +3270,16 @@
       "rottweiler.de"
     ],
     "lat": 5122,
-    "lng": 51.1532
+    "lng": 51.1532,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.aachener-tor.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-CH-4433-wildensteinersch",
@@ -2333,7 +3300,14 @@
       "rottweiler.de"
     ],
     "lat": 47.4495,
-    "lng": 7.7675
+    "lng": 7.7675,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-zucht.ch/"
+      ]
+    }
   },
   {
     "id": "br-DE-44357-emsinghof",
@@ -2354,7 +3328,16 @@
       "rottweiler.de"
     ],
     "lat": 5913,
-    "lng": 51.5161
+    "lng": 51.5161,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-vom-emsinghof.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-44388-everstal",
@@ -2375,7 +3358,16 @@
       "rottweiler.de"
     ],
     "lat": 5913,
-    "lng": 51.501
+    "lng": 51.501,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.everstal.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-CH-4463-stjakobanbirs",
@@ -2395,7 +3387,14 @@
       "rottweiler.de"
     ],
     "lat": 47.5062,
-    "lng": 7.8681
+    "lng": 7.8681,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-sporthunde.ch/"
+      ]
+    }
   },
   {
     "id": "br-CH-4467-isoheimet",
@@ -2416,7 +3415,14 @@
       "rottweiler.de"
     ],
     "lat": 47.4681,
-    "lng": 7.9163
+    "lng": 7.9163,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.isoheimet.ch/"
+      ]
+    }
   },
   {
     "id": "br-DE-44797-ruhrpott",
@@ -2434,7 +3440,12 @@
       "rottweiler.de"
     ],
     "lat": 5911,
-    "lng": 51.4285
+    "lng": 51.4285,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-44892-galgenfeld",
@@ -2455,7 +3466,16 @@
       "rottweiler.de"
     ],
     "lat": 5911,
-    "lng": 51.4745
+    "lng": 51.4745,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-galgenfeld.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-45711-muensterlandtor",
@@ -2476,7 +3496,16 @@
       "rottweiler.de"
     ],
     "lat": 51.6436,
-    "lng": 7.3338
+    "lng": 7.3338,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-wasdennsonst.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-46240-hausfeiler",
@@ -2496,7 +3525,16 @@
       "adrk.de"
     ],
     "lat": 5512,
-    "lng": 51.5167
+    "lng": 51.5167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-CH-4626-erzengellupus",
@@ -2516,7 +3554,12 @@
       "rottweiler.de"
     ],
     "lat": 47.2881,
-    "lng": 7.7782
+    "lng": 7.7782,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-46348-erlerteufelsstei",
@@ -2537,7 +3580,16 @@
       "rottweiler.de"
     ],
     "lat": 51.7667,
-    "lng": 6.85
+    "lng": 6.85,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-teufelsstein.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-46569-oberhausenernord",
@@ -2557,7 +3609,14 @@
       "rottweiler.de"
     ],
     "lat": 51.65,
-    "lng": 6.7833
+    "lng": 6.7833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://vomoberhausenernorden.jimdofree.com"
+      ]
+    }
   },
   {
     "id": "br-DE-47269-heltorferforst",
@@ -2578,7 +3637,14 @@
       "rottweiler.de"
     ],
     "lat": 5112,
-    "lng": 51.36
+    "lng": 51.36,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-heltorfer-forst.de"
+      ]
+    }
   },
   {
     "id": "br-DE-47443-cassanova",
@@ -2599,7 +3665,16 @@
       "rottweiler.de"
     ],
     "lat": 51.4542,
-    "lng": 6.6679
+    "lng": 6.6679,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-cassanova.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-47443-wratzaberg",
@@ -2619,7 +3694,16 @@
       "adrk.de"
     ],
     "lat": 51.4542,
-    "lng": 6.6679
+    "lng": 6.6679,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-47447-hausekamp",
@@ -2639,7 +3723,17 @@
       "adrk.de"
     ],
     "lat": 51.45,
-    "lng": 6.65
+    "lng": 6.65,
+    "contact": {
+      "emails": [
+        "kamp-meerbusch@t-online.de"
+      ],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-47447-holzmichl",
@@ -2659,7 +3753,16 @@
       "adrk.de"
     ],
     "lat": 51.45,
-    "lng": 6.65
+    "lng": 6.65,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-holzmichl.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-47506-heltorferforst",
@@ -2679,7 +3782,16 @@
       "adrk.de"
     ],
     "lat": 51.45,
-    "lng": 6.55
+    "lng": 6.55,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-heltorfer-forst.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-47608-eisernenkreuz",
@@ -2699,7 +3811,15 @@
       "adrk.de"
     ],
     "lat": 51.5203,
-    "lng": 6.34
+    "lng": 6.34,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-47803-willicherwappen",
@@ -2720,7 +3840,16 @@
       "rottweiler.de"
     ],
     "lat": 5114,
-    "lng": 51.3516
+    "lng": 51.3516,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweilerzwinger-vom-willicher-wappen.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-47929-hagelkreuz",
@@ -2740,7 +3869,16 @@
       "adrk.de"
     ],
     "lat": 51.3451,
-    "lng": 6.35
+    "lng": 6.35,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-franzen.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-48153-zumreichsgrafenv",
@@ -2761,7 +3899,16 @@
       "rottweiler.de"
     ],
     "lat": 5515,
-    "lng": 51.9268
+    "lng": 51.9268,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-zum-reichsgrafen.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-48527-grafschaft",
@@ -2782,7 +3929,16 @@
       "rottweiler.de"
     ],
     "lat": 52.4491,
-    "lng": 7.0518
+    "lng": 7.0518,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-48653-gorchfock",
@@ -2802,7 +3958,16 @@
       "adrk.de"
     ],
     "lat": 51.9312,
-    "lng": 7.1714
+    "lng": 7.1714,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.doc-vom-oberhausener-norden.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-48703-toepferstadt",
@@ -2822,7 +3987,15 @@
       "adrk.de"
     ],
     "lat": 51.9814,
-    "lng": 6.9346
+    "lng": 6.9346,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-49163-bohmterheide",
@@ -2843,7 +4016,16 @@
       "rottweiler.de"
     ],
     "lat": 52.3585,
-    "lng": 8.3046
+    "lng": 8.3046,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-aus-der-bohmter-heide.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-49163-lakotacamp",
@@ -2863,7 +4045,15 @@
       "adrk.de"
     ],
     "lat": 52.3585,
-    "lng": 8.3046
+    "lng": 8.3046,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-49324-mellerberg",
@@ -2884,7 +4074,16 @@
       "rottweiler.de"
     ],
     "lat": 52.1977,
-    "lng": 8.3389
+    "lng": 8.3389,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-meller-berg.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-49393-braegelermoor",
@@ -2905,7 +4104,16 @@
       "rottweiler.de"
     ],
     "lat": 52.6589,
-    "lng": 8.225
+    "lng": 8.225,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-wiemkes.de/",
+        "http://www.rottweiler-wiemkes.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-49401-capgutenhoffnung",
@@ -2926,7 +4134,16 @@
       "rottweiler.de"
     ],
     "lat": 52.5167,
-    "lng": 8.2
+    "lng": 8.2,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-floering.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-49593-goldhuegel",
@@ -2947,7 +4164,12 @@
       "rottweiler.de"
     ],
     "lat": 52.5518,
-    "lng": 7.9453
+    "lng": 7.9453,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-49681-spellermoor",
@@ -2965,7 +4187,14 @@
       "rottweiler.de"
     ],
     "lat": 52.95,
-    "lng": 8.0167
+    "lng": 8.0167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.irv-loehne.de/default.asp?a=zueta&#038;adr=1"
+      ]
+    }
   },
   {
     "id": "br-DE-49811-burgtor",
@@ -2986,7 +4215,16 @@
       "rottweiler.de"
     ],
     "lat": 52.5167,
-    "lng": 7.3167
+    "lng": 7.3167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-burgtor.de/",
+        "http://www.vom-burgtor.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-49824-oberhausenernord",
@@ -3006,7 +4244,16 @@
       "adrk.de"
     ],
     "lat": 52.5833,
-    "lng": 6.9333
+    "lng": 6.9333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://vomoberhausenernorden.jimdofree.com",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-50129-altentroll",
@@ -3027,7 +4274,14 @@
       "rottweiler.de"
     ],
     "lat": 50.9741,
-    "lng": 6.6794
+    "lng": 6.6794,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://vom-alten-Troll.de"
+      ]
+    }
   },
   {
     "id": "br-DE-50171-kommandeursburg",
@@ -3047,7 +4301,14 @@
       "rottweiler.de"
     ],
     "lat": 50.8791,
-    "lng": 6.6939
+    "lng": 6.6939,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-kommandeursburg.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-50259-briemengarten",
@@ -3068,7 +4329,16 @@
       "rottweiler.de"
     ],
     "lat": 50.9734,
-    "lng": 6.7984
+    "lng": 6.7984,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://briemengarten.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-50767-altentroll",
@@ -3088,7 +4358,16 @@
       "adrk.de"
     ],
     "lat": 5315,
-    "lng": 51.0049
+    "lng": 51.0049,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-alten-troll.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-52074-aachenerschneebe",
@@ -3108,7 +4387,16 @@
       "adrk.de"
     ],
     "lat": 50.7479,
-    "lng": 6.0486
+    "lng": 6.0486,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-aachen.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-52156-shambala",
@@ -3128,7 +4416,16 @@
       "adrk.de"
     ],
     "lat": 50.5608,
-    "lng": 6.2569
+    "lng": 6.2569,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-kuelzer.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-52249-shambala",
@@ -3148,7 +4445,14 @@
       "rottweiler.de"
     ],
     "lat": 50.8237,
-    "lng": 6.2675
+    "lng": 6.2675,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-kuelzer.de/"
+      ]
+    }
   },
   {
     "id": "br-CH-5234-holzbruenneli",
@@ -3168,7 +4472,12 @@
       "rottweiler.de"
     ],
     "lat": 47.5294,
-    "lng": 8.1974
+    "lng": 8.1974,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-52382-baerenschlucht",
@@ -3188,7 +4497,15 @@
       "adrk.de"
     ],
     "lat": 50.866,
-    "lng": 6.4346
+    "lng": 6.4346,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-52457-charco",
@@ -3208,7 +4525,16 @@
       "adrk.de"
     ],
     "lat": 50.8924,
-    "lng": 6.2746
+    "lng": 6.2746,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-charco.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-53547-bluetenstadt",
@@ -3229,7 +4555,15 @@
       "rottweiler.de"
     ],
     "lat": 50.55,
-    "lng": 7.3
+    "lng": 7.3,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-53859-hauseschrader",
@@ -3249,7 +4583,15 @@
       "adrk.de"
     ],
     "lat": 50.8001,
-    "lng": 7.049
+    "lng": 7.049,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-53881-teufelsader",
@@ -3267,7 +4609,12 @@
       "rottweiler.de"
     ],
     "lat": 50.6272,
-    "lng": 6.8478
+    "lng": 6.8478,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-53945-fuchsfarm",
@@ -3288,7 +4635,16 @@
       "rottweiler.de"
     ],
     "lat": 50.4333,
-    "lng": 6.65
+    "lng": 6.65,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.fuchsfarm.eu",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-54597-schmugglerwald",
@@ -3308,7 +4664,16 @@
       "adrk.de"
     ],
     "lat": 50.1333,
-    "lng": 6.3167
+    "lng": 6.3167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-schmugglerwald.be",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-54640-desgladiateursde",
@@ -3324,7 +4689,14 @@
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/25748-des-gladiateurs-de-l-est/",
     "sources": [
       "rottweiler.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://desgladiateursdelest.chiens-de-france.com/bouledogue-francais"
+      ]
+    }
   },
   {
     "id": "br-DE-54640-felsenkraft",
@@ -3340,7 +4712,14 @@
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/116236-felsen-der-kraft/",
     "sources": [
       "rottweiler.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://felsenderkraft.chiens-de-france.com/rottweiler"
+      ]
+    }
   },
   {
     "id": "br-DE-54662-hauseenzian",
@@ -3360,7 +4739,15 @@
       "adrk.de"
     ],
     "lat": 49.95,
-    "lng": 6.6333
+    "lng": 6.6333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-55411-mittelrheintal",
@@ -3381,7 +4768,14 @@
       "rottweiler.de"
     ],
     "lat": 49.9596,
-    "lng": 7.9194
+    "lng": 7.9194,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-CH-5636-schwingerhuus",
@@ -3401,7 +4795,14 @@
       "rottweiler.de"
     ],
     "lat": 47.2466,
-    "lng": 8.3646
+    "lng": 8.3646,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-vom-schwingerhuus.ch/"
+      ]
+    }
   },
   {
     "id": "br-DE-56564-altheddesdorf",
@@ -3422,7 +4823,16 @@
       "rottweiler.de"
     ],
     "lat": 50.4326,
-    "lng": 7.463
+    "lng": 7.463,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-von-alt-heddesdorf.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-56567-karbach",
@@ -3442,7 +4852,15 @@
       "adrk.de"
     ],
     "lat": 50.4565,
-    "lng": 7.4693
+    "lng": 7.4693,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-56575-emserhuette",
@@ -3462,7 +4880,15 @@
       "adrk.de"
     ],
     "lat": 50.4088,
-    "lng": 7.4751
+    "lng": 7.4751,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-56599-meesenburg",
@@ -3482,7 +4908,16 @@
       "adrk.de"
     ],
     "lat": 50.45,
-    "lng": 7.3833
+    "lng": 7.3833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-von-der-meesenburg.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-56637-burgwernerseck",
@@ -3503,7 +4938,16 @@
       "rottweiler.de"
     ],
     "lat": 50.4,
-    "lng": 7.4
+    "lng": 7.4,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-von-der-burg-wernerseck.de/",
+        "https://www.rottweiler-von-der-burg-wernerseck.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-57339-siegquelle",
@@ -3523,7 +4967,15 @@
       "adrk.de"
     ],
     "lat": 50.9833,
-    "lng": 8.2667
+    "lng": 8.2667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-57420-descompagnonsduk",
@@ -3539,7 +4991,14 @@
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/116239-des-compagnons-d-ukraine/",
     "sources": [
       "rottweiler.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://compagnonsdukraine.chiens-de-france.com/rottweiler"
+      ]
+    }
   },
   {
     "id": "br-DE-57525-desducsdelafonta",
@@ -3555,7 +5014,14 @@
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/100806-des-ducs-de-la-fontaine/",
     "sources": [
       "rottweiler.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://des-ducs-de-la-fontaine.chiens-de-france.com/berger-allemand"
+      ]
+    }
   },
   {
     "id": "br-DE-57590-lessaphirsdelarj",
@@ -3571,7 +5037,14 @@
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/170526-les-saphirs-de-larjekda/",
     "sources": [
       "rottweiler.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://lessaphirsdelarjekda.chiens-de-france.com/rottweiler"
+      ]
+    }
   },
   {
     "id": "br-DE-57620-delaconstellatio",
@@ -3587,7 +5060,14 @@
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/116240-de-la-constellation-de-sirius/",
     "sources": [
       "rottweiler.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://delaconstellationdesirius.chiens-de-france.com/rottweiler"
+      ]
+    }
   },
   {
     "id": "br-DE-57635-heeresgruppe",
@@ -3608,7 +5088,16 @@
       "rottweiler.de"
     ],
     "lat": 50.7167,
-    "lng": 7.55
+    "lng": 7.55,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-von-der-heeresgruppe.de/",
+        "http://rottweiler-von-der-heeresgruppe.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-57655-desgardiensdulag",
@@ -3624,7 +5113,14 @@
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/176770-des-gardiens-du-lagoon/",
     "sources": [
       "rottweiler.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://gardiens-lagoon.chiens-de-france.com/staffordshire-bull-terrier.html"
+      ]
+    }
   },
   {
     "id": "br-DE-57670-hellimerhof",
@@ -3640,7 +5136,14 @@
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/30993-vom-hellimer-hof/",
     "sources": [
       "rottweiler.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://hellimer-hof.chiens-de-france.com/rottweiler"
+      ]
+    }
   },
   {
     "id": "br-DE-57690-prigord",
@@ -3656,7 +5159,14 @@
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/100086-von-perigord/",
     "sources": [
       "rottweiler.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://engelvonperigord.chiens-de-france.com/rottweiler"
+      ]
+    }
   },
   {
     "id": "br-DE-57880-duvalhalladesang",
@@ -3672,7 +5182,14 @@
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/100085-du-valhalla-des-anges-noirs/",
     "sources": [
       "rottweiler.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://duvalhalladesangesnoirs.chiens-de-france.com/rottweiler"
+      ]
+    }
   },
   {
     "id": "br-DE-57950-dessaphirsducopp",
@@ -3688,7 +5205,14 @@
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/110685-des-saphirs-du-copper-canyon/",
     "sources": [
       "rottweiler.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://dessaphirsducoppercanyon.chiens-de-france.com/rottweiler"
+      ]
+    }
   },
   {
     "id": "br-DE-58285-hardebuscherhof",
@@ -3709,7 +5233,16 @@
       "rottweiler.de"
     ],
     "lat": 51.3264,
-    "lng": 7.3559
+    "lng": 7.3559,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://rottweiler-hardebusch.de/",
+        "http://www.rottweiler-hardebusch.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-58644-lenneufer",
@@ -3730,7 +5263,15 @@
       "rottweiler.de"
     ],
     "lat": 51.3246,
-    "lng": 7.6968
+    "lng": 7.6968,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-59394-arenbergerland",
@@ -3751,7 +5292,16 @@
       "rottweiler.de"
     ],
     "lat": 51.7333,
-    "lng": 7.5333
+    "lng": 7.5333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-arenberger-land.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-61389-sanktkasimir",
@@ -3772,7 +5322,16 @@
       "rottweiler.de"
     ],
     "lat": 50.2868,
-    "lng": 8.4608
+    "lng": 8.4608,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-63543-pulvermuehle",
@@ -3792,7 +5351,15 @@
       "adrk.de"
     ],
     "lat": 50.2,
-    "lng": 8.9833
+    "lng": 8.9833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-64823-rottweilerzucht",
@@ -3810,7 +5377,12 @@
       "rottweiler.de"
     ],
     "lat": 49.8678,
-    "lng": 8.9339
+    "lng": 8.9339,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-64823-herrnberg",
@@ -3828,7 +5400,14 @@
       "rottweiler.de"
     ],
     "lat": 49.8678,
-    "lng": 8.9339
+    "lng": 8.9339,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweilerzucht.de"
+      ]
+    }
   },
   {
     "id": "br-DE-65366-dennibelungen",
@@ -3848,7 +5427,15 @@
       "adrk.de"
     ],
     "lat": 50.0056,
-    "lng": 7.9793
+    "lng": 7.9793,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-66539-neunkircherschlo",
@@ -3869,7 +5456,14 @@
       "rottweiler.de"
     ],
     "lat": 49.3366,
-    "lng": 7.2192
+    "lng": 7.2192,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-66540-brunnenpfad",
@@ -3890,7 +5484,16 @@
       "rottweiler.de"
     ],
     "lat": 49.367,
-    "lng": 7.184
+    "lng": 7.184,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-brunnenpfad.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-66540-kuchenberg",
@@ -3910,7 +5513,16 @@
       "adrk.de"
     ],
     "lat": 49.367,
-    "lng": 7.184
+    "lng": 7.184,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.kuchenberg.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-66540-ostertal",
@@ -3930,7 +5542,15 @@
       "adrk.de"
     ],
     "lat": 49.367,
-    "lng": 7.184
+    "lng": 7.184,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-66578-pumpenhaus",
@@ -3950,7 +5570,15 @@
       "adrk.de"
     ],
     "lat": 49.3667,
-    "lng": 7.1333
+    "lng": 7.1333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-66589-merch",
@@ -3970,7 +5598,15 @@
       "adrk.de"
     ],
     "lat": 49.35,
-    "lng": 7.05
+    "lng": 7.05,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-66663-burgskiva",
@@ -3990,7 +5626,15 @@
       "adrk.de"
     ],
     "lat": 49.4471,
-    "lng": 6.6312
+    "lng": 6.6312,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-66953-arius",
@@ -4011,7 +5655,16 @@
       "rottweiler.de"
     ],
     "lat": 7317,
-    "lng": 49.2149
+    "lng": 49.2149,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-vom-arius.com",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-66981-dengladiatoren",
@@ -4032,7 +5685,18 @@
       "rottweiler.de"
     ],
     "lat": 49.2167,
-    "lng": 7.7
+    "lng": 7.7,
+    "contact": {
+      "emails": [
+        "support@md-softwaredesign.de"
+      ],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67069-dominus",
@@ -4052,7 +5716,16 @@
       "adrk.de"
     ],
     "lat": 7314,
-    "lng": 49.5235
+    "lng": 49.5235,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-dominus.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67071-kreuzgraben",
@@ -4073,7 +5746,12 @@
       "rottweiler.de"
     ],
     "lat": 7314,
-    "lng": 49.489
+    "lng": 49.489,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-67133-pfaelzermichel",
@@ -4093,7 +5771,15 @@
       "adrk.de"
     ],
     "lat": 49.4881,
-    "lng": 8.2917
+    "lng": 8.2917,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67346-dickenbub",
@@ -4114,7 +5800,15 @@
       "rottweiler.de"
     ],
     "lat": 7318,
-    "lng": 49.3228
+    "lng": 49.3228,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67346-speyermerkarl",
@@ -4134,7 +5828,15 @@
       "adrk.de"
     ],
     "lat": 7318,
-    "lng": 49.3228
+    "lng": 49.3228,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67360-krabbennest",
@@ -4154,7 +5856,15 @@
       "adrk.de"
     ],
     "lat": 49.2539,
-    "lng": 8.3386
+    "lng": 8.3386,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67360-suedpfalz",
@@ -4175,7 +5885,14 @@
       "rottweiler.de"
     ],
     "lat": 49.2539,
-    "lng": 8.3386
+    "lng": 8.3386,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://vondersuedpfalz.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67363-koenigsforst",
@@ -4196,7 +5913,16 @@
       "rottweiler.de"
     ],
     "lat": 49.2508,
-    "lng": 8.2694
+    "lng": 8.2694,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-koenigsforst.com",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67363-suedpfalz",
@@ -4216,7 +5942,16 @@
       "adrk.de"
     ],
     "lat": 49.2508,
-    "lng": 8.2694
+    "lng": 8.2694,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vondersuedpfalz.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67368-wildenwesten",
@@ -4236,7 +5971,16 @@
       "adrk.de"
     ],
     "lat": 49.2492,
-    "lng": 8.3244
+    "lng": 8.3244,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-vom-wilden-westen.de/",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67435-pfaelzerweinstra",
@@ -4257,7 +6001,15 @@
       "rottweiler.de"
     ],
     "lat": 7316,
-    "lng": 49.3567
+    "lng": 49.3567,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67459-bruchgraben",
@@ -4278,7 +6030,16 @@
       "rottweiler.de"
     ],
     "lat": 49.3806,
-    "lng": 8.3039
+    "lng": 8.3039,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-bruchgraben.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67551-heiligenhaeusche",
@@ -4296,7 +6057,14 @@
       "rottweiler.de"
     ],
     "lat": 7319,
-    "lng": 49.6163
+    "lng": 49.6163,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-zucht.net/"
+      ]
+    }
   },
   {
     "id": "br-DE-67657-sadasa",
@@ -4317,7 +6085,12 @@
       "rottweiler.de"
     ],
     "lat": 7312,
-    "lng": 49.4495
+    "lng": 49.4495,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-67678-kirmesplatz",
@@ -4338,7 +6111,16 @@
       "rottweiler.de"
     ],
     "lat": 49.5,
-    "lng": 7.85
+    "lng": 7.85,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-kirmesplatz.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67697-otterburg",
@@ -4358,7 +6140,15 @@
       "adrk.de"
     ],
     "lat": 49.5,
-    "lng": 7.7667
+    "lng": 7.7667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67705-felsenschlucht",
@@ -4379,7 +6169,15 @@
       "rottweiler.de"
     ],
     "lat": 49.3667,
-    "lng": 7.7667
+    "lng": 7.7667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-67714-arotti",
@@ -4397,7 +6195,12 @@
       "rottweiler.de"
     ],
     "lat": 49.2833,
-    "lng": 7.6667
+    "lng": 7.6667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-67735-sadasa",
@@ -4417,7 +6220,15 @@
       "adrk.de"
     ],
     "lat": 49.5167,
-    "lng": 7.7167
+    "lng": 7.7167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-68794-goligo",
@@ -4438,7 +6249,16 @@
       "rottweiler.de"
     ],
     "lat": 49.2739,
-    "lng": 8.4717
+    "lng": 8.4717,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-goligo.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-68794-kronenberg",
@@ -4459,7 +6279,16 @@
       "rottweiler.de"
     ],
     "lat": 49.2739,
-    "lng": 8.4717
+    "lng": 8.4717,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweilervomkronenberg.de/",
+        "http://www.rottweilervomkronenberg.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-69198-strahlenburg",
@@ -4477,7 +6306,14 @@
       "rottweiler.de"
     ],
     "lat": 49.4706,
-    "lng": 8.6604
+    "lng": 8.6604,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweilervonderStrahlenburg.de"
+      ]
+    }
   },
   {
     "id": "br-DE-71409-zipfelbach",
@@ -4495,7 +6331,14 @@
       "rottweiler.de"
     ],
     "lat": 48.8687,
-    "lng": 9.3554
+    "lng": 9.3554,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vomzipfelbach.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-71665-vaihingerschloss",
@@ -4516,7 +6359,16 @@
       "rottweiler.de"
     ],
     "lat": 48.9354,
-    "lng": 8.9606
+    "lng": 8.9606,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweilervomvaihingerschloss.de/",
+        "http://www.rottweilervomvaihingerschloss.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-72178-hauserupp",
@@ -4534,7 +6386,14 @@
       "rottweiler.de"
     ],
     "lat": 48.5,
-    "lng": 8.5667
+    "lng": 8.5667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.kgfd-ev.de/z%C3%BCchter-und-deckr%C3%BCden/z%C3%BCchter-1/"
+      ]
+    }
   },
   {
     "id": "br-DE-72275-kinzigtal",
@@ -4552,7 +6411,12 @@
       "rottweiler.de"
     ],
     "lat": 48.3436,
-    "lng": 8.3998
+    "lng": 8.3998,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-72280-koenigskanzel",
@@ -4573,7 +6437,16 @@
       "rottweiler.de"
     ],
     "lat": 48.45,
-    "lng": 8.5
+    "lng": 8.5,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.koenigskanzel.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-72297-rheinufer",
@@ -4591,7 +6464,12 @@
       "rottweiler.de"
     ],
     "lat": 48.5919,
-    "lng": 8.4178
+    "lng": 8.4178,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-72364-roemerstadtrottw",
@@ -4609,7 +6487,12 @@
       "rottweiler.de"
     ],
     "lat": 48.15,
-    "lng": 8.8667
+    "lng": 8.8667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-72582-schreckenfels",
@@ -4629,7 +6512,16 @@
       "adrk.de"
     ],
     "lat": 48.5247,
-    "lng": 9.4623
+    "lng": 9.4623,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-72587-lauberg",
@@ -4650,7 +6542,16 @@
       "rottweiler.de"
     ],
     "lat": 48.4962,
-    "lng": 9.5148
+    "lng": 9.5148,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-72587-berghalbinsel",
@@ -4671,7 +6572,16 @@
       "rottweiler.de"
     ],
     "lat": 48.4962,
-    "lng": 9.5148
+    "lng": 9.5148,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-berghalbinsel.de/",
+        "http://www.berghalbinsel.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-72813-hannerfels",
@@ -4692,7 +6602,16 @@
       "rottweiler.de"
     ],
     "lat": 48.4833,
-    "lng": 9.3167
+    "lng": 9.3167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweilervomhannerfels.de/",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-73434-hausetranchino",
@@ -4710,7 +6629,12 @@
       "rottweiler.de"
     ],
     "lat": 48.8333,
-    "lng": 10.1
+    "lng": 10.1,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-73479-denellwangerberg",
@@ -4731,7 +6655,16 @@
       "rottweiler.de"
     ],
     "lat": 48.9623,
-    "lng": 10.1545
+    "lng": 10.1545,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-von-den-ellwanger-bergen.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-73566-kleinenparadies",
@@ -4749,7 +6682,14 @@
       "rottweiler.de"
     ],
     "lat": 48.75,
-    "lng": 9.9833
+    "lng": 9.9833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-vom-kleinen-paradies.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-74193-hohenbeilstein",
@@ -4769,7 +6709,16 @@
       "adrk.de"
     ],
     "lat": 49.1419,
-    "lng": 9.042
+    "lng": 9.042,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-74382-hausehundshammer",
@@ -4790,7 +6739,16 @@
       "rottweiler.de"
     ],
     "lat": 49.0469,
-    "lng": 9.19
+    "lng": 9.19,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweilervomhausehundshammer.com",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-74613-lasuerte",
@@ -4808,7 +6766,14 @@
       "rottweiler.de"
     ],
     "lat": 49.2012,
-    "lng": 9.5022
+    "lng": 9.5022,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-hobbyzucht.de"
+      ]
+    }
   },
   {
     "id": "br-DE-74740-krummenacker",
@@ -4826,7 +6791,14 @@
       "rottweiler.de"
     ],
     "lat": 49.4044,
-    "lng": 9.3902
+    "lng": 9.3902,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweilervomkrummenacker.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-74918-hortuspalatinus",
@@ -4846,7 +6818,16 @@
       "adrk.de"
     ],
     "lat": 49.2331,
-    "lng": 8.7705
+    "lng": 8.7705,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-vom-hortus-palatinus.com",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-75196-eisplatz",
@@ -4867,7 +6848,16 @@
       "rottweiler.de"
     ],
     "lat": 48.95,
-    "lng": 8.5833
+    "lng": 8.5833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://hrz-eisplatz.de.tl/",
+        "http://www.hrz-eisplatz.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-75245-bleichstrasse",
@@ -4888,7 +6878,16 @@
       "rottweiler.de"
     ],
     "lat": 48.9667,
-    "lng": 8.7
+    "lng": 8.7,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.von-der-bleichstrasse.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-75248-kressbach",
@@ -4909,7 +6908,16 @@
       "rottweiler.de"
     ],
     "lat": 48.9667,
-    "lng": 8.75
+    "lng": 8.75,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-kressbach.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-75365-herzblut",
@@ -4930,7 +6938,16 @@
       "rottweiler.de"
     ],
     "lat": 48.708,
-    "lng": 8.7529
+    "lng": 8.7529,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-herzblut.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-75378-monbachtal",
@@ -4951,7 +6968,16 @@
       "rottweiler.de"
     ],
     "lat": 48.7667,
-    "lng": 8.7333
+    "lng": 8.7333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-monbachtal.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-76139-gefaehrtenschmie",
@@ -4969,7 +6995,14 @@
       "rottweiler.de"
     ],
     "lat": 49.0047,
-    "lng": 8.3858
+    "lng": 8.3858,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://gefaehrten-schmiede.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-76297-luisenhof",
@@ -4989,7 +7022,15 @@
       "adrk.de"
     ],
     "lat": 49.0967,
-    "lng": 8.4896
+    "lng": 8.4896,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-76297-spoeckerwald",
@@ -5009,7 +7050,15 @@
       "adrk.de"
     ],
     "lat": 49.0967,
-    "lng": 8.4896
+    "lng": 8.4896,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-76307-bocksbachtal",
@@ -5030,7 +7079,16 @@
       "rottweiler.de"
     ],
     "lat": 48.9167,
-    "lng": 8.5
+    "lng": 8.5,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-bocksbachtal.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-76448-bickesheim",
@@ -5050,7 +7108,16 @@
       "adrk.de"
     ],
     "lat": 48.9386,
-    "lng": 8.274
+    "lng": 8.274,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-von-bickesheim.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-76661-hexenkiste",
@@ -5070,7 +7137,16 @@
       "adrk.de"
     ],
     "lat": 49.2189,
-    "lng": 8.4405
+    "lng": 8.4405,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://aus-der-hexenkiste.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-76661-glockenturm",
@@ -5091,7 +7167,16 @@
       "rottweiler.de"
     ],
     "lat": 49.2189,
-    "lng": 8.4405
+    "lng": 8.4405,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweilervomglockenturm.de/",
+        "http://www.rottweilervomglockenturm.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-76661-storchengaessle",
@@ -5111,7 +7196,15 @@
       "adrk.de"
     ],
     "lat": 49.2189,
-    "lng": 8.4405
+    "lng": 8.4405,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-76764-terrasigillata",
@@ -5132,7 +7225,16 @@
       "rottweiler.de"
     ],
     "lat": 49.1181,
-    "lng": 8.2781
+    "lng": 8.2781,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-von-der-terra-sigillata.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-76872-hausenuss",
@@ -5153,7 +7255,16 @@
       "rottweiler.de"
     ],
     "lat": 49.1211,
-    "lng": 8.1414
+    "lng": 8.1414,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-78056-tuernleberg",
@@ -5174,7 +7285,16 @@
       "rottweiler.de"
     ],
     "lat": 48.0667,
-    "lng": 8.45
+    "lng": 8.45,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-tuernleberg.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-78087-uhustein",
@@ -5195,7 +7315,16 @@
       "rottweiler.de"
     ],
     "lat": 48.1,
-    "lng": 8.4333
+    "lng": 8.4333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://rottweiler-uhustein.de/",
+        "http://www.rottweiler-uhustein.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-78250-tengen",
@@ -5215,7 +7344,16 @@
       "adrk.de"
     ],
     "lat": 47.8167,
-    "lng": 8.6667
+    "lng": 8.6667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-von-tengen.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-78628-kriegsdamm",
@@ -5235,7 +7373,16 @@
       "adrk.de"
     ],
     "lat": 48.1697,
-    "lng": 8.6422
+    "lng": 8.6422,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-schwabe.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-78652-hausespiegel",
@@ -5255,7 +7402,16 @@
       "adrk.de"
     ],
     "lat": 48.1167,
-    "lng": 8.6
+    "lng": 8.6,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-hause-spiegel.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-78655-hauserall",
@@ -5275,7 +7431,14 @@
       "rottweiler.de"
     ],
     "lat": 48.2107,
-    "lng": 8.5071
+    "lng": 8.5071,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-hause-rall.de"
+      ]
+    }
   },
   {
     "id": "br-DE-78664-drachenhoehle",
@@ -5295,7 +7458,16 @@
       "adrk.de"
     ],
     "lat": 48.25,
-    "lng": 8.4667
+    "lng": 8.4667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-79285-sinnbrunnen",
@@ -5315,7 +7487,15 @@
       "adrk.de"
     ],
     "lat": 47.95,
-    "lng": 7.7833
+    "lng": 7.7833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-79336-bleichtal",
@@ -5336,7 +7516,16 @@
       "rottweiler.de"
     ],
     "lat": 48.227,
-    "lng": 7.7508
+    "lng": 7.7508,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-79369-wyhlernaescht",
@@ -5357,7 +7546,14 @@
       "rottweiler.de"
     ],
     "lat": 48.1667,
-    "lng": 7.65
+    "lng": 7.65,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-79639-hauseronin",
@@ -5378,7 +7574,16 @@
       "rottweiler.de"
     ],
     "lat": 47.55,
-    "lng": 7.6833
+    "lng": 7.6833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-vom-hause-ronin.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-79689-wiesental",
@@ -5399,7 +7604,16 @@
       "rottweiler.de"
     ],
     "lat": 47.65,
-    "lng": 7.7833
+    "lng": 7.7833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-wiesental.com/",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-79725-tengen",
@@ -5419,7 +7633,14 @@
       "rottweiler.de"
     ],
     "lat": 47.5667,
-    "lng": 8.05
+    "lng": 8.05,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-von-tengen.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-79736-eichenersee",
@@ -5439,7 +7660,16 @@
       "adrk.de"
     ],
     "lat": 47.6167,
-    "lng": 7.9833
+    "lng": 7.9833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-84051-vilstalerland",
@@ -5459,7 +7689,16 @@
       "adrk.de"
     ],
     "lat": 48.6134,
-    "lng": 12.2188
+    "lng": 12.2188,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-vilstalerland.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-84547-teufelsquelle",
@@ -5479,7 +7718,15 @@
       "adrk.de"
     ],
     "lat": 48.2,
-    "lng": 12.7667
+    "lng": 12.7667,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-85368-vilstalerland",
@@ -5500,7 +7747,16 @@
       "rottweiler.de"
     ],
     "lat": 48.5,
-    "lng": 11.95
+    "lng": 11.95,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vilstalerland.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-86405-reinhardssitz",
@@ -5521,7 +7777,16 @@
       "rottweiler.de"
     ],
     "lat": 48.5486,
-    "lng": 10.8531
+    "lng": 10.8531,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-reinhardssitz.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-87764-schwarzengrat",
@@ -5542,7 +7807,16 @@
       "rottweiler.de"
     ],
     "lat": 47.85,
-    "lng": 10.1333
+    "lng": 10.1333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://rottweiler-vom-schwarzen-grat.hpage.com/",
+        "http://www.rottweiler-vom-schwarzen-grat.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-88045-hauseneubrand",
@@ -5562,7 +7836,16 @@
       "adrk.de"
     ],
     "lat": 47.6544,
-    "lng": 9.4726
+    "lng": 9.4726,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-88074-wotansdamm",
@@ -5582,7 +7865,16 @@
       "adrk.de"
     ],
     "lat": 47.6908,
-    "lng": 9.5572
+    "lng": 9.5572,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-88400-rottifamily",
@@ -5600,7 +7892,12 @@
       "rottweiler.de"
     ],
     "lat": 48.0894,
-    "lng": 9.7994
+    "lng": 9.7994,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-88634-bambergertal",
@@ -5620,7 +7917,15 @@
       "adrk.de"
     ],
     "lat": 47.85,
-    "lng": 9.2
+    "lng": 9.2,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-89415-schlossmuehle",
@@ -5641,7 +7946,16 @@
       "rottweiler.de"
     ],
     "lat": 48.5654,
-    "lng": 10.4297
+    "lng": 10.4297,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.xn--rottweiler-schlossmhle-bmc.de/",
+        "http://www.xn--rottweiler-schlossmhle-bmc.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-90427-reuthwiese",
@@ -5661,7 +7975,16 @@
       "adrk.de"
     ],
     "lat": 49.5178,
-    "lng": 11.0058
+    "lng": 11.0058,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-reuthwiese.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-90571-schwaigerwappen",
@@ -5681,7 +8004,16 @@
       "adrk.de"
     ],
     "lat": 49.4701,
-    "lng": 11.1971
+    "lng": 11.1971,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.vom-schwaiger-wappen.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-90579-rangau",
@@ -5702,7 +8034,16 @@
       "rottweiler.de"
     ],
     "lat": 49.4942,
-    "lng": 10.7897
+    "lng": 10.7897,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rangau.de/",
+        "http://www.rangau.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-91207-moritzberg",
@@ -5723,7 +8064,16 @@
       "rottweiler.de"
     ],
     "lat": 49.5152,
-    "lng": 11.2763
+    "lng": 11.2763,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-vom-moritzberg.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-91217-nuernbergerland",
@@ -5744,7 +8094,16 @@
       "rottweiler.de"
     ],
     "lat": 49.5081,
-    "lng": 11.4317
+    "lng": 11.4317,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-nuernberger-land.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-91238-scherau",
@@ -5764,7 +8123,16 @@
       "adrk.de"
     ],
     "lat": 49.45,
-    "lng": 11.4167
+    "lng": 11.4167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.adrk-rottweiler-von-der-scherau.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-91257-kruzifix",
@@ -5782,7 +8150,14 @@
       "rottweiler.de"
     ],
     "lat": 49.7512,
-    "lng": 11.5395
+    "lng": 11.5395,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://rottweiler-vom-kruzifix.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-91555-colmbergerburg",
@@ -5800,7 +8175,14 @@
       "rottweiler.de"
     ],
     "lat": 49.1678,
-    "lng": 10.3312
+    "lng": 10.3312,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://rottweiler-colmbergerburg.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-92277-immenstetten",
@@ -5820,7 +8202,16 @@
       "adrk.de"
     ],
     "lat": 49.3,
-    "lng": 11.8
+    "lng": 11.8,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de",
+        "http://www.wuehltischwelpen.de"
+      ]
+    }
   },
   {
     "id": "br-DE-92363-hausegrosenick",
@@ -5838,7 +8229,12 @@
       "rottweiler.de"
     ],
     "lat": 49.0833,
-    "lng": 11.6167
+    "lng": 11.6167,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-93142-sauforst",
@@ -5858,7 +8254,15 @@
       "adrk.de"
     ],
     "lat": 49.2025,
-    "lng": 12.0981
+    "lng": 12.0981,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-93426-chamerland",
@@ -5879,7 +8283,16 @@
       "rottweiler.de"
     ],
     "lat": 49.1953,
-    "lng": 12.5163
+    "lng": 12.5163,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweilervomchamerland.com",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-95460-burgruine",
@@ -5900,7 +8313,15 @@
       "rottweiler.de"
     ],
     "lat": 50.0389,
-    "lng": 11.6741
+    "lng": 11.6741,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://rottweilervonderburgruine.de.tl/",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-95473-bierweg",
@@ -5921,7 +8342,16 @@
       "rottweiler.de"
     ],
     "lat": 49.8333,
-    "lng": 11.6833
+    "lng": 11.6833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-vom-bierweg.de/",
+        "http://www.rottweiler-vom-bierweg.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub"
+      ]
+    }
   },
   {
     "id": "br-DE-95488-schlosshof",
@@ -5942,7 +8372,16 @@
       "rottweiler.de"
     ],
     "lat": 49.9333,
-    "lng": 11.4833
+    "lng": 11.4833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.rottweiler-schlosshof.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-96476-steineiche",
@@ -5963,7 +8402,16 @@
       "rottweiler.de"
     ],
     "lat": 50.3333,
-    "lng": 10.7833
+    "lng": 10.7833,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.von-der-steineiche.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-96515-reiterlein",
@@ -5981,7 +8429,14 @@
       "rottweiler.de"
     ],
     "lat": 50.45,
-    "lng": 11.225
+    "lng": 11.225,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.rottweiler-vom-reiterlein.de/"
+      ]
+    }
   },
   {
     "id": "br-DE-96515-sonnebergerland",
@@ -6002,7 +8457,16 @@
       "rottweiler.de"
     ],
     "lat": 50.45,
-    "lng": 11.225
+    "lng": 11.225,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://rottweilervomsonnebergerland.de.tl",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-96515-blockhuette",
@@ -6023,7 +8487,16 @@
       "rottweiler.de"
     ],
     "lat": 50.45,
-    "lng": 11.225
+    "lng": 11.225,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "http://www.von-der-blockhuette.de",
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   },
   {
     "id": "br-DE-97762-schlosssaaleck",
@@ -6041,7 +8514,12 @@
       "rottweiler.de"
     ],
     "lat": 50.1067,
-    "lng": 9.8913
+    "lng": 9.8913,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-98630-wuthaburg",
@@ -6057,7 +8535,12 @@
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/11941-von-der-wuthaburg/",
     "sources": [
       "rottweiler.de"
-    ]
+    ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
   },
   {
     "id": "br-DE-99974-tonbergerhoehe",
@@ -6078,6 +8561,14 @@
       "rottweiler.de"
     ],
     "lat": 51.2639,
-    "lng": 10.4472
+    "lng": 10.4472,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": [
+        "https://www.agriatierversicherung.de/?utm_source=collaborations&utm_medium=banner&utm_campaign=banner_allgemeinerdeutscherrottweilerklub",
+        "https://www.hundepension-erlenmuehle.de"
+      ]
+    }
   }
 ]

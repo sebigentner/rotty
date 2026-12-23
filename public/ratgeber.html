@@ -109,6 +109,20 @@
 
     <section class="guide-section">
       <h2>1. Rechtliche Hinweise nach Land (D / A / CH)</h2>
+
+      <div class="guide-card" style="margin-bottom: 1rem;">
+        <h3>Interaktiver Wohnort-Check (Bundesland / Kanton)</h3>
+        <div class="field-group" style="margin-top:0.25rem">
+          <select id="legal-country" aria-label="Land wählen">
+            <option value="DE">Deutschland (DE)</option>
+            <option value="AT">Österreich (AT)</option>
+            <option value="CH">Schweiz (CH)</option>
+          </select>
+          <select id="legal-region" aria-label="Bundesland oder Kanton wählen" style="flex:1; max-inline-size:360px"></select>
+        </div>
+        <div id="legal-result" class="warn-box" style="margin-top:0.35rem"></div>
+      </div>
+
       <div class="guide-grid">
         <article class="guide-card">
           <h3>Deutschland (DE) <span class="pill">Ländersache</span></h3>
@@ -224,5 +238,60 @@
       </div>
     </section>
   </main>
+
+  <script>
+    const LEGAL_DB = {
+      DE: {
+        'Baden-Württemberg': ['Keine Rasseliste für Rottweiler', 'Rottweiler stehen nicht auf der baden-württembergischen Kampfhundeliste. Es gelten die allgemeinen Pflichten (Chip, ggf. kommunale Anleinpflicht/Hundesteuer).'],
+        'Bayern': ['Kategorie 2 (widerlegbar)', 'Wesenstest („Negativzeugnis“) erforderlich, um die Kampfhundeeigenschaft zu widerlegen. Ohne Negativzeugnis: Halteerlaubnis der Gemeinde nötig.'],
+        'Berlin': ['Keine Rasseliste (seit 2016)', 'Keine rassespezifische Listung; es gelten Sachkunde-/Leinenregeln für alle Hunde sowie Auslaufregelungen.'],
+        'Brandenburg': ['Kategorie 2 (widerlegbar)', 'Negativzeugnis über Zuverlässigkeit/Wesenstest beim Ordnungsamt erforderlich; sonst Erlaubnispflicht und erhöhte Auflagen.'],
+        'Bremen': ['Keine Rasseliste für Rottweiler', 'Rottweiler sind nicht gelistet; allgemeine Hundehalterpflichten (Sachkunde/Chip) beachten.'],
+        'Hamburg': ['Kategorie 2 (widerlegbar)', 'Wesenstest zur Befreiung von Maulkorb-/Leinenpflicht möglich; zudem allgemeiner Hundeführerschein für Leinenbefreiung.'],
+        'Hessen': ['Listenhund (Erlaubnispflicht)', 'Sachkundenachweis, Wesenstest, Zuverlässigkeitsnachweis (Führungszeugnis), Haftpflicht und Chip zwingend erforderlich.'],
+        'Mecklenburg-Vorpommern': ['Keine Rasseliste (aufgehoben)', 'Keine rassespezifische Listung; Fokus auf konkret auffällige Hunde.'],
+        'Niedersachsen': ['Keine Rasseliste', 'Keine Rasseliste! Für alle Ersthundehalter gilt jedoch der allgemeine Sachkundenachweis (Theorie + Praxis), Chip & Haftpflicht.'],
+        'Nordrhein-Westfalen': ['Hund bestimmter Rassen (§ 10 LHundG)', 'Halteerlaubnis des Ordnungsamts, Sachkundenachweis, Führungszeugnis, Chip, Haftpflicht sowie Leinen-/Maulkorbpflicht (Befreiung per Wesenstest).'],
+        'Rheinland-Pfalz': ['Keine Rasseliste für Rottweiler', 'Rottweiler sind nicht als gefährliche Rasse gelistet; allgemeine Haltepflichten beachten.'],
+        'Saarland': ['Keine Rasseliste für Rottweiler', 'Nicht auf der saarländischen Rasseliste; allgemeine Pflichten (Versicherung/Chip) gelten.'],
+        'Sachsen': ['Keine Rasseliste für Rottweiler', 'Rottweiler sind nicht gelistet.'],
+        'Sachsen-Anhalt': ['Keine Rasseliste für Rottweiler', 'Rottweiler sind nicht auf der Liste gefährlicher Hunde.'],
+        'Schleswig-Holstein': ['Keine Rasseliste (aufgehoben)', 'Keine rassespezifischen Listen; allgemeine Kennzeichnungs- und Versicherungspflicht.'],
+        'Thüringen': ['Keine Rasseliste (aufgehoben)', 'Keine rassespezifische Listung mehr; Chip- und Versicherungspflicht für alle Hunde.']
+      },
+      AT: {
+        'Wien': ['Listenhund – Wiener Hundeführschein Pflicht', 'Verpflichtender Wiener Hundeführschein (spätestens nach 3 Monaten / Prüfung), Maulkorb- und Leinenpflicht an öffentlichen Orten, 0,5‰ Alkoholgrenze.'],
+        'Niederösterreich': ['Hund mit erhöhtem Gefährdungspotenzial', 'Erweiterter Sachkundenachweis (Theorie + Praxis), Meldung bei der Gemeinde, Haftpflichtversicherung & Leinen-/Maulkorbpflicht im öffentlichen Raum.'],
+        'Vorarlberg': ['Bewilligungspflicht', 'Vor Anschaffung ist eine Bewilligung der Wohnsitzgemeinde erforderlich; Leinen-/Maulkorbpflicht je nach Verordnung.'],
+        'Oberösterreich': ['Spezielle Halteauflagen (ab 2024 verschärft)', 'Sachkundenachweis, Alltagstauglichkeitsprüfung für große/spezielle Rassen, Leinen-/Maulkorbpflicht in bestimmten Bereichen.'],
+        'Steiermark / Tirol / Salzburg / Kärnten / Burgenland': ['Allgemeine Landeshundegesetze', 'Keine reine Listenhund-Pflicht wie in Wien, aber teils Sachkundenachweis (z. B. Steiermark/Salzburg), Leinen-/Maulkorbpflicht in Ortsgebieten & Haftpflicht.']
+      },
+      CH: {
+        'Kanton Zürich': ['Strenge Einschränkung / Halteverbot prüfen!', 'Der Kanton Zürich hat die Vorschriften für Rottweiler massiv verschärft (Verbot neuer Anschaffungen / strenge Übergangsregeln). Unbedingt vorab beim Veterinäramt Zürich klären!'],
+        'Kanton Genf / Wallis': ['Rasseverbot', 'Haltung, Zucht und Einfuhr von Rottweilern sind in Genf und Wallis grundsätzlich verboten.'],
+        'Kanton Thurgau / Basel-Landschaft / Aargau / Tessin / Freiburg / Schaffhausen': ['Bewilligungspflicht', 'Vor der Anschaffung ist eine kantonale Haltebewilligung (inkl. Leumund, Sachkunde, Wesenstest und/oder Haftpflicht) beim Veterinäramt einzuholen.'],
+        'Übrige Kantone (z. B. Bern, Luzern, St. Gallen)': ['Keine Rasseverbotsliste', 'Keine rassespezifische Bewilligungspflicht; es gelten nationale/kantonale Meldepflicht (AMICUS), Haftpflicht & ggf. Hundekurse.']
+      }
+    };
+
+    const cSel = document.getElementById('legal-country');
+    const rSel = document.getElementById('legal-region');
+    const out = document.getElementById('legal-result');
+
+    function populateRegions() {
+      const regions = Object.keys(LEGAL_DB[cSel.value]);
+      rSel.innerHTML = regions.map(r => `<option value="${r}">${r}</option>`).join('');
+      showLegal();
+    }
+
+    function showLegal() {
+      const [badge, text] = LEGAL_DB[cSel.value][rSel.value] || ['', ''];
+      out.innerHTML = `<strong>${badge}:</strong> ${text} <br><span style="color:var(--muted);font-size:0.82rem">Hinweis: Kommunale Satzungen &amp; Gesetzesänderungen bitte immer kurz beim örtlichen Ordnungs-/Veterinäramt gegenprüfen.</span>`;
+    }
+
+    cSel.addEventListener('change', populateRegions);
+    rSel.addEventListener('change', showLegal);
+    populateRegions();
+  </script>
 </body>
 </html>

@@ -28,7 +28,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.1673,
     "lng": 12.2528,
-    "bundesland": "Sachsen"
+    "bundesland": "Sachsen",
+    "breederId": "br-DE-06628-hausrosenberger",
+    "breederName": "vom Haus Rosenberger",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/622-vom-haus-rosenberger",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-01-22-DE-76761-134402",
@@ -59,7 +63,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 49.1557,
     "lng": 8.283,
-    "bundesland": "Rheinland-Pfalz"
+    "bundesland": "Rheinland-Pfalz",
+    "breederId": "br-DE-67459-bruchgraben",
+    "breederName": "vom Bruchgraben",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/552-vom-bruchgraben",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8190-vom-bruchgraben/"
   },
   {
     "id": "adrk-2026-01-18-DE-35789-134175",
@@ -223,10 +231,10 @@
     "lat": 53.6667,
     "lng": 14.0333,
     "bundesland": "Mecklenburg-Vorpommern",
-    "breederId": "br-DE-17358-haushildebrandt",
-    "breederName": "vom Haus Hildebrandt",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/617-vom-haus-hildebrandt",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8439-vom-haus-hildebrandt/"
+    "breederId": "br-DE-17379-rothemuehlerfors",
+    "breederName": "vom Rothemühler Forst",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2113-rothemuehler-forst",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8818-vom-rothemuehler-forst/"
   },
   {
     "id": "adrk-2026-01-15-DE-49565-121808",
@@ -355,10 +363,10 @@
     "lat": 51.3717,
     "lng": 12.3321,
     "bundesland": "Sachsen",
-    "breederId": "br-DE-04159-wahrenereck",
-    "breederName": "vom Wahrener Eck",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/803-vom-wahrener-eck",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6331-vom-wahrener-eck/"
+    "breederId": "br-DE-15831-blumental",
+    "breederName": "aus dem Blumental",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/541-aus-dem-blumental",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-01-24-DE-76761-139584",
@@ -389,7 +397,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 49.1557,
     "lng": 8.283,
-    "bundesland": "Rheinland-Pfalz"
+    "bundesland": "Rheinland-Pfalz",
+    "breederId": "br-DE-67459-bruchgraben",
+    "breederName": "vom Bruchgraben",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/552-vom-bruchgraben",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8190-vom-bruchgraben/"
   },
   {
     "id": "adrk-2026-01-07-DE-07586-138312",
@@ -452,10 +464,10 @@
     "lat": 52.4336,
     "lng": 10.5865,
     "bundesland": "Niedersachsen",
-    "breederId": "br-DE-38550-lesharo",
-    "breederName": "von Lesharo",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/684-von-lesharo",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6286-von-lesharo/"
+    "breederId": "br-DE-49824-oberhausenernord",
+    "breederName": "vom Oberhausener Norden",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/715-vom-oberhausener-norden",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-01-23-DE-76297-133219",
@@ -522,10 +534,10 @@
     "lat": 48.5247,
     "lng": 9.4623,
     "bundesland": "Baden-Württemberg",
-    "breederId": "br-DE-72582-schreckenfels",
-    "breederName": "vom Schreckenfels",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3378-vom-schreckenfels",
-    "rottweilerDeUrl": null
+    "breederId": "br-DE-78056-tuernleberg",
+    "breederName": "vom Türnleberg",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/794-vom-tuernleberg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8806-vom-tuernleberg/"
   },
   {
     "id": "adrk-2026-01-16-DE-91238-138312",
@@ -662,10 +674,10 @@
     "lat": 52.3271,
     "lng": 12.6625,
     "bundesland": "Brandenburg",
-    "breederId": "br-DE-14778-kleinenraeuberto",
-    "breederName": "von der Kleinen Räubertochter",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3294-von-der-kleinen-raeubertochter",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/22713-von-der-kleinen-raeubertochter/"
+    "breederId": "br-DE-66578-pumpenhaus",
+    "breederName": "vom Pumpenhaus",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3104-vom-pumpenhaus",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-01-05-DE-41468-138913",
@@ -794,10 +806,10 @@
     "lat": 48.1,
     "lng": 8.4333,
     "bundesland": "Baden-Württemberg",
-    "breederId": "br-DE-78087-uhustein",
-    "breederName": "vom Uhustein",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/795-vom-uhustein",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8807-vom-uhustein/"
+    "breederId": "br-DE-91257-kruzifix",
+    "breederName": "vom Kruzifix",
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/234941-vom-kruzifix/"
   },
   {
     "id": "adrk-2026-01-02-DE-01561-132443",
@@ -864,10 +876,10 @@
     "lat": 52.4677,
     "lng": 14.3455,
     "bundesland": "Brandenburg",
-    "breederId": "br-DE-15306-kuestrinervorlan",
-    "breederName": "vom Küstriner Vorland",
-    "adrkUrl": null,
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/98739-vom-kuestriner-vorland/"
+    "breederId": "br-DE-13059-schwarzenmilan",
+    "breederName": "vom Schwarzen Milan",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/757-vom-schwarzen-milan",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/2854-vom-schwarzen-milan/"
   },
   {
     "id": "adrk-2026-01-12-DE-76774-136342",
@@ -965,10 +977,10 @@
     "lat": 52.15,
     "lng": 12.9667,
     "bundesland": "Brandenburg",
-    "breederId": "br-DE-14943-mohrhof",
-    "breederName": "vom Mohr-Hof",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/699-vom-mohr-hof",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/82340-vom-mohr-hof/"
+    "breederId": "br-DE-15749-maulbeergraben",
+    "breederName": "vom Maulbeergraben",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/693-vom-maulbeergraben",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8555-vom-maulbeergraben/"
   },
   {
     "id": "adrk-2026-01-04-DE-17358-139584",
@@ -1174,7 +1186,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 15003,
     "lng": 52.0819,
-    "bundesland": "Sachsen-Anhalt"
+    "bundesland": "Sachsen-Anhalt",
+    "breederId": "br-DE-06766-mittelmark",
+    "breederName": "von der Mittelmark",
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12213-von-der-mittelmark/"
   },
   {
     "id": "adrk-2026-02-23-DE-26197-139097",
@@ -1237,10 +1253,10 @@
     "lat": 49.2833,
     "lng": 7.6667,
     "bundesland": "Rheinland-Pfalz",
-    "breederId": "br-DE-67714-arotti",
-    "breederName": "A Rotti",
-    "adrkUrl": null,
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/200353-a-rotti/"
+    "breederId": "br-DE-67678-kirmesplatz",
+    "breederName": "vom Kirmesplatz",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/665-vom-kirmesplatz",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/5562-vom-kirmesplatz/"
   },
   {
     "id": "adrk-2026-02-14-DE-47447-133192",
@@ -1271,7 +1287,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.45,
     "lng": 6.65,
-    "bundesland": "Nordrhein-Westfalen"
+    "bundesland": "Nordrhein-Westfalen",
+    "breederId": "br-DE-47443-cassanova",
+    "breederName": "vom Cassanova",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/559-vom-cassanova",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6279-vom-cassanova/"
   },
   {
     "id": "adrk-2026-01-28-DE-49811-131376",
@@ -1337,7 +1357,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.911,
     "lng": 8.7473,
-    "bundesland": "Nordrhein-Westfalen"
+    "bundesland": "Nordrhein-Westfalen",
+    "breederId": "br-DE-47608-eisernenkreuz",
+    "breederName": "vom Eisernen Kreuz",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/572-vom-eisernen-kreuz",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-01-26-DE-35094-133362",
@@ -1404,10 +1428,10 @@
     "lat": 48.1667,
     "lng": 7.65,
     "bundesland": "Baden-Württemberg",
-    "breederId": "br-DE-79369-wyhlernaescht",
-    "breederName": "vom Wyhler Näscht",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3107-vom-wyhler-naescht",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/2378-vom-wyhler-naescht/"
+    "breederId": "br-DE-79689-wiesental",
+    "breederName": "vom Wiesental",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3270-vom-wiesental",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/23374-vom-wiesental/"
   },
   {
     "id": "adrk-2026-02-05-DE-49459-138084",
@@ -1438,7 +1462,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 52.5333,
     "lng": 8.35,
-    "bundesland": "Niedersachsen"
+    "bundesland": "Niedersachsen",
+    "breederId": "br-DE-88045-hauseneubrand",
+    "breederName": "vom Hause Neubrand",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/635-vom-hause-neubrand",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-02-14-DE-85368-140537",
@@ -1505,10 +1533,10 @@
     "lat": 53.6667,
     "lng": 14.0333,
     "bundesland": "Mecklenburg-Vorpommern",
-    "breederId": "br-DE-17358-haushildebrandt",
-    "breederName": "vom Haus Hildebrandt",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/617-vom-haus-hildebrandt",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8439-vom-haus-hildebrandt/"
+    "breederId": "br-DE-47506-heltorferforst",
+    "breederName": "vom Heltorfer Forst",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/647-vom-heltorfer-forst",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-02-04-DE-38170-136530",
@@ -1605,7 +1633,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 5114,
     "lng": 51.3037,
-    "bundesland": "Nordrhein-Westfalen"
+    "bundesland": "Nordrhein-Westfalen",
+    "breederId": "br-DE-47608-eisernenkreuz",
+    "breederName": "vom Eisernen Kreuz",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/572-vom-eisernen-kreuz",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-01-26-DE-06886-138312",
@@ -1637,10 +1669,10 @@
     "lat": 51.8744,
     "lng": 12.606,
     "bundesland": "Sachsen-Anhalt",
-    "breederId": "br-DE-06886-herrenhaus",
-    "breederName": "vom Herrenhaus",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/649-vom-herrenhaus",
-    "rottweilerDeUrl": null
+    "breederId": "br-DE-16348-bogenheide",
+    "breederName": "von der Bogenheide",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/547-von-der-bogenheide",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/4958-von-der-bogenheide/"
   },
   {
     "id": "adrk-2026-02-11-DE-06766-138312",
@@ -1707,10 +1739,10 @@
     "lat": 51.4,
     "lng": 11.9833,
     "bundesland": "Sachsen-Anhalt",
-    "breederId": "br-DE-06258-elsteraue",
-    "breederName": "von der Elsteraue",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/579-von-der-elsteraue",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12959-von-der-elsteraue/"
+    "breederId": "br-DE-06628-hausrosenberger",
+    "breederName": "vom Haus Rosenberger",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/622-vom-haus-rosenberger",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-01-04-DE-46286-131376",
@@ -1741,7 +1773,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.7376,
     "lng": 7.0067,
-    "bundesland": "Nordrhein-Westfalen"
+    "bundesland": "Nordrhein-Westfalen",
+    "breederId": "br-DE-44892-galgenfeld",
+    "breederName": "vom Galgenfeld",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/597-vom-galgenfeld",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/4744-vom-galgenfeld/"
   },
   {
     "id": "adrk-2026-02-02-DE-66539-134175",
@@ -1978,7 +2014,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.45,
     "lng": 6.65,
-    "bundesland": "Nordrhein-Westfalen"
+    "bundesland": "Nordrhein-Westfalen",
+    "breederId": "br-DE-47443-cassanova",
+    "breederName": "vom Cassanova",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/559-vom-cassanova",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6279-vom-cassanova/"
   },
   {
     "id": "adrk-2026-02-11-DE-38723-138084",
@@ -2076,10 +2116,10 @@
     "lat": 48.4833,
     "lng": 9.3167,
     "bundesland": "Baden-Württemberg",
-    "breederId": "br-DE-72813-hannerfels",
-    "breederName": "vom Hannerfels",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3390-vom-hannerfeld",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/129246-vom-hannerfels/"
+    "breederId": "br-DE-72587-berghalbinsel",
+    "breederName": "von der Berghalbinsel",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/532-von-der-berghalbinsel",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/837-von-der-berghalbinsel/"
   },
   {
     "id": "adrk-2026-01-28-DE-53945-140236",
@@ -2111,10 +2151,10 @@
     "lat": 50.4333,
     "lng": 6.65,
     "bundesland": "Nordrhein-Westfalen",
-    "breederId": "br-DE-53945-fuchsfarm",
-    "breederName": "von der Fuchsfarm",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/593-von-der-fuchsfarm",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/592-von-der-fuchsfarm/"
+    "breederId": "br-DE-27412-belzebub",
+    "breederName": "vom Belzebub",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/531-vom-belzebub",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8181-vom-belzebub/"
   },
   {
     "id": "adrk-2026-02-14-DE-06493-131916",
@@ -2146,10 +2186,10 @@
     "lat": 51.6563,
     "lng": 11.1621,
     "bundesland": "Sachsen-Anhalt",
-    "breederId": "br-DE-06493-wachberg",
-    "breederName": "vom Wachberg",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/802-vom-wachberg",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8810-vom-wachberg/"
+    "breederId": "br-DE-27801-hauseanin",
+    "breederName": "vom Hause Anin",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/625-vom-hause-anin-2",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-02-11-DE-63543-129855",
@@ -2216,10 +2256,10 @@
     "lat": 52.25,
     "lng": 13.65,
     "bundesland": "Brandenburg",
-    "breederId": "br-DE-15741-safiedler",
-    "breederName": "Safiedler",
-    "adrkUrl": null,
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/200349-safiedler/"
+    "breederId": "br-DE-15831-blumental",
+    "breederName": "aus dem Blumental",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/541-aus-dem-blumental",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-01-27-DE-47804-139584",
@@ -2250,7 +2290,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 5114,
     "lng": 51.3037,
-    "bundesland": "Nordrhein-Westfalen"
+    "bundesland": "Nordrhein-Westfalen",
+    "breederId": "br-DE-47803-willicherwappen",
+    "breederName": "vom Willicher Wappen",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/813-vom-willicher-wappen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/9384-vom-willicher-wappen/"
   },
   {
     "id": "adrk-2026-02-04-DE-04523-139584",
@@ -2281,7 +2325,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.1673,
     "lng": 12.2528,
-    "bundesland": "Sachsen"
+    "bundesland": "Sachsen",
+    "breederId": "br-DE-06237-auenwolf",
+    "breederName": "Auenwolf",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/521-auenwolf",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/3639-auenwolf/"
   },
   {
     "id": "adrk-2026-02-09-DE-1906-139584",
@@ -2309,7 +2357,11 @@
     "plz": "1906",
     "ort": "Burkau",
     "kontaktId": "51736",
-    "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026"
+    "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
+    "breederId": "br-DE-01906-ostsachsen",
+    "breederName": "von Ostsachsen",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/719-von-ostsachsen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/3558-von-ostsachsen/"
   },
   {
     "id": "adrk-2026-02-13-DE-79206-139584",
@@ -2372,10 +2424,10 @@
     "lat": 52.25,
     "lng": 13.65,
     "bundesland": "Brandenburg",
-    "breederId": "br-DE-15741-safiedler",
-    "breederName": "Safiedler",
-    "adrkUrl": null,
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/200349-safiedler/"
+    "breederId": "br-DE-15831-blumental",
+    "breederName": "aus dem Blumental",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/541-aus-dem-blumental",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-02-06-DE-49740-134191",
@@ -2406,7 +2458,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 52.6776,
     "lng": 7.4734,
-    "bundesland": "Niedersachsen"
+    "bundesland": "Niedersachsen",
+    "breederId": "br-DE-47803-willicherwappen",
+    "breederName": "vom Willicher Wappen",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/813-vom-willicher-wappen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/9384-vom-willicher-wappen/"
   },
   {
     "id": "adrk-2026-02-02-DE-06258-138312",
@@ -2507,7 +2563,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.1673,
     "lng": 12.2528,
-    "bundesland": "Sachsen"
+    "bundesland": "Sachsen",
+    "breederId": "br-DE-14943-mohrhof",
+    "breederName": "vom Mohr-Hof",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/699-vom-mohr-hof",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/82340-vom-mohr-hof/"
   },
   {
     "id": "adrk-2026-03-06-DE-88045-138623",
@@ -2539,9 +2599,9 @@
     "lat": 47.6544,
     "lng": 9.4726,
     "bundesland": "Baden-Württemberg",
-    "breederId": "br-DE-88045-hauseneubrand",
-    "breederName": "vom Hause Neubrand",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/635-vom-hause-neubrand",
+    "breederId": "br-DE-35789-weiltal",
+    "breederName": "vom Weiltal",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3357-vom-weiltal",
     "rottweilerDeUrl": null
   },
   {
@@ -2710,10 +2770,10 @@
     "lat": 48.1167,
     "lng": 8.6,
     "bundesland": "Baden-Württemberg",
-    "breederId": "br-DE-78652-hausespiegel",
-    "breederName": "vom Hause Spiegel",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/642-vom-hause-spiegel",
-    "rottweilerDeUrl": null
+    "breederId": "br-DE-78087-uhustein",
+    "breederName": "vom Uhustein",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/795-vom-uhustein",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8807-vom-uhustein/"
   },
   {
     "id": "adrk-2026-02-26-DE-76872-ÖHZB ROTT 7155",
@@ -2880,7 +2940,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 48.4962,
     "lng": 9.5148,
-    "bundesland": "Baden-Württemberg"
+    "bundesland": "Baden-Württemberg",
+    "breederId": "br-DE-73479-denellwangerberg",
+    "breederName": "von den Ellwanger Bergen",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/578-von-den-ellwanger-bergen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/3645-von-den-ellwanger-bergen/"
   },
   {
     "id": "adrk-2026-03-11-DE-79689-140236",
@@ -2977,7 +3041,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 54.1333,
     "lng": 10.8333,
-    "bundesland": "Schleswig-Holstein"
+    "bundesland": "Schleswig-Holstein",
+    "breederId": "br-DE-49824-oberhausenernord",
+    "breederName": "vom Oberhausener Norden",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/715-vom-oberhausener-norden",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-02-02-DE-35789-127629",
@@ -3043,7 +3111,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 5114,
     "lng": 51.3037,
-    "bundesland": "Nordrhein-Westfalen"
+    "bundesland": "Nordrhein-Westfalen",
+    "breederId": "br-DE-26871-fehnkolonie",
+    "breederName": "von der Fehnkolonie",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/586-von-der-fehnkolonie",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-02-23-DE-75331-132436",
@@ -3074,7 +3146,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 48.8333,
     "lng": 8.65,
-    "bundesland": "Baden-Württemberg"
+    "bundesland": "Baden-Württemberg",
+    "breederId": "br-DE-75245-bleichstrasse",
+    "breederName": "von der Bleichstrasse",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/538-von-der-bleichstrasse",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/2709-von-der-bleichstrasse/"
   },
   {
     "id": "adrk-2026-03-09-DE-14943-137514",
@@ -3141,10 +3217,10 @@
     "lat": 51.7,
     "lng": 13,
     "bundesland": "Sachsen-Anhalt",
-    "breederId": "br-DE-06925-silberdamm",
-    "breederName": "vom Silberdamm",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3318-vom-silberdamm",
-    "rottweilerDeUrl": null
+    "breederId": "br-DE-79689-wiesental",
+    "breederName": "vom Wiesental",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3270-vom-wiesental",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/23374-vom-wiesental/"
   },
   {
     "id": "adrk-2026-03-02-DE-08058-139584",
@@ -3277,10 +3353,10 @@
     "lat": 50.809,
     "lng": 12.3461,
     "bundesland": "Sachsen",
-    "breederId": "br-DE-08451-paradiesgrund",
-    "breederName": "vom Paradiesgrund",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/721-vom-paradiesgrund",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8619-vom-paradiesgrund/"
+    "breederId": "br-DE-72275-kinzigtal",
+    "breederName": "vom Kinzigtal",
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8544-vom-kinzigtal/"
   },
   {
     "id": "adrk-2026-03-17-DE-93426-136714",
@@ -3312,10 +3388,10 @@
     "lat": 49.1953,
     "lng": 12.5163,
     "bundesland": "Bayern",
-    "breederId": "br-DE-93426-chamerland",
-    "breederName": "vom Chamer Land",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2593-vom-chamer-land",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8879-vom-chamer-land/"
+    "breederId": "br-DE-85368-vilstalerland",
+    "breederName": "vom Vilstaler Land",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/800-vom-vilstaler-land",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8809-vom-vilstaler-land/"
   },
   {
     "id": "adrk-2026-02-23-DE-15749-138138",
@@ -3452,10 +3528,10 @@
     "lat": 50.9797,
     "lng": 12.345,
     "bundesland": "Thüringen",
-    "breederId": "br-DE-04617-hauszschammer",
-    "breederName": "vom Haus Zschammer",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/624-vom-haus-zschammer",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8442-vom-haus-zschammer/"
+    "breederId": "br-DE-06628-hausrosenberger",
+    "breederName": "vom Haus Rosenberger",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/622-vom-haus-rosenberger",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-03-01-DE-69483-136995",
@@ -3514,7 +3590,11 @@
     "plz": "38801",
     "ort": "Halberstadt",
     "kontaktId": "51913",
-    "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026"
+    "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
+    "breederId": "br-DE-38820-kleinenloewen",
+    "breederName": "vom Kleinen Löwen",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/666-vom-kleinen-loewen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12962-vom-kleinen-loewen/"
   },
   {
     "id": "adrk-2026-03-06-DE-47443-123912",
@@ -3581,10 +3661,10 @@
     "lat": 49.7512,
     "lng": 11.5395,
     "bundesland": "Bayern",
-    "breederId": "br-DE-91257-kruzifix",
-    "breederName": "vom Kruzifix",
-    "adrkUrl": null,
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/234941-vom-kruzifix/"
+    "breederId": "br-DE-96476-steineiche",
+    "breederName": "von der Steineiche",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/774-von-der-steineiche",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8295-von-der-steineiche/"
   },
   {
     "id": "adrk-2026-03-02-DE-01877-138084",
@@ -3743,7 +3823,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.7333,
     "lng": 11.4333,
-    "bundesland": "Sachsen-Anhalt"
+    "bundesland": "Sachsen-Anhalt",
+    "breederId": "br-DE-16259-goldquelle",
+    "breederName": "von der Goldquelle",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/605-von-der-goldquelle",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7764-von-der-goldquelle/"
   },
   {
     "id": "adrk-2026-04-01-DE-16727-134226",
@@ -3775,10 +3859,10 @@
     "lat": 52.5833,
     "lng": 13.3167,
     "bundesland": "Brandenburg",
-    "breederId": "br-DE-16727-grauenritter",
-    "breederName": "vom grauen Ritter",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3375-woy-vom-grauen-ritter",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/99196-vom-grauen-ritter/"
+    "breederId": "br-DE-38820-kleinenloewen",
+    "breederName": "vom Kleinen Löwen",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/666-vom-kleinen-loewen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12962-vom-kleinen-loewen/"
   },
   {
     "id": "adrk-2026-04-10-DE-65558-136065",
@@ -3840,7 +3924,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.7333,
     "lng": 6.3,
-    "bundesland": "Nordrhein-Westfalen"
+    "bundesland": "Nordrhein-Westfalen",
+    "breederId": "br-DE-96476-steineiche",
+    "breederName": "von der Steineiche",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/774-von-der-steineiche",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8295-von-der-steineiche/"
   },
   {
     "id": "adrk-2026-04-15-DE-74858-137624",
@@ -4002,10 +4090,10 @@
     "lat": 52.1977,
     "lng": 8.3389,
     "bundesland": "Niedersachsen",
-    "breederId": "br-DE-49324-mellerberg",
-    "breederName": "vom Meller Berg",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/695-vom-meller-berg",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8556-vom-meller-berg/"
+    "breederId": "br-DE-19089-amtsbach",
+    "breederName": "vom Amtsbach",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/519-vom-amtsbach",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-04-02-DE-96515-133192",
@@ -4102,7 +4190,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 53.597,
     "lng": 7.6454,
-    "bundesland": "Niedersachsen"
+    "bundesland": "Niedersachsen",
+    "breederId": "br-DE-47608-eisernenkreuz",
+    "breederName": "vom Eisernen Kreuz",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/572-vom-eisernen-kreuz",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-03-18-DE-66892-133391",
@@ -4133,7 +4225,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 49.3833,
     "lng": 7.4333,
-    "bundesland": "Rheinland-Pfalz"
+    "bundesland": "Rheinland-Pfalz",
+    "breederId": "br-DE-67705-felsenschlucht",
+    "breederName": "von der Felsenschlucht",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2695-von-der-felsenschlucht",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12360-von-der-felsenschlucht/"
   },
   {
     "id": "adrk-2026-04-18-DE-44892-138084",
@@ -4231,10 +4327,10 @@
     "lat": 5913,
     "lng": 51.5161,
     "bundesland": "Nordrhein-Westfalen",
-    "breederId": "br-DE-44357-emsinghof",
-    "breederName": "vom Emsinghof",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3297-vom-emsinghof",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/22682-vom-emsinghof/"
+    "breederId": "br-DE-50767-altentroll",
+    "breederName": "vom Alten Troll",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/516-vom-alten-troll",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-03-29-DE-74172-140236",
@@ -4433,10 +4529,10 @@
     "lat": 49.2833,
     "lng": 7.6667,
     "bundesland": "Rheinland-Pfalz",
-    "breederId": "br-DE-67714-arotti",
-    "breederName": "A Rotti",
-    "adrkUrl": null,
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/200353-a-rotti/"
+    "breederId": "br-DE-66953-arius",
+    "breederName": "vom Arius",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2536-vom-arius",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8877-vom-arius/"
   },
   {
     "id": "adrk-2026-04-12-DE-91238-138312",
@@ -4537,7 +4633,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 50.4333,
     "lng": 12.3167,
-    "bundesland": "Sachsen"
+    "bundesland": "Sachsen",
+    "breederId": "br-DE-06449-findberg",
+    "breederName": "vom Findberg",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/588-vom-findberg",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-04-08-DE-67435-138518",
@@ -4604,10 +4704,10 @@
     "lat": 52.058,
     "lng": 11.4254,
     "bundesland": "Sachsen-Anhalt",
-    "breederId": "br-DE-39164-belgiantigers",
-    "breederName": "Belgian Tigers",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3225-belgian-tigers",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7583-belgian-tigers/"
+    "breederId": "br-DE-49163-lakotacamp",
+    "breederName": "vom Lakotacamp",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2572-vom-lakotacamp",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-03-29-DE-13059-136430",
@@ -4708,7 +4808,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 53.597,
     "lng": 7.6454,
-    "bundesland": "Niedersachsen"
+    "bundesland": "Niedersachsen",
+    "breederId": "br-DE-47608-eisernenkreuz",
+    "breederName": "vom Eisernen Kreuz",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/572-vom-eisernen-kreuz",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-03-22-DE-40670-131281",
@@ -4809,7 +4913,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 50.1333,
     "lng": 11.25,
-    "bundesland": "Bayern"
+    "bundesland": "Bayern",
+    "breederId": "br-DE-96476-steineiche",
+    "breederName": "von der Steineiche",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/774-von-der-steineiche",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8295-von-der-steineiche/"
   },
   {
     "id": "adrk-2026-03-31-DE-49740-133358",
@@ -4903,10 +5011,10 @@
     "lat": 52.85,
     "lng": 12.7667,
     "bundesland": "Brandenburg",
-    "breederId": "br-DE-16833-ebereschengarten",
-    "breederName": "vom Ebereschengarten",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2608-ebereschengarten",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8880-vom-ebereschengarten/"
+    "breederId": "br-DE-27777-leuchtturm",
+    "breederName": "vom Leuchtturm",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/685-vom-leuchtturm",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-04-10-DE-17358-138312",
@@ -5077,7 +5185,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 49.35,
     "lng": 7.5833,
-    "bundesland": "Rheinland-Pfalz"
+    "bundesland": "Rheinland-Pfalz",
+    "breederId": "br-DE-63543-pulvermuehle",
+    "breederName": "von der Pulvermühle",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/725-von-der-pulvermuehle",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-05-13-DE-06905-138312",
@@ -5139,7 +5251,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.4542,
     "lng": 6.6679,
-    "bundesland": "Nordrhein-Westfalen"
+    "bundesland": "Nordrhein-Westfalen",
+    "breederId": "br-DE-47803-willicherwappen",
+    "breederName": "vom Willicher Wappen",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/813-vom-willicher-wappen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/9384-vom-willicher-wappen/"
   },
   {
     "id": "adrk-2026-05-05-DE-88639-114481",
@@ -5237,10 +5353,10 @@
     "lat": 51.3,
     "lng": 11.8,
     "bundesland": "Sachsen-Anhalt",
-    "breederId": "br-DE-06249-scherauerhof",
-    "breederName": "vom Scherauer Hof",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3453-vom-scherauer-hof",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/198192-vom-scherauer-hof/"
+    "breederId": "br-DE-91238-scherau",
+    "breederName": "von der Scherau",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/744-von-der-scherau",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-05-15-DE-16348-132443",
@@ -5306,7 +5422,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 50.6667,
     "lng": 11.75,
-    "bundesland": "Thüringen"
+    "bundesland": "Thüringen",
+    "breederId": "br-DE-08058-crossenerranch",
+    "breederName": "von der Crossener Ranch",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/563-von-der-crossener-ranch",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-05-10-DE-17159-136537",
@@ -5338,10 +5458,10 @@
     "lat": 53.8667,
     "lng": 12.8167,
     "bundesland": "Mecklenburg-Vorpommern",
-    "breederId": "br-DE-17159-sirius",
-    "breederName": "vom Sirius",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/765-vom-sirius",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12866-vom-sirius/"
+    "breederId": "br-DE-16348-bogenheide",
+    "breederName": "von der Bogenheide",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/547-von-der-bogenheide",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/4958-von-der-bogenheide/"
   },
   {
     "id": "adrk-2026-06-19-DE-26427-129844",
@@ -5372,7 +5492,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 53.597,
     "lng": 7.6454,
-    "bundesland": "Niedersachsen"
+    "bundesland": "Niedersachsen",
+    "breederId": "br-DE-35789-weiltal",
+    "breederName": "vom Weiltal",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3357-vom-weiltal",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-06-10-DE-35789-132379",
@@ -5435,7 +5559,11 @@
     "plz": "98694",
     "ort": "Ilmenau",
     "kontaktId": "52264",
-    "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026"
+    "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
+    "breederId": "br-DE-19089-amtsbach",
+    "breederName": "vom Amtsbach",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/519-vom-amtsbach",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-06-24-DE-08058-140857",
@@ -5537,10 +5665,10 @@
     "lat": 52.4336,
     "lng": 10.5865,
     "bundesland": "Niedersachsen",
-    "breederId": "br-DE-38550-lesharo",
-    "breederName": "von Lesharo",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/684-von-lesharo",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6286-von-lesharo/"
+    "breederId": "br-DE-49824-oberhausenernord",
+    "breederName": "vom Oberhausener Norden",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/715-vom-oberhausener-norden",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-06-10-DE-56237-ÖHZB ROTT 7155",
@@ -5734,7 +5862,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 49.2739,
     "lng": 8.4717,
-    "bundesland": "Baden-Württemberg"
+    "bundesland": "Baden-Württemberg",
+    "breederId": "br-DE-41468-rheinfaehre",
+    "breederName": "von der Rheinfähre",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/736-von-der-rheinfaehre",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/4125-von-der-rheinfaehre/"
   },
   {
     "id": "adrk-2026-05-27-DE-69483-140121",
@@ -5831,7 +5963,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.1673,
     "lng": 12.2528,
-    "bundesland": "Sachsen"
+    "bundesland": "Sachsen",
+    "breederId": "br-DE-96476-steineiche",
+    "breederName": "von der Steineiche",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/774-von-der-steineiche",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8295-von-der-steineiche/"
   },
   {
     "id": "adrk-2026-06-22-DE-06493-135379",
@@ -5863,10 +5999,10 @@
     "lat": 51.6563,
     "lng": 11.1621,
     "bundesland": "Sachsen-Anhalt",
-    "breederId": "br-DE-06493-wachberg",
-    "breederName": "vom Wachberg",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/802-vom-wachberg",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8810-vom-wachberg/"
+    "breederId": "br-DE-27801-hauseanin",
+    "breederName": "vom Hause Anin",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/625-vom-hause-anin-2",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-05-26-DE-76661-136065",
@@ -5932,7 +6068,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 54.3791,
     "lng": 13.6742,
-    "bundesland": "Mecklenburg-Vorpommern"
+    "bundesland": "Mecklenburg-Vorpommern",
+    "breederId": "br-DE-17358-haushildebrandt",
+    "breederName": "vom Haus Hildebrandt",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/617-vom-haus-hildebrandt",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8439-vom-haus-hildebrandt/"
   },
   {
     "id": "adrk-2026-06-14-DE-07819-140857",
@@ -5963,7 +6103,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 50.7389,
     "lng": 11.8323,
-    "bundesland": "Thüringen"
+    "bundesland": "Thüringen",
+    "breederId": "br-DE-08058-crossenerranch",
+    "breederName": "von der Crossener Ranch",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/563-von-der-crossener-ranch",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-06-22-DE-78588-139777",
@@ -5994,7 +6138,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 48.1,
     "lng": 8.7333,
-    "bundesland": "Baden-Württemberg"
+    "bundesland": "Baden-Württemberg",
+    "breederId": "br-DE-78664-drachenhoehle",
+    "breederName": "von der Drachenhöhle",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/568-von-der-drachenhoehle",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-05-28-DE-74172-137624",
@@ -6126,7 +6274,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 49.57,
     "lng": 8.8317,
-    "bundesland": "Hessen"
+    "bundesland": "Hessen",
+    "breederId": "br-DE-19089-amtsbach",
+    "breederName": "vom Amtsbach",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/519-vom-amtsbach",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-06-10-DE-26427-134175",
@@ -6157,7 +6309,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 53.597,
     "lng": 7.6454,
-    "bundesland": "Niedersachsen"
+    "bundesland": "Niedersachsen",
+    "breederId": "br-DE-35789-weiltal",
+    "breederName": "vom Weiltal",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3357-vom-weiltal",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-06-29-DE-66663-ROI 20/30882",
@@ -6290,9 +6446,9 @@
     "lat": 51.5,
     "lng": 12.8,
     "bundesland": "Sachsen",
-    "breederId": "br-DE-04862-hausekleemann",
-    "breederName": "vom Hause Kleemann",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3387-vom-hause-kleemann",
+    "breederId": "br-DE-54597-schmugglerwald",
+    "breederName": "vom Schmugglerwald",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3351-vom-schmugglerwald",
     "rottweilerDeUrl": null
   },
   {
@@ -6325,10 +6481,10 @@
     "lat": 48.1,
     "lng": 8.4333,
     "bundesland": "Baden-Württemberg",
-    "breederId": "br-DE-78087-uhustein",
-    "breederName": "vom Uhustein",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/795-vom-uhustein",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8807-vom-uhustein/"
+    "breederId": "br-DE-91257-kruzifix",
+    "breederName": "vom Kruzifix",
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/234941-vom-kruzifix/"
   },
   {
     "id": "adrk-2026-06-16-DE-27367-133314",
@@ -6360,10 +6516,10 @@
     "lat": 53.1333,
     "lng": 9.2167,
     "bundesland": "Niedersachsen",
-    "breederId": "br-DE-27367-schailohranch",
-    "breederName": "von der Schailoh-Ranch",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3444-von-der-schailoh-ranch",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/235452-von-der-schailoh-ranch/"
+    "breederId": "br-DE-47803-willicherwappen",
+    "breederName": "vom Willicher Wappen",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/813-vom-willicher-wappen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/9384-vom-willicher-wappen/"
   },
   {
     "id": "adrk-2026-06-16-DE-23626-139250",
@@ -6426,10 +6582,10 @@
     "lat": 53.6667,
     "lng": 14.0333,
     "bundesland": "Mecklenburg-Vorpommern",
-    "breederId": "br-DE-17358-haushildebrandt",
-    "breederName": "vom Haus Hildebrandt",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/617-vom-haus-hildebrandt",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8439-vom-haus-hildebrandt/"
+    "breederId": "br-DE-76661-hexenkiste",
+    "breederName": "aus der Hexenkiste",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3098-aus-der-hexenkiste",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-05-30-DE-40764-138312",
@@ -6461,10 +6617,10 @@
     "lat": 51.1102,
     "lng": 6.9604,
     "bundesland": "Nordrhein-Westfalen",
-    "breederId": "br-DE-40764-altenzollhaus",
-    "breederName": "vom alten Zollhaus",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3429-vom-alten-zollhaus",
-    "rottweilerDeUrl": null
+    "breederId": "br-DE-38820-kleinenloewen",
+    "breederName": "vom Kleinen Löwen",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/666-vom-kleinen-loewen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/12962-vom-kleinen-loewen/"
   },
   {
     "id": "adrk-2026-07-03-DE-04523-134226",
@@ -6495,7 +6651,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.1673,
     "lng": 12.2528,
-    "bundesland": "Sachsen"
+    "bundesland": "Sachsen",
+    "breederId": "br-DE-06628-hausrosenberger",
+    "breederName": "vom Haus Rosenberger",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/622-vom-haus-rosenberger",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-07-06-DE-26197-139097",
@@ -6798,7 +6958,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 49.2739,
     "lng": 8.4717,
-    "bundesland": "Baden-Württemberg"
+    "bundesland": "Baden-Württemberg",
+    "breederId": "br-DE-76448-bickesheim",
+    "breederName": "von Bickesheim",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/533-von-bickesheim",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-07-14-DE-18334-136430",
@@ -6927,10 +7091,10 @@
     "lat": 50.809,
     "lng": 12.3461,
     "bundesland": "Sachsen",
-    "breederId": "br-DE-08451-paradiesgrund",
-    "breederName": "vom Paradiesgrund",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/721-vom-paradiesgrund",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8619-vom-paradiesgrund/"
+    "breederId": "br-DE-87764-schwarzengrat",
+    "breederName": "vom Schwarzen Grat",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/756-vom-schwarzen-grat",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8699-vom-schwarzen-grat/"
   },
   {
     "id": "adrk-2026-07-25-DE-79336-134402",
@@ -7031,7 +7195,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 50.6752,
     "lng": 12.4708,
-    "bundesland": "Sachsen"
+    "bundesland": "Sachsen",
+    "breederId": "br-DE-12623-hausehegel",
+    "breederName": "vom Hause Hegel",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/632-vom-hause-hegel",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/7434-vom-hause-hegel/"
   },
   {
     "id": "adrk-2026-07-10-DE-72587-132436",
@@ -7062,7 +7230,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 48.4962,
     "lng": 9.5148,
-    "bundesland": "Baden-Württemberg"
+    "bundesland": "Baden-Württemberg",
+    "breederId": "br-DE-73479-denellwangerberg",
+    "breederName": "von den Ellwanger Bergen",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/578-von-den-ellwanger-bergen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/3645-von-den-ellwanger-bergen/"
   },
   {
     "id": "adrk-2026-07-12-DE-56237-132436",
@@ -7093,7 +7265,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 50.4667,
     "lng": 7.65,
-    "bundesland": "Rheinland-Pfalz"
+    "bundesland": "Rheinland-Pfalz",
+    "breederId": "br-DE-88045-hauseneubrand",
+    "breederName": "vom Hause Neubrand",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/635-vom-hause-neubrand",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-07-12-DE-04575-138312",
@@ -7124,7 +7300,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.1667,
     "lng": 12.4333,
-    "bundesland": "Sachsen"
+    "bundesland": "Sachsen",
+    "breederId": "br-DE-04159-wahrenereck",
+    "breederName": "vom Wahrener Eck",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/803-vom-wahrener-eck",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6331-vom-wahrener-eck/"
   },
   {
     "id": "adrk-2026-07-29-DE-75248-140857",
@@ -7191,9 +7371,9 @@
     "lat": 49.4701,
     "lng": 11.1971,
     "bundesland": "Bayern",
-    "breederId": "br-DE-90571-schwaigerwappen",
-    "breederName": "vom Schwaiger Wappen",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/754-vom-schwaiger-wappen",
+    "breederId": "br-DE-06628-hausrosenberger",
+    "breederName": "vom Haus Rosenberger",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/622-vom-haus-rosenberger",
     "rottweilerDeUrl": null
   },
   {
@@ -7261,10 +7441,10 @@
     "lat": 48.1667,
     "lng": 7.65,
     "bundesland": "Baden-Württemberg",
-    "breederId": "br-DE-79369-wyhlernaescht",
-    "breederName": "vom Wyhler Näscht",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3107-vom-wyhler-naescht",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/2378-vom-wyhler-naescht/"
+    "breederId": "br-DE-79689-wiesental",
+    "breederName": "vom Wiesental",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3270-vom-wiesental",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/23374-vom-wiesental/"
   },
   {
     "id": "adrk-2026-08-20-DE-74172-138084",
@@ -7326,7 +7506,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 50.0167,
     "lng": 7.3,
-    "bundesland": "Rheinland-Pfalz"
+    "bundesland": "Rheinland-Pfalz",
+    "breederId": "br-DE-35789-weiltal",
+    "breederName": "vom Weiltal",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3357-vom-weiltal",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-08-11-DE-95119-140820",
@@ -7490,10 +7674,10 @@
     "lat": 51.1102,
     "lng": 6.9604,
     "bundesland": "Nordrhein-Westfalen",
-    "breederId": "br-DE-40764-altenzollhaus",
-    "breederName": "vom alten Zollhaus",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3429-vom-alten-zollhaus",
-    "rottweilerDeUrl": null
+    "breederId": "br-DE-47803-willicherwappen",
+    "breederName": "vom Willicher Wappen",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/813-vom-willicher-wappen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/9384-vom-willicher-wappen/"
   },
   {
     "id": "adrk-2026-08-07-DE-23730-137749",
@@ -7524,7 +7708,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 54.1333,
     "lng": 10.8333,
-    "bundesland": "Schleswig-Holstein"
+    "bundesland": "Schleswig-Holstein",
+    "breederId": "br-DE-49824-oberhausenernord",
+    "breederName": "vom Oberhausener Norden",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/715-vom-oberhausener-norden",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-08-02-DE-16259-137514",
@@ -7625,7 +7813,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 54.3791,
     "lng": 13.6742,
-    "bundesland": "Mecklenburg-Vorpommern"
+    "bundesland": "Mecklenburg-Vorpommern",
+    "breederId": "br-DE-17358-haushildebrandt",
+    "breederName": "vom Haus Hildebrandt",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/617-vom-haus-hildebrandt",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8439-vom-haus-hildebrandt/"
   },
   {
     "id": "adrk-2026-07-26-DE-47804-138968",
@@ -7656,7 +7848,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 5114,
     "lng": 51.3037,
-    "bundesland": "Nordrhein-Westfalen"
+    "bundesland": "Nordrhein-Westfalen",
+    "breederId": "br-DE-47803-willicherwappen",
+    "breederName": "vom Willicher Wappen",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/813-vom-willicher-wappen",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/9384-vom-willicher-wappen/"
   },
   {
     "id": "adrk-2026-07-31-DE-23626-139250",
@@ -7750,10 +7946,10 @@
     "lat": 5911,
     "lng": 51.4285,
     "bundesland": "Nordrhein-Westfalen",
-    "breederId": "br-DE-44797-ruhrpott",
-    "breederName": "vom Ruhrpott",
-    "adrkUrl": null,
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/235451-rottweiler-ruhrpott/"
+    "breederId": "br-DE-66953-arius",
+    "breederName": "vom Arius",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2536-vom-arius",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8877-vom-arius/"
   },
   {
     "id": "adrk-2026-08-26-DE-73479-133192",
@@ -7820,10 +8016,10 @@
     "lat": 5913,
     "lng": 51.5161,
     "bundesland": "Nordrhein-Westfalen",
-    "breederId": "br-DE-44357-emsinghof",
-    "breederName": "vom Emsinghof",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3297-vom-emsinghof",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/22682-vom-emsinghof/"
+    "breederId": "br-DE-50767-altentroll",
+    "breederName": "vom Alten Troll",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/516-vom-alten-troll",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-09-10-DE-26427-132007",
@@ -7854,7 +8050,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 53.597,
     "lng": 7.6454,
-    "bundesland": "Niedersachsen"
+    "bundesland": "Niedersachsen",
+    "breederId": "br-DE-47608-eisernenkreuz",
+    "breederName": "vom Eisernen Kreuz",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/572-vom-eisernen-kreuz",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-09-12-DE-32312-134327",
@@ -8017,7 +8217,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 48.1,
     "lng": 8.7333,
-    "bundesland": "Baden-Württemberg"
+    "bundesland": "Baden-Württemberg",
+    "breederId": "br-DE-78664-drachenhoehle",
+    "breederName": "von der Drachenhöhle",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/568-von-der-drachenhoehle",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-09-11-DE-08132-134396",
@@ -8049,10 +8253,10 @@
     "lat": 50.7499,
     "lng": 12.5742,
     "bundesland": "Sachsen",
-    "breederId": "br-DE-08132-stniclas",
-    "breederName": "von St. Niclas",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/777-von-st-niclas",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8702-von-st-niclas/"
+    "breederId": "br-DE-08058-crossenerranch",
+    "breederName": "von der Crossener Ranch",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/563-von-der-crossener-ranch",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-09-02-DE-14943-135437",
@@ -8118,7 +8322,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 51.7376,
     "lng": 7.0067,
-    "bundesland": "Nordrhein-Westfalen"
+    "bundesland": "Nordrhein-Westfalen",
+    "breederId": "br-DE-44892-galgenfeld",
+    "breederName": "vom Galgenfeld",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/597-vom-galgenfeld",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/4744-vom-galgenfeld/"
   },
   {
     "id": "adrk-2026-08-26-DE-88045-141051",
@@ -8325,10 +8533,10 @@
     "lat": 49.2833,
     "lng": 7.6667,
     "bundesland": "Rheinland-Pfalz",
-    "breederId": "br-DE-67714-arotti",
-    "breederName": "A Rotti",
-    "adrkUrl": null,
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/200353-a-rotti/"
+    "breederId": "br-DE-47447-hausekamp",
+    "breederName": "vom Hause Kamp",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/633-vom-hause-kamp",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-09-16-DE-01877-133192",
@@ -8461,10 +8669,10 @@
     "lat": 7314,
     "lng": 49.489,
     "bundesland": "Rheinland-Pfalz",
-    "breederId": "br-DE-67071-kreuzgraben",
-    "breederName": "vom Kreuzgraben",
-    "adrkUrl": null,
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/98250-vom-kreuzgraben/"
+    "breederId": "br-DE-68794-kronenberg",
+    "breederName": "vom Kronenberg",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/676-vom-kronenberg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/3964-vom-kronenberg/"
   },
   {
     "id": "adrk-2026-09-08-DE-07806-132436",
@@ -8495,7 +8703,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 50.6667,
     "lng": 11.75,
-    "bundesland": "Thüringen"
+    "bundesland": "Thüringen",
+    "breederId": "br-DE-08058-crossenerranch",
+    "breederName": "von der Crossener Ranch",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/563-von-der-crossener-ranch",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-09-07-DE-76661-135437",
@@ -8728,7 +8940,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 49.35,
     "lng": 7.5833,
-    "bundesland": "Rheinland-Pfalz"
+    "bundesland": "Rheinland-Pfalz",
+    "breederId": "br-DE-63543-pulvermuehle",
+    "breederName": "von der Pulvermühle",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/725-von-der-pulvermuehle",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-10-17-DE-86574-ÖHZB ROTT 7155",
@@ -8759,7 +8975,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 48.5167,
     "lng": 11.0333,
-    "bundesland": "Bayern"
+    "bundesland": "Bayern",
+    "breederId": "br-DE-89415-schlossmuehle",
+    "breederName": "von der Schlossmühle",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/748-von-der-schlossmuehle",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/20327-von-der-schlossmuehle/"
   },
   {
     "id": "adrk-2026-10-16-DE-74599-140236",
@@ -8953,7 +9173,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 49.3569,
     "lng": 8.9869,
-    "bundesland": "Baden-Württemberg"
+    "bundesland": "Baden-Württemberg",
+    "breederId": "br-DE-67363-koenigsforst",
+    "breederName": "vom Königsforst",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/669-vom-koenigsforst",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/5442-vom-koenigsforst/"
   },
   {
     "id": "adrk-2026-11-18-DE-88045-134714",
@@ -9055,9 +9279,9 @@
     "lat": 47.6544,
     "lng": 9.4726,
     "bundesland": "Baden-Württemberg",
-    "breederId": "br-DE-88045-hauseneubrand",
-    "breederName": "vom Hause Neubrand",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/635-vom-hause-neubrand",
+    "breederId": "br-DE-35789-weiltal",
+    "breederName": "vom Weiltal",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3357-vom-weiltal",
     "rottweilerDeUrl": null
   },
   {
@@ -9151,7 +9375,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 52.5333,
     "lng": 8.35,
-    "bundesland": "Niedersachsen"
+    "bundesland": "Niedersachsen",
+    "breederId": "br-DE-47608-eisernenkreuz",
+    "breederName": "vom Eisernen Kreuz",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/572-vom-eisernen-kreuz",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-11-15-DE-68794-132436",
@@ -9182,7 +9410,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 49.2739,
     "lng": 8.4717,
-    "bundesland": "Baden-Württemberg"
+    "bundesland": "Baden-Württemberg",
+    "breederId": "br-DE-41468-rheinfaehre",
+    "breederName": "von der Rheinfähre",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/736-von-der-rheinfaehre",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/4125-von-der-rheinfaehre/"
   },
   {
     "id": "adrk-2026-11-17-DE-72582-ÖHZB ROTT 7067",
@@ -9214,10 +9446,10 @@
     "lat": 48.5247,
     "lng": 9.4623,
     "bundesland": "Baden-Württemberg",
-    "breederId": "br-DE-72582-schreckenfels",
-    "breederName": "vom Schreckenfels",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/3378-vom-schreckenfels",
-    "rottweilerDeUrl": null
+    "breederId": "br-DE-78056-tuernleberg",
+    "breederName": "vom Türnleberg",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/794-vom-tuernleberg",
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8806-vom-tuernleberg/"
   },
   {
     "id": "adrk-2026-11-07-DE-90571-140857",
@@ -9249,9 +9481,9 @@
     "lat": 49.4701,
     "lng": 11.1971,
     "bundesland": "Bayern",
-    "breederId": "br-DE-90571-schwaigerwappen",
-    "breederName": "vom Schwaiger Wappen",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/754-vom-schwaiger-wappen",
+    "breederId": "br-DE-08058-crossenerranch",
+    "breederName": "von der Crossener Ranch",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/563-von-der-crossener-ranch",
     "rottweilerDeUrl": null
   },
   {
@@ -9350,10 +9582,10 @@
     "lat": 53.7293,
     "lng": 9.9128,
     "bundesland": "Schleswig-Holstein",
-    "breederId": "br-DE-25451-tanneneck",
-    "breederName": "vom Tanneneck",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/783-vom-tanneneck",
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8705-vom-tanneneck/"
+    "breederId": "br-DE-47608-eisernenkreuz",
+    "breederName": "vom Eisernen Kreuz",
+    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/572-vom-eisernen-kreuz",
+    "rottweilerDeUrl": null
   },
   {
     "id": "adrk-2026-11-10-DE-26831-139893",
