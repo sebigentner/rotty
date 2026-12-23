@@ -8,7 +8,7 @@ const state = {
   favorites: new Set(JSON.parse(localStorage.getItem('rotty_favs') || '[]')),
   notes: JSON.parse(localStorage.getItem('rotty_notes') || '{}'),
   selectedTags: new Set(),
-  collapsedTagCats: new Set(JSON.parse(localStorage.getItem('rotty_collapsed_cats') || '[]')),
+  visibleTagCats: new Set(JSON.parse(localStorage.getItem('rotty_visible_tag_cats') || '["health","sport","title","other"]')),
   activeTab: 'litters',
   currentContactContext: null
 };
@@ -194,26 +194,26 @@ function annotateAbbr(rawText = '') {
 function getTagMeta(token) {
   if (/^(HD|ED)-Frei$/i.test(token) || /^JLPP-N\/N/i.test(token)) {
     const title = TOOLTIP_RULES.find(([r]) => r.test(token))?.[1] || 'Gesundheitswert: frei / unbedenklich';
-    return { cls: 'tag-bubble--ok', title };
+    return { cat: 'health', cls: 'tag-bubble--ok', title };
   }
   if (/^(HD|ED)\s*\+\/-/i.test(token) || /^JLPP-N\/m/i.test(token)) {
     const title = TOOLTIP_RULES.find(([r]) => r.test(token))?.[1] || 'Übergangsform / Anlageträger';
-    return { cls: 'tag-bubble--warn', title };
+    return { cat: 'health', cls: 'tag-bubble--warn', title };
   }
   if (/^(IPO\/IGP|FH\/IFH|BH|AD\/IAD|ZTP)/i.test(token)) {
     const title = TOOLTIP_RULES.find(([r]) => r.test(token))?.[1] || 'Ausbildungs- / Leistungsprüfung';
-    return { cls: 'tag-bubble--sport', title };
+    return { cat: 'sport', cls: 'tag-bubble--sport', title };
   }
   if (/Gek\.b\.|CH\b|KS|BS|WS|WJS|KJS|LDM|VDH-ES|GW/i.test(token)) {
     const title = /Gek\.b\./i.test(token)
       ? 'Gekört bis (höchste ADRK-Zuchtzulassung)'
       : 'Schau- / Sieger- / Championtitel';
-    return { cls: 'tag-bubble--title', title };
+    return { cat: 'title', cls: 'tag-bubble--title', title };
   }
   if (/^ADRK/i.test(token)) {
-    return { cls: '', title: 'ADRK-Registrierungs- / Zuchtbuchnummer' };
+    return { cat: 'other', cls: '', title: 'ADRK-Registrierungs- / Zuchtbuchnummer' };
   }
-  return { cls: '', title: '' };
+  return { cat: 'other', cls: '', title: '' };
 }
 
 function renderHealthBubbles(hd, ed, details = '') {
@@ -224,11 +224,16 @@ function renderHealthBubbles(hd, ed, details = '') {
   const regex = /(?:HD|ED)-(?:Frei|\+\/-)|(?:HD|ED)\s+\+\/-|(?:IPO\/IGP|FH\/IFH)\s+[I1-3]+|JLPP-N\/[Nm](?:\(\*\))?|AD\/IAD|ADRK\s+\d+|Gek\.b\.[0-9.]+|\S+/gi;
   const tokens = combined.match(regex) || [];
 
-  return `<div class="tag-bubbles">${tokens.map(tok => {
-    const { cls, title } = getTagMeta(tok);
-    const tipAttr = title ? ` data-tip="${escapeHtml(title)}" aria-label="${escapeHtml(title)}" tabindex="0"` : '';
-    return `<span class="tag-bubble ${cls}"${tipAttr}>${escapeHtml(tok)}</span>`;
-  }).join('')}</div>`;
+  const visibleHtml = tokens
+    .map(tok => ({ tok, ...getTagMeta(tok) }))
+    .filter(item => state.visibleTagCats.has(item.cat))
+    .map(({ tok, cls, title }) => {
+      const tipAttr = title ? ` data-tip="${escapeHtml(title)}" aria-label="${escapeHtml(title)}" tabindex="0"` : '';
+      return `<span class="tag-bubble ${cls}"${tipAttr}>${escapeHtml(tok)}</span>`;
+    })
+    .join('');
+
+  return visibleHtml ? `<div class="tag-bubbles">${visibleHtml}</div>` : '';
 }
 
 function renderGlossary() {
@@ -281,40 +286,33 @@ function renderTagFilters() {
   if (countBadge) countBadge.textContent = state.selectedTags.size;
   if (!container) return;
 
-  container.innerHTML = TAG_FILTER_GROUPS.map(g => {
-    const isOpen = !state.collapsedTagCats.has(g.cat);
-    const activeInCat = g.tags.filter(t => state.selectedTags.has(t.id)).length;
-    return `
-      <details class="tag-cat-details" data-cat="${escapeHtml(g.cat)}" ${isOpen ? 'open' : ''}>
-        <summary class="tag-filter-cat">
-          <span>${escapeHtml(g.cat)}${activeInCat ? ` (${activeInCat})` : ''}</span>
-        </summary>
-        <div class="tag-filter-group">
-          ${g.tags.map(tag => `
-            <button type="button" class="tag-filter-btn ${g.cls} ${state.selectedTags.has(tag.id) ? 'is-active' : ''}" data-tag-id="${tag.id}">
-              ${escapeHtml(tag.label)}
-            </button>
-          `).join('')}
-        </div>
-      </details>
-    `;
-  }).join('');
-
-  container.querySelectorAll('.tag-cat-details').forEach(det => {
-    det.addEventListener('toggle', () => {
-      const cat = det.dataset.cat;
-      if (det.open) state.collapsedTagCats.delete(cat);
-      else state.collapsedTagCats.add(cat);
-      localStorage.setItem('rotty_collapsed_cats', JSON.stringify([...state.collapsedTagCats]));
-    });
-  });
+  container.innerHTML = TAG_FILTER_GROUPS.map(g => `
+    <div class="tag-filter-group">
+      <span class="tag-filter-cat">${escapeHtml(g.cat)}</span>
+      ${g.tags.map(tag => `
+        <button type="button" class="tag-filter-btn ${g.cls} ${state.selectedTags.has(tag.id) ? 'is-active' : ''}" data-tag-id="${tag.id}">
+          ${escapeHtml(tag.label)}
+        </button>
+      `).join('')}
+    </div>
+  `).join('');
 
   container.querySelectorAll('.tag-filter-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const id = btn.dataset.tagId;
       if (state.selectedTags.has(id)) state.selectedTags.delete(id);
       else state.selectedTags.add(id);
-      renderTagFilters();
+      document.querySelectorAll('.js-cat-vis').forEach(chk => {
+  chk.checked = state.visibleTagCats.has(chk.value);
+  chk.addEventListener('change', () => {
+    if (chk.checked) state.visibleTagCats.add(chk.value);
+    else state.visibleTagCats.delete(chk.value);
+    localStorage.setItem('rotty_visible_tag_cats', JSON.stringify([...state.visibleTagCats]));
+    render();
+  });
+});
+
+renderTagFilters();
       render();
     });
   });
@@ -1051,7 +1049,17 @@ els.btnReset.addEventListener('click', () => {
   els.chkOnlyAdrk.checked = false;
   els.chkOnlyFavs.checked = false;
   state.selectedTags.clear();
-  renderTagFilters();
+  document.querySelectorAll('.js-cat-vis').forEach(chk => {
+  chk.checked = state.visibleTagCats.has(chk.value);
+  chk.addEventListener('change', () => {
+    if (chk.checked) state.visibleTagCats.add(chk.value);
+    else state.visibleTagCats.delete(chk.value);
+    localStorage.setItem('rotty_visible_tag_cats', JSON.stringify([...state.visibleTagCats]));
+    render();
+  });
+});
+
+renderTagFilters();
   if (els.selectTimeframe) els.selectTimeframe.value = 'upcoming';
   if (els.customDates) els.customDates.hidden = true;
   applyPreset('upcoming');
@@ -1201,6 +1209,16 @@ function detectUserLocationOnLoad() {
     { enableHighAccuracy: false, timeout: 6000, maximumAge: 600000 }
   );
 }
+
+document.querySelectorAll('.js-cat-vis').forEach(chk => {
+  chk.checked = state.visibleTagCats.has(chk.value);
+  chk.addEventListener('change', () => {
+    if (chk.checked) state.visibleTagCats.add(chk.value);
+    else state.visibleTagCats.delete(chk.value);
+    localStorage.setItem('rotty_visible_tag_cats', JSON.stringify([...state.visibleTagCats]));
+    render();
+  });
+});
 
 renderTagFilters();
 loadInquiryProfile();
