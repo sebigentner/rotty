@@ -328,11 +328,7 @@ function getLitterTagText(l) {
 
 function rottyFavSvg() {
   return `<svg class="rotty-fav-ico" viewBox="0 0 24 24" aria-hidden="true">
-    <path class="rf-ears" d="M5 7L2 13c-.4 1.3.8 2.4 2 1.8L7 12M19 7l3 6c.4 1.3-.8 2.4-2 1.8L17 12"/>
-    <circle class="rf-head" cx="12" cy="12" r="7"/>
-    <circle class="rf-tan" cx="9.2" cy="9.4" r="1"/>
-    <circle class="rf-tan" cx="14.8" cy="9.4" r="1"/>
-    <path class="rf-heart" d="M12 16.6s-2.6-1.7-2.6-3.1c0-.8.6-1.3 1.3-1.3.5 0 1 .3 1.3.8.3-.5.8-.8 1.3-.8.7 0 1.3.5 1.3 1.3 0 1.4-2.6 3.1-2.6 3.1z"/>
+    <path class="rf-heart" d="M12 20.5s-7.5-4.7-7.5-10.2C4.5 7 7 4.5 10 4.5c1.7 0 3 .9 3.7 2 .7-1.1 2-2 3.7-2 3 0 5.5 2.5 5.5 5.8 0 5.5-7.5 10.2-7.5 10.2z" transform="translate(-1.7 0)"/>
   </svg>`;
 }
 
