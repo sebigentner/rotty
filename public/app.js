@@ -1269,6 +1269,21 @@ async function loadInitialData() {
     states.map(s => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join('');
 
   await restoreSearchPrefs();
+
+  const contactParam = new URLSearchParams(location.search).get('contact');
+  if (contactParam) {
+    const litter = state.litters.find(l => l.id === contactParam || l.breederId === contactParam) || null;
+    const breeder = state.breeders.find(b => b.id === contactParam || (litter && b.id === litter.breederId)) || (litter ? {
+      id: litter.breederId || litter.id,
+      name: litter.breederName || `ADRK-Züchter in ${litter.ort}`,
+      plz: litter.plz,
+      ort: litter.ort,
+      bundesland: litter.bundesland,
+      adrkUrl: litter.adrkUrl,
+      rottweilerDeUrl: litter.rottweilerDeUrl
+    } : null);
+    if (breeder) openContactDialog({ breeder, litter });
+  }
 }
 
 renderGlossary();
