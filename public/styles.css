@@ -556,6 +556,23 @@ input:not([type="range"]):user-invalid {
   font-weight: 700;
   font-size: 0.92rem;
   color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.sex-ico {
+  inline-size: 15px;
+  block-size: 15px;
+  flex-shrink: 0;
+}
+
+.sex-ico--m {
+  color: var(--blue);
+}
+
+.sex-ico--f {
+  color: #f472b6;
 }
 
 .pairing__health {

@@ -516,12 +516,18 @@ function renderLitters(litters) {
       <div class="pairing">
         <div class="pairing__dog">
           <div class="pairing__role">Rüde (${annotateAbbr('ZB')} ${escapeHtml(l.sire.zbNr || '–')})</div>
-          <div class="pairing__name">${escapeHtml(l.sire.name)}</div>
+          <div class="pairing__name">
+            <svg class="sex-ico sex-ico--m" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-label="Männlich" title="Rüde (männlich)"><circle cx="10" cy="14" r="5"/><path d="M19 5l-5.4 5.4"/><path d="M15 5h4v4"/></svg>
+            <span>${escapeHtml(l.sire.name)}</span>
+          </div>
           ${renderHealthBubbles(l.sire.hd, l.sire.ed, l.sire.details)}
         </div>
         <div class="pairing__dog">
           <div class="pairing__role">Hündin (${annotateAbbr('ZB')} ${escapeHtml(l.dam.zbNr || '–')})</div>
-          <div class="pairing__name">${escapeHtml(l.dam.name || 'Laut ADRK-Meldung')}</div>
+          <div class="pairing__name">
+            <svg class="sex-ico sex-ico--f" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-label="Weiblich" title="Hündin (weiblich)"><circle cx="12" cy="9" r="5"/><path d="M12 14v7"/><path d="M9 18h6"/></svg>
+            <span>${escapeHtml(l.dam.name || 'Laut ADRK-Meldung')}</span>
+          </div>
           ${renderHealthBubbles(l.dam.hd, l.dam.ed, l.dam.details)}
         </div>
       </div>
