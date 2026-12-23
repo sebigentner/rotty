@@ -1495,3 +1495,15 @@ abbr.abbr-tip {
   border-color: rgba(224, 138, 46, 0.38);
   color: #f4b266;
 }
+
+.tag-bubble--clickable {
+  cursor: pointer;
+}
+
+.tag-bubble--clickable:hover {
+  border-color: var(--accent);
+}
+
+.tag-bubble--active {
+  box-shadow: 0 0 0 1px var(--accent);
+}

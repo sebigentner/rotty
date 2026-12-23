@@ -229,7 +229,11 @@ function renderHealthBubbles(hd, ed, details = '') {
     .filter(item => state.visibleTagCats.has(item.cat))
     .map(({ tok, cls, title }) => {
       const tipAttr = title ? ` data-tip="${escapeHtml(title)}" aria-label="${escapeHtml(title)}" tabindex="0"` : '';
-      return `<span class="tag-bubble ${cls}"${tipAttr}>${escapeHtml(tok)}</span>`;
+      const matchedFilter = TAG_FILTER_GROUPS.flatMap(g => g.tags).find(t => t.test(tok));
+      const filterAttr = matchedFilter ? ` data-filter-tag="${matchedFilter.id}"` : '';
+      const activeCls = matchedFilter && state.selectedTags.has(matchedFilter.id) ? ' tag-bubble--active' : '';
+      const clickCls = matchedFilter ? ' tag-bubble--clickable' : '';
+      return `<span class="tag-bubble ${cls}${clickCls}${activeCls}"${tipAttr}${filterAttr}>${escapeHtml(tok)}</span>`;
     })
     .join('');
 
@@ -1308,6 +1312,16 @@ document.addEventListener('pointerdown', e => {
   document.querySelectorAll('details.tag-filter-panel[open], details.more-filters[open]').forEach(det => {
     if (!det.contains(e.target)) det.open = false;
   });
+});
+
+document.addEventListener('click', e => {
+  const tagEl = e.target.closest('.tag-bubble[data-filter-tag]');
+  if (!tagEl) return;
+  const id = tagEl.dataset.filterTag;
+  if (state.selectedTags.has(id)) state.selectedTags.delete(id);
+  else state.selectedTags.add(id);
+  renderTagFilters();
+  render();
 });
 
 loadInquiryProfile();

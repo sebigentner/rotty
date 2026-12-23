@@ -59,6 +59,12 @@
   </main>
 
   <script type="module">
+    const ICONS = {
+      route: '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>',
+      ext: '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="inline-size:13px;block-size:13px"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>',
+      heart: '<svg class="rotty-fav-ico" viewBox="0 0 24 24" aria-hidden="true"><path class="rf-heart" d="M12 20.5s-7.5-4.7-7.5-10.2C4.5 7 7 4.5 10 4.5c1.7 0 3 .9 3.7 2 .7-1.1 2-2 3.7-2 3 0 5.5 2.5 5.5 5.8 0 5.5-7.5 10.2-7.5 10.2z" transform="translate(-1.7 0)"/></svg>'
+    };
+
     const favSet = new Set(JSON.parse(localStorage.getItem('rotty_favs') || '[]'));
     const notes = JSON.parse(localStorage.getItem('rotty_notes') || '{}');
     const content = document.getElementById('fav-content');
@@ -119,7 +125,7 @@
               <h3 class="card__title">${esc(l.breederName || `ADRK-Züchter in ${l.ort}`)}</h3>
               <div class="card__meta">${esc(l.plz)} ${esc(l.ort)}${l.bundesland ? ` · ${esc(l.bundesland)}` : ''}</div>
             </div>
-            <button type="button" class="fav-btn is-fav" title="Aus Favoriten entfernen">♥</button>
+            <button type="button" class="fav-btn is-fav" title="Aus Favoriten entfernen">${ICONS.heart}</button>
           </div>
           <div class="timeline">
             <div class="timeline__step">Deckdatum<strong>${fmtDate(l.deckdatum)}</strong></div>
@@ -129,9 +135,11 @@
           <div class="card__meta">${esc(l.sire.name)} × ${esc(l.dam.name || 'Hündin')}</div>
           <input type="text" class="fav-note-input" placeholder="Eigene Notiz (z. B. angerufen, Warteliste)…" value="${esc(notes[key] || '')}" />
           <div class="card__actions">
-            <a class="btn btn--sm" href="${esc(mapsUrl(l))}" target="_blank" rel="noopener">Google Maps ↗</a>
-            <a class="btn btn--sm" href="${esc(l.adrkDeckakteUrl)}" target="_blank" rel="noopener">ADRK ↗</a>
-            ${l.rottweilerDeUrl ? `<a class="btn btn--sm" href="${esc(l.rottweilerDeUrl)}" target="_blank" rel="noopener">Rottweiler.de ↗</a>` : ''}
+            <a class="btn btn--sm" href="${esc(mapsUrl(l))}" target="_blank" rel="noopener">${ICONS.route}<span>Route</span></a>
+            <div class="card__ext-links">
+              <a class="action-link" href="${esc(l.adrkDeckakteUrl)}" target="_blank" rel="noopener"><span>ADRK</span>${ICONS.ext}</a>
+              ${l.rottweilerDeUrl ? `<a class="action-link" href="${esc(l.rottweilerDeUrl)}" target="_blank" rel="noopener"><span>Rottweiler.de</span>${ICONS.ext}</a>` : ''}
+            </div>
           </div>
         `;
         card.querySelector('.fav-btn').addEventListener('click', () => {
@@ -156,13 +164,15 @@
               <h3 class="card__title">${esc(b.name)}</h3>
               <div class="card__meta">${esc(b.plz)} ${esc(b.ort)}${b.bundesland ? ` · ${esc(b.bundesland)}` : ''}</div>
             </div>
-            <button type="button" class="fav-btn is-fav" title="Aus Favoriten entfernen">♥</button>
+            <button type="button" class="fav-btn is-fav" title="Aus Favoriten entfernen">${ICONS.heart}</button>
           </div>
           <input type="text" class="fav-note-input" placeholder="Eigene Notiz (z. B. angerufen, Warteliste)…" value="${esc(notes[b.id] || '')}" />
           <div class="card__actions">
-            <a class="btn btn--sm" href="${esc(mapsUrl(b))}" target="_blank" rel="noopener">Google Maps ↗</a>
-            ${b.adrkUrl ? `<a class="btn btn--sm" href="${esc(b.adrkUrl)}" target="_blank" rel="noopener">ADRK ↗</a>` : ''}
-            ${b.rottweilerDeUrl ? `<a class="btn btn--sm" href="${esc(b.rottweilerDeUrl)}" target="_blank" rel="noopener">Rottweiler.de ↗</a>` : ''}
+            <a class="btn btn--sm" href="${esc(mapsUrl(b))}" target="_blank" rel="noopener">${ICONS.route}<span>Route</span></a>
+            <div class="card__ext-links">
+              ${b.adrkUrl ? `<a class="action-link" href="${esc(b.adrkUrl)}" target="_blank" rel="noopener"><span>ADRK</span>${ICONS.ext}</a>` : ''}
+              ${b.rottweilerDeUrl ? `<a class="action-link" href="${esc(b.rottweilerDeUrl)}" target="_blank" rel="noopener"><span>Rottweiler.de</span>${ICONS.ext}</a>` : ''}
+            </div>
           </div>
         `;
         card.querySelector('.fav-btn').addEventListener('click', () => {
