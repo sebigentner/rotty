@@ -747,9 +747,9 @@ dialog.modal::backdrop {
   color: var(--green);
 }
 
-/* Dark Leaflet & MarkerCluster overrides */
-.map-dark-tiles .leaflet-tile-pane {
-  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%) saturate(85%);
+/* Leaflet & MarkerCluster overrides */
+.sat-imagery-tile {
+  filter: brightness(0.82) contrast(1.06) saturate(0.88);
 }
 .leaflet-control-layers {
   background: var(--surface) !important;

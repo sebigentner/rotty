@@ -66,15 +66,20 @@ function toggleFavorite(key) {
   render();
 }
 
-// Leaflet map setup: Satellite (Navi Hybrid) + Dark OSM toggle
-const osmDarkLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-  maxZoom: 19,
-  attribution: '&copy; OpenStreetMap-Mitwirkende'
+// Leaflet map setup: Dark Navi (Esri Dark Gray), Satellite (Navi), and Light OSM
+const darkBase = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+  maxZoom: 16,
+  attribution: '&copy; Esri, HERE, Garmin, OpenStreetMap'
 });
+const darkRef = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}', {
+  maxZoom: 16
+});
+const darkNaviGroup = L.layerGroup([darkBase, darkRef]);
 
 const satelliteImagery = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
   maxZoom: 19,
-  attribution: '&copy; Esri, Maxar, Earthstar Geographics'
+  attribution: '&copy; Esri, Maxar, Earthstar Geographics',
+  className: 'sat-imagery-tile'
 });
 const satelliteRoads = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}', {
   maxZoom: 19
@@ -84,24 +89,26 @@ const satelliteLabels = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest
 });
 const satelliteNaviGroup = L.layerGroup([satelliteImagery, satelliteRoads, satelliteLabels]);
 
+const osmLightLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; OpenStreetMap-Mitwirkende'
+});
+
 const mapEl = document.getElementById('map');
 const map = L.map('map', {
   scrollWheelZoom: true,
-  layers: [satelliteNaviGroup]
+  layers: [darkNaviGroup]
 }).setView([51.1657, 10.4515], 6);
 
 L.control.layers(
   {
+    'Dark Navi': darkNaviGroup,
     'Satellit (Navi)': satelliteNaviGroup,
-    'Karte (Dark)': osmDarkLayer
+    'Karte (Hell)': osmLightLayer
   },
   null,
   { position: 'topright', collapsed: false }
 ).addTo(map);
-
-map.on('baselayerchange', e => {
-  mapEl.classList.toggle('map-dark-tiles', e.name === 'Karte (Dark)');
-});
 
 const clusterGroup = L.markerClusterGroup({
   maxClusterRadius: 42,
