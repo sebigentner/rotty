@@ -7,6 +7,7 @@ const state = {
   radiusKm: 100,
   favorites: new Set(JSON.parse(localStorage.getItem('rotty_favs') || '[]')),
   notes: JSON.parse(localStorage.getItem('rotty_notes') || '{}'),
+  selectedTags: new Set(),
   activeTab: 'litters',
   currentContactContext: null
 };
@@ -242,6 +243,73 @@ function renderGlossary() {
   `).join('');
 }
 
+const TAG_FILTER_GROUPS = [
+  {
+    cat: 'Gesundheit',
+    cls: 'tag-bubble--ok',
+    tags: [
+      { id: 'hd-frei', label: 'HD-Frei', test: t => /\bhd-frei\b/i.test(t) },
+      { id: 'ed-frei', label: 'ED-Frei', test: t => /\bed-frei\b/i.test(t) },
+      { id: 'jlpp-nn', label: 'JLPP-N/N', test: t => /\bjlpp-n\/n\b/i.test(t) }
+    ]
+  },
+  {
+    cat: 'Prüfungen',
+    cls: 'tag-bubble--sport',
+    tags: [
+      { id: 'igp', label: 'IPO / IGP', test: t => /\bipo\/igp\b/i.test(t) },
+      { id: 'bh', label: 'BH', test: t => /\bbh\b/i.test(t) },
+      { id: 'ad', label: 'AD / IAD', test: t => /\bad\/iad\b/i.test(t) },
+      { id: 'fh', label: 'FH / IFH', test: t => /\bfh\/ifh\b/i.test(t) }
+    ]
+  },
+  {
+    cat: 'Zucht & Titel',
+    cls: 'tag-bubble--title',
+    tags: [
+      { id: 'leistungszucht', label: 'Leistungszucht', test: t => /leistungszucht/i.test(t) },
+      { id: 'gekoert', label: 'Gekört', test: t => /gek\.b\.|körzucht/i.test(t) },
+      { id: 'champion', label: 'Champion / Sieger', test: t => /-ch\b|ks'|bs'|ws'|wjs'|kjs'/i.test(t) }
+    ]
+  }
+];
+
+function renderTagFilters() {
+  const container = document.getElementById('tag-filter-groups');
+  const countBadge = document.getElementById('active-tags-count');
+  if (countBadge) countBadge.textContent = state.selectedTags.size;
+  if (!container) return;
+
+  container.innerHTML = TAG_FILTER_GROUPS.map(g => `
+    <div class="tag-filter-group">
+      <span class="tag-filter-cat">${escapeHtml(g.cat)}</span>
+      ${g.tags.map(tag => `
+        <button type="button" class="tag-filter-btn ${g.cls} ${state.selectedTags.has(tag.id) ? 'is-active' : ''}" data-tag-id="${tag.id}">
+          ${escapeHtml(tag.label)}
+        </button>
+      `).join('')}
+    </div>
+  `).join('');
+
+  container.querySelectorAll('.tag-filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.tagId;
+      if (state.selectedTags.has(id)) state.selectedTags.delete(id);
+      else state.selectedTags.add(id);
+      renderTagFilters();
+      render();
+    });
+  });
+}
+
+function getLitterTagText(l) {
+  return [
+    l.zuchtklasse,
+    l.sire?.hd, l.sire?.ed, l.sire?.details,
+    l.dam?.hd, l.dam?.ed, l.dam?.details
+  ].filter(Boolean).join(' ');
+}
+
 function escapeHtml(str = '') {
   return String(str)
     .replace(/&/g, '&amp;')
@@ -343,6 +411,14 @@ function getFilteredData() {
       if (onlyFavs) {
         const key = l.breederId || l.id;
         if (!state.favorites.has(key) && !state.favorites.has(l.id)) return false;
+      }
+      if (state.selectedTags.size > 0) {
+        const tagText = getLitterTagText(l);
+        const allTags = TAG_FILTER_GROUPS.flatMap(g => g.tags);
+        for (const tagId of state.selectedTags) {
+          const def = allTags.find(t => t.id === tagId);
+          if (def && !def.test(tagText)) return false;
+        }
       }
       if (q) {
         const hay = `${l.breederName || ''} ${l.plz} ${l.ort} ${l.zuchtklasse} ${l.sire.name} ${l.dam.name}`.toLowerCase();
@@ -956,6 +1032,8 @@ els.btnReset.addEventListener('click', () => {
   els.chkOnlyLitters.checked = false;
   els.chkOnlyAdrk.checked = false;
   els.chkOnlyFavs.checked = false;
+  state.selectedTags.clear();
+  renderTagFilters();
   if (els.selectTimeframe) els.selectTimeframe.value = 'upcoming';
   if (els.customDates) els.customDates.hidden = true;
   applyPreset('upcoming');
@@ -1106,6 +1184,7 @@ function detectUserLocationOnLoad() {
   );
 }
 
+renderTagFilters();
 loadInquiryProfile();
 loadInitialData();
 detectUserLocationOnLoad();

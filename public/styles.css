@@ -629,6 +629,92 @@ input:not([type="range"]):user-invalid {
   padding: 0.4rem 0.65rem;
 }
 
+.tag-filter-panel {
+  background: var(--surface);
+  border-block-end: 1px solid var(--border);
+}
+
+.tag-filter-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  list-style: none;
+}
+
+.tag-filter-summary::-webkit-details-marker {
+  display: none;
+}
+
+.tag-filter-summary:hover {
+  color: var(--ink);
+}
+
+.tag-filter-groups {
+  padding: 0.2rem 0.9rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tag-filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.tag-filter-cat {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  min-inline-size: 88px;
+}
+
+.tag-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.16rem 0.55rem;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.tag-filter-btn:hover {
+  border-color: var(--accent);
+  color: var(--ink);
+}
+
+.tag-filter-btn.is-active.tag-bubble--ok {
+  background: var(--green-soft);
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.tag-filter-btn.is-active.tag-bubble--sport {
+  background: var(--blue-soft);
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.tag-filter-btn.is-active.tag-bubble--title,
+.tag-filter-btn.is-active:not(.tag-bubble--ok):not(.tag-bubble--sport) {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: #f4b266;
+}
+
 .cards-list {
   padding: 1rem;
   display: flex;
