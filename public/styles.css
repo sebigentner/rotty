@@ -1563,6 +1563,68 @@ abbr.abbr-tip {
   border-color: var(--accent);
 }
 
+.onboarding-tip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.55rem 0.9rem;
+  background: var(--accent-soft);
+  border-block-end: 1px solid rgba(212, 112, 34, 0.35);
+  font-size: 0.82rem;
+  color: var(--ink);
+}
+
+.onboarding-tip[hidden] {
+  display: none;
+}
+
+.onboarding-tip__close {
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.95rem;
+  padding: 0.15rem 0.35rem;
+  border-radius: 5px;
+}
+
+.onboarding-tip__close:hover {
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.active-tag-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.9rem;
+  background: var(--surface);
+  border-block-end: 1px solid var(--border);
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.active-tag-chips[hidden] {
+  display: none;
+}
+
+.active-chip-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.16rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  color: #f4b266;
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
 .tag-bubble--active {
   box-shadow: 0 0 0 1px var(--accent);
 }

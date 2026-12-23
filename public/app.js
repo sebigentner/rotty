@@ -642,9 +642,9 @@ function renderLitters(litters) {
       </div>
 
       <div class="timeline">
-        <div class="timeline__step">Deckdatum<strong>${formatDateDE(l.deckdatum)}</strong></div>
-        <div class="timeline__step">Erw. Wurftermin<strong>${formatDateDE(l.expectedBirth)}</strong></div>
-        <div class="timeline__step">Abgabe (~8 Wo.)<strong>${formatDateDE(l.expectedHandover)}</strong></div>
+        <div class="timeline__step">Gedeckt am<strong>${formatDateDE(l.deckdatum)}</strong></div>
+        <div class="timeline__step">Geburt ca.<strong>${formatDateDE(l.expectedBirth)}</strong></div>
+        <div class="timeline__step">Auszug ab<strong>${formatDateDE(l.expectedHandover)}</strong></div>
       </div>
 
       <div class="pairing">
@@ -837,6 +837,28 @@ function render() {
       els.linkTierwelt.href = `https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/?q=${encodeURIComponent(state.center.label)}${r > 0 ? `&r=${r}` : ''}`;
     } else {
       els.linkTierwelt.href = 'https://www.deine-tierwelt.de/kleinanzeigen/rottweiler-c79108/';
+    }
+  }
+
+  const activeChipsEl = document.getElementById('active-tag-chips');
+  if (activeChipsEl) {
+    if (state.selectedTags.size === 0) {
+      activeChipsEl.hidden = true;
+      activeChipsEl.innerHTML = '';
+    } else {
+      activeChipsEl.hidden = false;
+      const allTags = TAG_FILTER_GROUPS.flatMap(g => g.tags);
+      activeChipsEl.innerHTML = '<span>Aktive Filter:</span>' + [...state.selectedTags].map(id => {
+        const def = allTags.find(t => t.id === id);
+        return `<button type="button" class="active-chip-btn" data-remove-tag="${id}">${escapeHtml(def ? def.label : id)} ✕</button>`;
+      }).join('');
+      activeChipsEl.querySelectorAll('.active-chip-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedTags.delete(btn.dataset.removeTag);
+          renderTagFilters();
+          render();
+        });
+      });
     }
   }
 
@@ -1364,6 +1386,16 @@ document.addEventListener('click', e => {
   renderTagFilters();
   render();
 });
+
+const tipEl = document.getElementById('onboarding-tip');
+const tipBtn = document.getElementById('btn-dismiss-tip');
+if (tipEl && tipBtn) {
+  if (!localStorage.getItem('rotty_tip_dismissed')) tipEl.hidden = false;
+  tipBtn.addEventListener('click', () => {
+    tipEl.hidden = true;
+    localStorage.setItem('rotty_tip_dismissed', '1');
+  });
+}
 
 loadInquiryProfile();
 loadInitialData();
