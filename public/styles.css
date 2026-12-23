@@ -1,17 +1,17 @@
 :root {
-  --bg: #0b0d11;
-  --surface: #12151c;
-  --surface-2: #181c26;
-  --border: #232936;
-  --ink: #e7ebf2;
-  --muted: #8a94a6;
-  --accent: #e08a2e;
-  --accent-hover: #f09a3e;
-  --accent-soft: rgba(224, 138, 46, 0.14);
+  --bg: #080707;
+  --surface: #110e0d;
+  --surface-2: #191412;
+  --border: #2e231d;
+  --ink: #f3ede7;
+  --muted: #a39589;
+  --accent: #d47022;
+  --accent-hover: #e88435;
+  --accent-soft: rgba(212, 112, 34, 0.16);
   --green: #38c172;
   --green-soft: rgba(56, 193, 114, 0.14);
-  --blue: #4ea1ff;
-  --blue-soft: rgba(78, 161, 255, 0.14);
+  --blue: #58a6ff;
+  --blue-soft: rgba(88, 166, 255, 0.14);
   --radius: 8px;
   color-scheme: dark;
   accent-color: var(--accent);
@@ -44,8 +44,8 @@ body {
 
 /* Header */
 .topbar {
-  background: var(--surface);
-  border-block-end: 1px solid var(--border);
+  background: #0b0908;
+  border-block-end: 2px solid var(--accent);
   padding: 0.8rem 1.5rem;
 }
 
@@ -143,8 +143,8 @@ body {
 }
 
 .btn:hover {
-  border-color: #364054;
-  background: #1f2430;
+  border-color: #4a382e;
+  background: #221b17;
 }
 
 .btn--primary {
@@ -437,7 +437,7 @@ input:not([type="range"]):user-invalid {
 }
 
 .card:hover {
-  border-color: #364054;
+  border-color: #4a382e;
 }
 
 .card--highlight {
@@ -776,13 +776,13 @@ dialog.modal::backdrop {
 .marker-cluster-small,
 .marker-cluster-medium,
 .marker-cluster-large {
-  background-color: rgba(224, 138, 46, 0.28);
+  background-color: rgba(212, 112, 34, 0.3);
 }
 .marker-cluster-small div,
 .marker-cluster-medium div,
 .marker-cluster-large div {
-  background-color: rgba(224, 138, 46, 0.88);
-  color: #0b0d11;
+  background-color: rgba(212, 112, 34, 0.92);
+  color: #080707;
   font-weight: 700;
 }
 
