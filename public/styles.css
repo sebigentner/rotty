@@ -163,6 +163,9 @@ body {
 }
 
 .nav-link .ico {
+  inline-size: 16px;
+  block-size: 16px;
+  flex-shrink: 0;
   color: var(--muted);
   transition: color 0.15s ease;
 }
