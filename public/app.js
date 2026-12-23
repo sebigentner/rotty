@@ -8,6 +8,7 @@ const state = {
   favorites: new Set(JSON.parse(localStorage.getItem('rotty_favs') || '[]')),
   notes: JSON.parse(localStorage.getItem('rotty_notes') || '{}'),
   selectedTags: new Set(),
+  collapsedTagCats: new Set(JSON.parse(localStorage.getItem('rotty_collapsed_cats') || '[]')),
   activeTab: 'litters',
   currentContactContext: null
 };
@@ -280,16 +281,33 @@ function renderTagFilters() {
   if (countBadge) countBadge.textContent = state.selectedTags.size;
   if (!container) return;
 
-  container.innerHTML = TAG_FILTER_GROUPS.map(g => `
-    <div class="tag-filter-group">
-      <span class="tag-filter-cat">${escapeHtml(g.cat)}</span>
-      ${g.tags.map(tag => `
-        <button type="button" class="tag-filter-btn ${g.cls} ${state.selectedTags.has(tag.id) ? 'is-active' : ''}" data-tag-id="${tag.id}">
-          ${escapeHtml(tag.label)}
-        </button>
-      `).join('')}
-    </div>
-  `).join('');
+  container.innerHTML = TAG_FILTER_GROUPS.map(g => {
+    const isOpen = !state.collapsedTagCats.has(g.cat);
+    const activeInCat = g.tags.filter(t => state.selectedTags.has(t.id)).length;
+    return `
+      <details class="tag-cat-details" data-cat="${escapeHtml(g.cat)}" ${isOpen ? 'open' : ''}>
+        <summary class="tag-filter-cat">
+          <span>${escapeHtml(g.cat)}${activeInCat ? ` (${activeInCat})` : ''}</span>
+        </summary>
+        <div class="tag-filter-group">
+          ${g.tags.map(tag => `
+            <button type="button" class="tag-filter-btn ${g.cls} ${state.selectedTags.has(tag.id) ? 'is-active' : ''}" data-tag-id="${tag.id}">
+              ${escapeHtml(tag.label)}
+            </button>
+          `).join('')}
+        </div>
+      </details>
+    `;
+  }).join('');
+
+  container.querySelectorAll('.tag-cat-details').forEach(det => {
+    det.addEventListener('toggle', () => {
+      const cat = det.dataset.cat;
+      if (det.open) state.collapsedTagCats.delete(cat);
+      else state.collapsedTagCats.add(cat);
+      localStorage.setItem('rotty_collapsed_cats', JSON.stringify([...state.collapsedTagCats]));
+    });
+  });
 
   container.querySelectorAll('.tag-filter-btn').forEach(btn => {
     btn.addEventListener('click', () => {
