@@ -1275,6 +1275,12 @@ document.querySelectorAll('.js-cat-vis').forEach(chk => {
 });
 
 renderTagFilters();
+document.addEventListener('pointerdown', e => {
+  document.querySelectorAll('details.tag-filter-panel[open], details.more-filters[open]').forEach(det => {
+    if (!det.contains(e.target)) det.open = false;
+  });
+});
+
 loadInquiryProfile();
 loadInitialData();
 detectUserLocationOnLoad();
