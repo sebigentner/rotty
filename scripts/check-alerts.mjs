@@ -47,7 +47,16 @@ async function run() {
   const alertRadiusKm = Number(process.env.ALERT_RADIUS_KM || 0);
   if (alertPlz && alertRadiusKm > 0) {
     const cache = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'plz-cache.json'), 'utf8').catch(() => '{}'));
-    const center = cache[alertPlz];
+    let center = cache[alertPlz] || cache[`AT:${alertPlz}`] || cache[`CH:${alertPlz}`];
+    if (!center && /^\d{4,5}$/.test(alertPlz)) {
+      const country = alertPlz.length === 5 ? 'de' : 'at';
+      const r = await fetch(`https://api.zippopotam.us/${country}/${alertPlz}`).catch(() => null);
+      if (r && r.ok) {
+        const d = await r.json();
+        const p = d.places?.[0];
+        if (p) center = { lat: Number(p.latitude), lng: Number(p.longitude) };
+      }
+    }
     if (center) {
       newLitters = newLitters.filter(l => {
         const d = haversineKm(center.lat, center.lng, l.lat, l.lng);
