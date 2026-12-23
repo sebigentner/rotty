@@ -87,6 +87,7 @@
   </style>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
   <header class="topbar">
     <div class="topbar__inner">
       <a href="./" class="brand" style="text-decoration:none;color:inherit">
@@ -103,7 +104,7 @@
     </div>
   </header>
 
-  <main class="guide-page">
+  <main id="main-content" tabindex="-1" class="guide-page">
     <section class="guide-hero">
       <h2>Alles Wichtige vor dem Rottweiler-Welpenkauf (D / A / CH)</h2>
       <p>Kompakter Leitfaden zu Gesetzen, Zuchtstandards, Gesundheit, Wesen und Kosten – speziell für Interessenten im deutschsprachigen Raum.</p>
@@ -289,11 +290,33 @@
     function showLegal() {
       const [badge, text] = LEGAL_DB[cSel.value][rSel.value] || ['', ''];
       out.innerHTML = `<strong>${badge}:</strong> ${text} <br><span style="color:var(--muted);font-size:0.82rem">Hinweis: Kommunale Satzungen &amp; Gesetzesänderungen bitte immer kurz beim örtlichen Ordnungs-/Veterinäramt gegenprüfen.</span>`;
+      localStorage.setItem('rotty_legal_pref', JSON.stringify({ country: cSel.value, region: rSel.value }));
     }
 
     cSel.addEventListener('change', populateRegions);
     rSel.addEventListener('change', showLegal);
-    populateRegions();
+
+    const savedLegal = JSON.parse(localStorage.getItem('rotty_legal_pref') || 'null');
+    if (savedLegal && LEGAL_DB[savedLegal.country]) {
+      cSel.value = savedLegal.country;
+      populateRegions();
+      if (LEGAL_DB[savedLegal.country][savedLegal.region]) {
+        rSel.value = savedLegal.region;
+      }
+      showLegal();
+    } else {
+      populateRegions();
+    }
+
+    // Persist checklist state in localStorage
+    const checkInputs = [...document.querySelectorAll('.check-item input[type="checkbox"]')];
+    const savedChecks = JSON.parse(localStorage.getItem('rotty_checklist') || '[]');
+    checkInputs.forEach((chk, i) => {
+      chk.checked = Boolean(savedChecks[i]);
+      chk.addEventListener('change', () => {
+        localStorage.setItem('rotty_checklist', JSON.stringify(checkInputs.map(c => c.checked)));
+      });
+    });
   </script>
 </body>
 </html>
