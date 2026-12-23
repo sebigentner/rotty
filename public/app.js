@@ -1198,10 +1198,11 @@ async function loadInitialData() {
   els.statLitters.textContent = state.litters.length;
   if (state.meta.syncedAt) {
     const d = new Date(state.meta.syncedAt);
-    const diffH = Math.max(0, Math.floor((Date.now() - d.getTime()) / 3600000));
-    const ageText = diffH < 1 ? 'gerade eben' : diffH < 24 ? `vor ${diffH} Std.` : `vor ${Math.floor(diffH / 24)} Tagen`;
-    els.statSync.textContent = `Stand: ${d.toLocaleDateString('de-DE')} (${ageText})`;
-    els.statSync.title = `Letzter Datenabruf von adrk.de & rottweiler.de: ${d.toLocaleString('de-DE')} (Deckakte-Periode: ${state.meta.deckaktePeriod || '–'})`;
+    const timeStr = d.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
+    const isToday = d.toDateString() === new Date().toDateString();
+    const dateLabel = isToday ? `heute, ${timeStr} Uhr` : `${d.toLocaleDateString('de-DE')}, ${timeStr} Uhr`;
+    els.statSync.textContent = `Stand: ${dateLabel}`;
+    els.statSync.title = `Letzter Datenabruf von adrk.de, rottweiler.de & SRC: ${d.toLocaleString('de-DE')} (ADRK-Deckakte: ${state.meta.deckaktePeriod || '–'})`;
   }
 
   // Populate Bundesländer select

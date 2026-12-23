@@ -178,29 +178,42 @@ body {
   flex-wrap: wrap;
 }
 
-.stats {
-  display: flex;
+.meta-strip {
+  display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 0.45rem;
-}
-
-.stat {
-  font-size: 0.78rem;
-  padding: 0.22rem 0.55rem;
+  padding: 0.28rem 0.72rem;
   border-radius: 999px;
-  background: var(--surface-2);
+  background: var(--surface);
   border: 1px solid var(--border);
+  font-size: 0.8rem;
   color: var(--ink);
 }
 
-.stat--accent {
-  background: var(--accent-soft);
-  border-color: rgba(224, 138, 46, 0.35);
+.meta-dot {
+  inline-size: 7px;
+  block-size: 7px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 8px rgba(56, 193, 114, 0.7);
+  flex-shrink: 0;
+}
+
+.meta-item strong {
+  font-weight: 700;
+}
+
+.meta-item--accent {
   color: #f4b266;
 }
 
-.stat--muted {
+.meta-item--muted {
   color: var(--muted);
+}
+
+.meta-sep {
+  color: var(--border);
 }
 
 /* Buttons & Inputs */
