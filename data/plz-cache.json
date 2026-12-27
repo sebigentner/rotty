@@ -335,6 +335,12 @@
     "ort": "Sandstedt",
     "bundesland": "Niedersachsen"
   },
+  "27721": {
+    "lat": 53.1812,
+    "lng": 8.7216,
+    "ort": "Ritterhude",
+    "bundesland": "Niedersachsen"
+  },
   "27777": {
     "lat": 53.0635,
     "lng": 8.5557,
@@ -1067,6 +1073,12 @@
     "ort": "Mehlingen",
     "bundesland": "Rheinland-Pfalz"
   },
+  "67685": {
+    "lat": 49.5,
+    "lng": 7.6333,
+    "ort": "Eulenbis",
+    "bundesland": "Rheinland-Pfalz"
+  },
   "67697": {
     "lat": 49.5,
     "lng": 7.7667,
@@ -1625,6 +1637,12 @@
     "ort": "Hammelburg",
     "bundesland": "Bayern"
   },
+  "97941": {
+    "lat": 49.6229,
+    "lng": 9.6658,
+    "ort": "Tauberbischofsheim",
+    "bundesland": "Baden-Württemberg"
+  },
   "99974": {
     "lat": 51.2639,
     "lng": 10.4472,
@@ -1894,5 +1912,11 @@
     "lng": 8.3646,
     "ort": "Benzenschwil",
     "bundesland": "Kanton Aargau"
+  },
+  "04838": {
+    "lat": 51.5,
+    "lng": 12.6,
+    "ort": "Zschepplin",
+    "bundesland": "Sachsen"
   }
 }

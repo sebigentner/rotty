@@ -572,7 +572,7 @@
     "breederId": "br-DE-91238-scherau",
     "breederName": "von der Scherau",
     "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/744-von-der-scherau",
-    "rottweilerDeUrl": null
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6285-von-der-scherau/"
   },
   {
     "id": "adrk-2026-01-20-DE-35789-129844",
@@ -1155,7 +1155,7 @@
     "breederId": "br-DE-91238-scherau",
     "breederName": "von der Scherau",
     "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/744-von-der-scherau",
-    "rottweilerDeUrl": null
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6285-von-der-scherau/"
   },
   {
     "id": "adrk-2026-02-05-DE-39116-139097",
@@ -1221,7 +1221,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 52.9204,
     "lng": 8.2237,
-    "bundesland": "Niedersachsen"
+    "bundesland": "Niedersachsen",
+    "breederId": "br-DE-26197-huntetal",
+    "breederName": "vom Huntetal",
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/197051-vom-huntetal/"
   },
   {
     "id": "adrk-2026-02-15-DE-67714-138968",
@@ -4529,9 +4533,9 @@
     "lat": 49.2833,
     "lng": 7.6667,
     "bundesland": "Rheinland-Pfalz",
-    "breederId": "br-DE-66953-arius",
+    "breederId": "br-DE-67714-arius",
     "breederName": "vom Arius",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2536-vom-arius",
+    "adrkUrl": null,
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8877-vom-arius/"
   },
   {
@@ -4567,7 +4571,7 @@
     "breederId": "br-DE-91238-scherau",
     "breederName": "von der Scherau",
     "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/744-von-der-scherau",
-    "rottweilerDeUrl": null
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6285-von-der-scherau/"
   },
   {
     "id": "adrk-2026-03-30-DE-96476-138084",
@@ -5154,7 +5158,7 @@
     "breederId": "br-DE-91238-scherau",
     "breederName": "von der Scherau",
     "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/744-von-der-scherau",
-    "rottweilerDeUrl": null
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6285-von-der-scherau/"
   },
   {
     "id": "adrk-2026-04-21-DE-66919-138968",
@@ -5356,7 +5360,7 @@
     "breederId": "br-DE-91238-scherau",
     "breederName": "von der Scherau",
     "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/744-von-der-scherau",
-    "rottweilerDeUrl": null
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6285-von-der-scherau/"
   },
   {
     "id": "adrk-2026-05-15-DE-16348-132443",
@@ -5765,7 +5769,7 @@
     "breederId": "br-DE-91238-scherau",
     "breederName": "von der Scherau",
     "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/744-von-der-scherau",
-    "rottweilerDeUrl": null
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6285-von-der-scherau/"
   },
   {
     "id": "adrk-2026-06-17-DE-74599-140236",
@@ -6208,7 +6212,7 @@
     "breederId": "br-DE-91238-scherau",
     "breederName": "von der Scherau",
     "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/744-von-der-scherau",
-    "rottweilerDeUrl": null
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6285-von-der-scherau/"
   },
   {
     "id": "adrk-2026-06-20-DE-01906-140121",
@@ -6686,7 +6690,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 52.9204,
     "lng": 8.2237,
-    "bundesland": "Niedersachsen"
+    "bundesland": "Niedersachsen",
+    "breederId": "br-DE-26197-huntetal",
+    "breederName": "vom Huntetal",
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/197051-vom-huntetal/"
   },
   {
     "id": "adrk-2026-07-20-DE-06628-134175",
@@ -7946,9 +7954,9 @@
     "lat": 5911,
     "lng": 51.4285,
     "bundesland": "Nordrhein-Westfalen",
-    "breederId": "br-DE-66953-arius",
+    "breederId": "br-DE-67714-arius",
     "breederName": "vom Arius",
-    "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/2536-vom-arius",
+    "adrkUrl": null,
     "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/8877-vom-arius/"
   },
   {
@@ -8085,7 +8093,11 @@
     "adrkDeckakteUrl": "https://adrk.de/index.php?option=com_adrkmanager&view=deckakte&tmpl=component&date=12.2026",
     "lat": 52.3141,
     "lng": 8.626,
-    "bundesland": "Nordrhein-Westfalen"
+    "bundesland": "Nordrhein-Westfalen",
+    "breederId": "br-DE-32312-blasheimermarkt",
+    "breederName": "vom Blasheimer Markt",
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/98576-vom-blasheimer-markt/"
   },
   {
     "id": "adrk-2026-09-08-DE-74172-138084",
@@ -9216,7 +9228,7 @@
     "breederId": "br-DE-91238-scherau",
     "breederName": "von der Scherau",
     "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/744-von-der-scherau",
-    "rottweilerDeUrl": null
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6285-von-der-scherau/"
   },
   {
     "id": "adrk-2026-11-14-DE-88045-135729",
@@ -9488,7 +9500,7 @@
     "breederId": "br-DE-91238-scherau",
     "breederName": "von der Scherau",
     "adrkUrl": "https://adrk.de/home/zuechter/zuechterverzeichnis/108-zuechter-deutschland/744-von-der-scherau",
-    "rottweilerDeUrl": null
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/6285-von-der-scherau/"
   },
   {
     "id": "adrk-2026-11-14-DE-23626-139250",
