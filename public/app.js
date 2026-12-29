@@ -60,7 +60,7 @@ const els = {
 };
 
 function getFavKey(breeder, litter) {
-  return (breeder && breeder.id) || (litter && (litter.breederId || litter.id)) || '';
+  return (litter && litter.id) || (breeder && breeder.id) || '';
 }
 
 function toggleFavorite(key) {
@@ -474,10 +474,7 @@ function getFilteredData() {
       if (center && radius > 0 && (l.dist == null || l.dist > radius)) return false;
       if (selectedCountry && (l.country || 'DE') !== selectedCountry) return false;
       if (selectedState && l.bundesland !== selectedState) return false;
-      if (onlyFavs) {
-        const key = l.breederId || l.id;
-        if (!state.favorites.has(key) && !state.favorites.has(l.id)) return false;
-      }
+      if (onlyFavs && !state.favorites.has(l.id)) return false;
       if (state.selectedTags.size > 0) {
         const tagText = getLitterTagText(l);
         const allTags = TAG_FILTER_GROUPS.flatMap(g => g.tags);
@@ -617,6 +614,18 @@ function updateMap(breeders, litters) {
 
 function focusOnMap(lat, lng, breederId) {
   if (lat == null || lng == null) return;
+  const isMobile = window.matchMedia('(max-width: 960px)').matches;
+  if (isMobile && document.body.classList.contains('mobile-show-list')) {
+    setMobileView('map');
+    setTimeout(() => {
+      map.setView([lat, lng], 10, { animate: true });
+      const marker = breederId ? markerByBreederKey.get(breederId) : null;
+      if (marker) {
+        clusterGroup.zoomToShowLayer(marker, () => marker.openPopup());
+      }
+    }, 90);
+    return;
+  }
   map.setView([lat, lng], 10, { animate: true });
   const marker = breederId ? markerByBreederKey.get(breederId) : null;
   if (marker) {
@@ -641,8 +650,8 @@ function renderLitters(litters) {
     const breederTitle = l.breederName || `ADRK-Züchter in ${l.ort}`;
     const distBadge = l.dist != null ? `<span class="pill pill--dist">${Math.round(l.dist)} km</span>` : '';
 
-    const favKey = l.breederId || l.id;
-    const isFav = state.favorites.has(favKey) || state.favorites.has(l.id);
+    const favKey = l.id;
+    const isFav = state.favorites.has(favKey);
     const noteVal = state.notes[favKey] || '';
 
     card.innerHTML = `
@@ -1070,17 +1079,20 @@ document.querySelectorAll('.tab').forEach(tab => {
 });
 
 // Mobile view toggle (Liste vs. Karte)
+function setMobileView(view) {
+  document.body.classList.toggle('mobile-show-list', view === 'list');
+  document.body.classList.toggle('mobile-show-map', view === 'map');
+  document.querySelectorAll('.mobile-view-btn').forEach(b => {
+    b.classList.toggle('is-active', b.dataset.mobileView === view);
+  });
+  if (view === 'map') {
+    setTimeout(() => map.invalidateSize(), 60);
+  }
+}
+
 document.body.classList.add('mobile-show-list');
 document.querySelectorAll('.mobile-view-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const view = btn.dataset.mobileView;
-    document.body.classList.toggle('mobile-show-list', view === 'list');
-    document.body.classList.toggle('mobile-show-map', view === 'map');
-    document.querySelectorAll('.mobile-view-btn').forEach(b => b.classList.toggle('is-active', b === btn));
-    if (view === 'map') {
-      setTimeout(() => map.invalidateSize(), 60);
-    }
-  });
+  btn.addEventListener('click', () => setMobileView(btn.dataset.mobileView));
 });
 
 if (els.selectTimeframe) {

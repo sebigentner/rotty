@@ -31,6 +31,11 @@
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
       gap: 0.9rem;
     }
+    @media (max-width: 640px) {
+      .fav-page {
+        padding: 0.9rem 0.75rem;
+      }
+    }
   </style>
 </head>
 <body>
@@ -110,9 +115,8 @@
     const { breeders, litters } = await loadData();
 
     function render() {
-      const favLitters = litters.filter(l => favSet.has(l.breederId || l.id) || favSet.has(l.id));
-      const matchedBreederIds = new Set(favLitters.map(l => l.breederId).filter(Boolean));
-      const favBreeders = breeders.filter(b => favSet.has(b.id) && !matchedBreederIds.has(b.id));
+      const favLitters = litters.filter(l => favSet.has(l.id));
+      const favBreeders = breeders.filter(b => favSet.has(b.id));
       const total = favLitters.length + favBreeders.length;
       totalEl.textContent = total;
 
@@ -128,7 +132,7 @@
       content.innerHTML = '';
 
       for (const l of favLitters) {
-        const key = l.breederId || l.id;
+        const key = l.id;
         const card = document.createElement('article');
         card.className = 'card card--highlight';
         card.innerHTML = `
@@ -161,7 +165,6 @@
           </div>
         `;
         card.querySelector('.fav-btn').addEventListener('click', () => {
-          favSet.delete(key);
           favSet.delete(l.id);
           localStorage.setItem('rotty_favs', JSON.stringify([...favSet]));
           render();
@@ -244,15 +247,14 @@
 
     document.getElementById('btn-export-csv').addEventListener('click', () => {
       const today = new Date().toISOString().slice(0, 10);
-      const favLitters = litters.filter(l => favSet.has(l.breederId || l.id) || favSet.has(l.id));
-      const matchedBreederIds = new Set(favLitters.map(l => l.breederId).filter(Boolean));
-      const favBreeders = breeders.filter(b => favSet.has(b.id) && !matchedBreederIds.has(b.id));
+      const favLitters = litters.filter(l => favSet.has(l.id));
+      const favBreeders = breeders.filter(b => favSet.has(b.id));
 
       const csvCell = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
       const rows = [['Typ', 'Status', 'Zwinger', 'PLZ', 'Ort', 'Deckdatum', 'Erw. Wurf', 'Abgabe', 'Verpaarung', 'Notiz', 'Google Maps', 'ADRK']];
 
       for (const l of favLitters) {
-        const key = l.breederId || l.id;
+        const key = l.id;
         rows.push([
           'Wurfplanung',
           statuses[key] || 'Gemerkt',
