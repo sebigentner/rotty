@@ -48,7 +48,6 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "https://www.vom-nixstein.de/",
         "https://www.govdata.de/dl-de/by-2-0"
       ]
     }
@@ -76,7 +75,10 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.vomluchberg.de/",
+        "https://www.vomluchberg.de"
+      ]
     }
   },
   {
@@ -128,7 +130,10 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.rottweiler-oberlausitzertor.de",
+        "https://www.govdata.de/dl-de/by-2-0"
+      ]
     }
   },
   {
@@ -206,7 +211,9 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "http://www.vom-wahrener-eck.de"
+      ]
     }
   },
   {
@@ -402,7 +409,6 @@
         "017684683023"
       ],
       "websites": [
-        "http://www.adrk-rottweilerzucht-sachsen-anhalt.de",
         "https://www.cloudflare.com/turnstile-privacy-policy/",
         "https://www.govdata.de/dl-de/by-2-0"
       ]
@@ -510,7 +516,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -619,9 +629,7 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": [
-        "https://www.rottweilerzwinger-von-der-mittelmark.de/"
-      ]
+      "websites": []
     }
   },
   {
@@ -1027,9 +1035,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://www.rottweiler-sternengucker.de/",
         "http://www.rottweiler-sternengucker.de",
-        "https://www.govdata.de/dl-de/by-2-0"
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -1100,7 +1108,7 @@
     "ort": "Werder / Havel",
     "country": "DE",
     "region": "Potsdam-Mittelmark, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1130,7 +1138,7 @@
     "ort": "Beetzseeheide OT Ketzür",
     "country": "DE",
     "region": "Potsdam-Mittelmark, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1160,7 +1168,7 @@
     "ort": "Borkheide",
     "country": "DE",
     "region": "Potsdam-Mittelmark, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1190,7 +1198,7 @@
     "ort": "Luckenw./Kolzenburg",
     "country": "DE",
     "region": "Teltow-Fläming, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1220,7 +1228,7 @@
     "ort": "Seelow",
     "country": "DE",
     "region": "Märkisch-Oderland, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": false,
     "badges": [
       "VDH"
@@ -1247,7 +1255,7 @@
     "ort": "Bestensee",
     "country": "DE",
     "region": "Dahme-Spreewald, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": false,
     "badges": [],
     "adrkUrl": null,
@@ -1270,7 +1278,7 @@
     "ort": "Brusendorf",
     "country": "DE",
     "region": "Dahme-Spreewald, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1300,7 +1308,7 @@
     "ort": "Zossen",
     "country": "DE",
     "region": "Teltow-Fläming, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1388,7 +1396,7 @@
     "ort": "Storkow",
     "country": "DE",
     "region": "Oder-Spree, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1405,9 +1413,9 @@
       "emails": [],
       "phones": [],
       "websites": [
+        "https://rottweiler-storkow.webnode.page/",
         "https://rottweiler-storkow.webnode.com",
-        "https://www.govdata.de/dl-de/by-2-0",
-        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+        "https://www.govdata.de/dl-de/by-2-0"
       ]
     }
   },
@@ -1443,7 +1451,7 @@
     "ort": "Breydin / OT Trampe",
     "country": "DE",
     "region": "Barnim, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1473,7 +1481,7 @@
     "ort": "Schiffmühle",
     "country": "DE",
     "region": "Märkisch-Oderland, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1490,9 +1498,9 @@
       "emails": [],
       "phones": [],
       "websites": [
+        "https://www.rottweiler-gobien.de/",
         "http://www.rottweiler-gobien.de",
-        "https://www.govdata.de/dl-de/by-2-0",
-        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+        "https://www.govdata.de/dl-de/by-2-0"
       ]
     }
   },
@@ -1526,7 +1534,7 @@
     "ort": "Bernau",
     "country": "DE",
     "region": "Barnim, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1556,7 +1564,7 @@
     "ort": "Wandlitz",
     "country": "DE",
     "region": "Barnim, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1586,7 +1594,7 @@
     "ort": "Oberkrämer",
     "country": "DE",
     "region": "Oberhavel, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1603,9 +1611,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "https://vom-grauen-ritter.de",
         "https://www.vom-grauen-ritter.de",
-        "https://www.govdata.de/dl-de/by-2-0"
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -1616,7 +1624,7 @@
     "ort": "Fehrbellin",
     "country": "DE",
     "region": "Ostprignitz-Ruppin, Brandenburg",
-    "bundesland": "Brandenburg",
+    "bundesland": "Berlin",
     "adrkMember": true,
     "badges": [
       "ADRK"
@@ -1637,6 +1645,29 @@
         "https://www.govdata.de/dl-de/by-2-0",
         "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
+    }
+  },
+  {
+    "id": "br-CH-1691-roxannedesplands",
+    "name": "Roxanne Desplands",
+    "plz": "1691",
+    "ort": "Villarimboud (FR)",
+    "country": "CH",
+    "region": "Glâne, Freiburg",
+    "bundesland": "Schweiz",
+    "adrkMember": false,
+    "badges": [],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/283358-roxanne-desplands/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 46.7427,
+    "lng": 6.9671,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
     }
   },
   {
@@ -1752,7 +1783,6 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://www.beyer-rottweiler-fotografie.de/",
         "https://www.govdata.de/dl-de/by-2-0",
         "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
@@ -1897,6 +1927,32 @@
     }
   },
   {
+    "id": "br-DE-23730-denharzereulen",
+    "name": "von den Harzer Eulen",
+    "plz": "23730",
+    "ort": "Schashagen",
+    "country": "DE",
+    "region": "Ostholstein, Schleswig-Holstein",
+    "bundesland": "Schleswig-Holstein",
+    "adrkMember": true,
+    "badges": [
+      "ADRK",
+      "VDH"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/20311-von-den-harzer-eulen/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 54.1333,
+    "lng": 10.8333,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
+  },
+  {
     "id": "br-DE-23824-segebergerforst",
     "name": "vom Segeberger Forst",
     "plz": "23824",
@@ -2000,9 +2056,9 @@
       "emails": [],
       "phones": [],
       "websites": [
+        "https://www.vom-tanneneck.de/",
         "http://www.vom-tanneneck.de",
-        "https://www.govdata.de/dl-de/by-2-0",
-        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+        "https://www.govdata.de/dl-de/by-2-0"
       ]
     }
   },
@@ -2347,8 +2403,7 @@
         "01729883679"
       ],
       "websites": [
-        "https://www.cloudflare.com/turnstile-privacy-policy/",
-        "https://www.govdata.de/dl-de/by-2-0"
+        "https://www.cloudflare.com/turnstile-privacy-policy/"
       ]
     }
   },
@@ -2546,7 +2601,6 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://www.adrk-golan-hoehen.de",
         "https://www.govdata.de/dl-de/by-2-0",
         "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
@@ -2636,7 +2690,6 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://www.rottweilerzwinger-vom-deisterhorst.de",
         "https://www.govdata.de/dl-de/by-2-0",
         "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
@@ -2838,9 +2891,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "https://www.rottweiler-grube.de/",
         "http://www.rottweiler-grube.de",
-        "https://www.govdata.de/dl-de/by-2-0"
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -2932,32 +2985,6 @@
         "https://www.govdata.de/dl-de/by-2-0",
         "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
-    }
-  },
-  {
-    "id": "br-DE-38871-denharzereulen",
-    "name": "von den Harzer Eulen",
-    "plz": "38871",
-    "ort": "Ilsenburg",
-    "country": "DE",
-    "region": "Harz, Sachsen-Anhalt",
-    "bundesland": "Sachsen-Anhalt",
-    "adrkMember": true,
-    "badges": [
-      "ADRK",
-      "VDH"
-    ],
-    "adrkUrl": null,
-    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/20311-von-den-harzer-eulen/",
-    "sources": [
-      "rottweiler.de"
-    ],
-    "lat": 51.8667,
-    "lng": 10.6833,
-    "contact": {
-      "emails": [],
-      "phones": [],
-      "websites": []
     }
   },
   {
@@ -3102,6 +3129,31 @@
     }
   },
   {
+    "id": "br-DE-39343-goldenenstern",
+    "name": "vom Goldenen Stern",
+    "plz": "39343",
+    "ort": "Altenhausen",
+    "country": "DE",
+    "region": "Börde, Sachsen-Anhalt",
+    "bundesland": "Sachsen-Anhalt",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/15097-vom-goldenen-stern/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 52.1936,
+    "lng": 11.2644,
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
+  },
+  {
     "id": "br-DE-39443-spitzbubenberg",
     "name": "vom Spitzbubenberg",
     "plz": "39443",
@@ -3213,9 +3265,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "https://www.rottweiler-rheinfaehre.de/",
         "http://www.rottweiler-rheinfaehre.de",
-        "https://www.govdata.de/dl-de/by-2-0"
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -3333,9 +3385,9 @@
         "01632877844"
       ],
       "websites": [
-        "https://rottweiler-vom-isenbuegeler-kopf.de/",
         "http://www.rottweiler-vom-isenbuegeler-kopf.de/",
-        "https://www.govdata.de/dl-de/by-2-0"
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -3421,7 +3473,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "https://www.rottweiler-vom-emsinghof.de/"
+        "https://www.rottweiler-vom-emsinghof.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -3449,7 +3503,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "https://www.everstal.de/"
+        "http://www.everstal.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -3555,7 +3611,8 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "https://www.rottweiler-vom-galgenfeld.de/"
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -3583,7 +3640,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://www.rottweiler-wasdennsonst.de"
+        "http://www.rottweiler-wasdennsonst.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -3608,8 +3667,14 @@
     "lng": 51.5167,
     "contact": {
       "emails": [],
-      "phones": [],
-      "websites": []
+      "phones": [
+        "01775974884"
+      ],
+      "websites": [
+        "https://www.cloudflare.com/turnstile-privacy-policy/",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+      ]
     }
   },
   {
@@ -3661,7 +3726,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "https://www.rottweiler-teufelsstein.de/"
+        "http://www.rottweiler-teufelsstein.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -3742,7 +3809,8 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://www.rottweiler-vom-cassanova.de"
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -3767,8 +3835,14 @@
     "lng": 6.6679,
     "contact": {
       "emails": [],
-      "phones": [],
-      "websites": []
+      "phones": [
+        "015786061994"
+      ],
+      "websites": [
+        "https://www.cloudflare.com/turnstile-privacy-policy/",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+      ]
     }
   },
   {
@@ -3791,9 +3865,17 @@
     "lat": 51.45,
     "lng": 6.65,
     "contact": {
-      "emails": [],
-      "phones": [],
-      "websites": []
+      "emails": [
+        "kamp-meerbusch@t-online.de"
+      ],
+      "phones": [
+        "016096662989"
+      ],
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -3818,7 +3900,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -3843,7 +3929,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -3868,7 +3958,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -3895,7 +3989,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "https://www.rottweilerzwinger-vom-willicher-wappen.de/"
+        "http://www.rottweilerzwinger-vom-willicher-wappen.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -3921,7 +4017,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -3948,7 +4048,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://www.rottweiler-zum-reichsgrafen.de"
+        "http://www.rottweiler-zum-reichsgrafen.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -3975,7 +4077,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -4000,7 +4106,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.cloudflare.com/turnstile-privacy-policy/",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+      ]
     }
   },
   {
@@ -4025,7 +4135,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -4052,7 +4166,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "https://www.rottweiler-aus-der-bohmter-heide.de/"
+        "http://www.rottweiler-aus-der-bohmter-heide.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -4078,7 +4194,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -4105,7 +4225,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://www.rottweiler-meller-berg.de"
+        "http://www.rottweiler-meller-berg.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -4133,7 +4255,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "https://www.rottweiler-wiemkes.de/"
+        "http://www.rottweiler-wiemkes.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -4161,7 +4285,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://www.rottweiler-floering.de"
+        "http://www.rottweiler-floering.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -4240,7 +4366,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://www.vom-burgtor.de/"
+        "http://www.vom-burgtor.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -4266,7 +4394,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://vomoberhausenernorden.jimdofree.com",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+      ]
     }
   },
   {
@@ -4292,9 +4424,7 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": [
-        "http://vom-alten-Troll.de"
-      ]
+      "websites": []
     }
   },
   {
@@ -4348,7 +4478,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://briemengarten.de"
+        "http://briemengarten.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -4374,7 +4506,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "http://www.vom-alten-troll.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+      ]
     }
   },
   {
@@ -4399,7 +4535,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -4424,7 +4564,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "http://www.rottweiler-kuelzer.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+      ]
     }
   },
   {
@@ -4476,9 +4620,7 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": [
-        "https://rottweilerhunde.ch/"
-      ]
+      "websites": []
     }
   },
   {
@@ -4503,7 +4645,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -4528,7 +4674,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "http://www.rottweiler-vom-charco.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+      ]
     }
   },
   {
@@ -4554,7 +4704,10 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.wauwau.shop/",
+        "https://www.md-softwaredesign.de/"
+      ]
     }
   },
   {
@@ -4579,7 +4732,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -4629,7 +4786,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://www.fuchsfarm.eu"
+        "http://www.fuchsfarm.eu",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -4655,7 +4814,10 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+      ]
     }
   },
   {
@@ -4722,7 +4884,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -4748,7 +4914,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -4773,9 +4943,7 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": [
-        "https://www.rottweiler-vom-schwingerhuus.ch/"
-      ]
+      "websites": []
     }
   },
   {
@@ -4802,7 +4970,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "http://www.rottweiler-von-alt-heddesdorf.de"
+        "http://www.rottweiler-von-alt-heddesdorf.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
       ]
     }
   },
@@ -4828,7 +4998,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -4853,7 +5027,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html",
+        "https://www.geonames.org/"
+      ]
     }
   },
   {
@@ -4878,7 +5056,11 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.rottweiler-von-der-meesenburg.de",
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+      ]
     }
   },
   {
@@ -4905,7 +5087,9 @@
       "emails": [],
       "phones": [],
       "websites": [
-        "https://www.rottweiler-von-der-burg-wernerseck.de/"
+        "https://www.rottweiler-von-der-burg-wernerseck.de/",
+        "https://www.rottweiler-von-der-burg-wernerseck.de",
+        "https://www.govdata.de/dl-de/by-2-0"
       ]
     }
   },
@@ -4931,7 +5115,10 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html"
+      ]
     }
   },
   {
@@ -4949,6 +5136,31 @@
     "sources": [
       "rottweiler.de"
     ],
+    "contact": {
+      "emails": [],
+      "phones": [],
+      "websites": []
+    }
+  },
+  {
+    "id": "br-DE-57462-kleinenrebell",
+    "name": "vom Kleinen Rebell",
+    "plz": "57462",
+    "ort": "Olpe",
+    "country": "DE",
+    "region": "Nordrhein-Westfalen",
+    "bundesland": "Nordrhein-Westfalen",
+    "adrkMember": true,
+    "badges": [
+      "ADRK"
+    ],
+    "adrkUrl": null,
+    "rottweilerDeUrl": "https://www.rottweiler.de/zuechter/15098-vom-kleinen-rebell/",
+    "sources": [
+      "rottweiler.de"
+    ],
+    "lat": 50.9977,
+    "lng": 7.8381,
     "contact": {
       "emails": [],
       "phones": [],
@@ -6511,7 +6723,9 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": []
+      "websites": [
+        "http://www.rottweiler-von-den-ellwanger-bergen.de"
+      ]
     }
   },
   {
@@ -6827,9 +7041,7 @@
     "contact": {
       "emails": [],
       "phones": [],
-      "websites": [
-        "https://gefaehrten-schmiede.de/"
-      ]
+      "websites": []
     }
   },
   {

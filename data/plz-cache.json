@@ -479,6 +479,12 @@
     "ort": "Haldensleben",
     "bundesland": "Sachsen-Anhalt"
   },
+  "39343": {
+    "lat": 52.1936,
+    "lng": 11.2644,
+    "ort": "Uhrsleben",
+    "bundesland": "Sachsen-Anhalt"
+  },
   "39365": {
     "lat": 52.1333,
     "lng": 11.1833,
@@ -879,6 +885,12 @@
     "lat": 50.9833,
     "lng": 8.2667,
     "ort": "Erndtebrück",
+    "bundesland": "Nordrhein-Westfalen"
+  },
+  "57462": {
+    "lat": 50.9977,
+    "lng": 7.8381,
+    "ort": "Olpe",
     "bundesland": "Nordrhein-Westfalen"
   },
   "57635": {
@@ -1918,5 +1930,11 @@
     "lng": 12.6,
     "ort": "Zschepplin",
     "bundesland": "Sachsen"
+  },
+  "CH:1691": {
+    "lat": 46.7427,
+    "lng": 6.9671,
+    "ort": "Villarimboud",
+    "bundesland": "Canton de Fribourg"
   }
 }
